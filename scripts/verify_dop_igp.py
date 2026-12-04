@@ -15,7 +15,9 @@ from common import CONFIG, DATA, RAW, add_discrepancy, finalize_completeness, lo
 # keywords (start of word) per product; exclusions to avoid wrong matches
 EXCLUDE = {"fico_fig": ["india"], "mela_apple": ["cotogn", "melanzan"], "pesca_peach": ["noce"], "cipolla_estiva_summer_onion": [],
            "cavolo_cappuccio_cabbage": ["nero", "verza", "rosso"], "lattuga_da_taglio_leaf_lettuce": [],
-           "radicchio_radicchio": []}
+           "radicchio_radicchio": [],
+           # "Carciofo Romanesco del Lazio" is an artichoke PGI: the keyword "romanesco" must not give it to romanesco broccoli
+           "broccolo_romanesco_romanesco": ["carciof"]}
 EXTRA_KW = {"radicchio_radicchio": ["radicchio"], "lattuga_da_cespo_head_lettuce": ["lattuga", "insalata"],
             "lattuga_da_taglio_leaf_lettuce": ["lattuga", "insalata"], "uva_table_grape": ["uva da tavola"],
             "fagiolo_bean": ["fagiol"], "fagiolino_green_bean": [], "arancia_orange": ["arancia", "arance"],
@@ -74,7 +76,12 @@ def main():
                     kept.append(r)
                     stats["aggiunte"] += 1
                     report.append(f"+ {iid}: {r['protectedName']} {r['geographicalIndicatorTypeCode']}")
-        stats["confermate"] += len(old) - len(removed)
+        # the exclusions also apply to designations already in the record (a wrong match made earlier is dropped)
+        wrong = [r for r in kept if any(e in norm(r["protectedName"]) for e in exc)]
+        for r in wrong:
+            kept.remove(r)
+            report.append(f"- {iid}: {r['protectedName']} {r['geographicalIndicatorTypeCode']} (excluded: other product)")
+        stats["confermate"] += len(old) - len(removed) - len(wrong)
         stats["rimosse"] += len(removed)
         for lab in removed:
             report.append(f"- {iid}: '{lab}' non trovata nel registro")

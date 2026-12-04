@@ -1330,9 +1330,37 @@
     {
       "screen": "detail",
       "key": "detail.pat_count",
-      "element_description": "Product detail page: pat count — placeholders: {n}, {regions}",
-      "it": "{n} prodotti agroalimentari tradizionali (PAT) in {regions} regioni",
-      "en": "{n} traditional food products (PAT) in {regions} regions"
+      "element_description": "Product detail page: number of traditional food products (PAT) and of their regions — placeholders: {products} (= the PAT products text), {regions} (= the regions text)",
+      "it": "{products} in {regions}",
+      "en": "{products} in {regions}"
+    },
+    {
+      "screen": "detail",
+      "key": "detail.pat_products.one",
+      "element_description": "Product detail page: PAT count, one product",
+      "it": "1 Prodotto agroalimentare tradizionale (PAT)",
+      "en": "1 Traditional food product (PAT)"
+    },
+    {
+      "screen": "detail",
+      "key": "detail.pat_products.other",
+      "element_description": "Product detail page: PAT count, several products — placeholders: {n}",
+      "it": "{n} Prodotti agroalimentari tradizionali (PAT)",
+      "en": "{n} Traditional food products (PAT)"
+    },
+    {
+      "screen": "detail",
+      "key": "detail.pat_regions.one",
+      "element_description": "Product detail page: PAT count, one region",
+      "it": "1 regione",
+      "en": "1 region"
+    },
+    {
+      "screen": "detail",
+      "key": "detail.pat_regions.other",
+      "element_description": "Product detail page: PAT count, several regions — placeholders: {n}",
+      "it": "{n} regioni",
+      "en": "{n} regions"
     },
     {
       "screen": "detail",

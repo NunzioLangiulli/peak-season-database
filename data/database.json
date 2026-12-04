@@ -1,8 +1,8 @@
 {
   "metadata": {
     "app_title": "Peak Season - Conscious & Seasonal Food Assistant",
-    "version": "1.2.2",
-    "generated": "2026-11-24",
+    "version": "1.2.3",
+    "generated": "2026-12-04",
     "schema_version": "2.0",
     "sustainable_diet_summary": {
       "it": "Secondo EUFIC, frutta e verdura hanno in genere un impatto climatico molto inferiore ai prodotti di origine animale (le emissioni di gas serra sono 10-50 volte più basse di carne bovina e latticini). Il vantaggio della stagionalità non dipende tanto dai chilometri percorsi quanto dal modo di produzione: i prodotti con l'impronta più bassa sono quelli coltivati all'aperto nella loro stagione naturale e consumati nella stessa regione, perché non richiedono energia per serre riscaldate, illuminazione o lunghe conservazioni in cella frigorifera.",
@@ -204,6 +204,7 @@
         "site_url": "https://bda.ieo.it/",
         "short_name": "BDA-IEO",
         "favicon": "bda_ieo.png",
+        "favicon_dark": false,
         "publisher": {
           "it": "Istituto Europeo di Oncologia",
           "en": "European Institute of Oncology"
@@ -211,8 +212,7 @@
         "title": {
           "it": "BDA - Banca Dati di Composizione degli Alimenti",
           "en": "BDA - Food Composition Database"
-        },
-        "favicon_dark": false
+        }
       },
       {
         "key": "crea",
@@ -374,6 +374,7 @@
         "site_url": "https://www.alimentinutrizione.it/",
         "short_name": "CREA",
         "favicon": "crea.png",
+        "favicon_dark": false,
         "publisher": {
           "it": "CREA Alimenti e Nutrizione",
           "en": "CREA Food and Nutrition"
@@ -381,8 +382,7 @@
         "title": {
           "it": "Tabelle di Composizione degli Alimenti (2019)",
           "en": "Food Composition Tables (2019)"
-        },
-        "favicon_dark": false
+        }
       },
       {
         "key": "my_personaltrainer",
@@ -550,6 +550,7 @@
         "site_url": "https://www.my-personaltrainer.it/",
         "short_name": "My-PersonalTrainer",
         "favicon": "my_personaltrainer.png",
+        "favicon_dark": false,
         "publisher": {
           "it": "My-PersonalTrainer",
           "en": "My-PersonalTrainer"
@@ -557,8 +558,7 @@
         "title": {
           "it": "Schede Nutrizionali degli Alimenti",
           "en": "Food Nutrition Pages"
-        },
-        "favicon_dark": false
+        }
       },
       {
         "key": "reg_1924_2006",
@@ -748,6 +748,7 @@
         "site_url": "https://eur-lex.europa.eu/",
         "short_name": "Reg. CE 1924/2006",
         "favicon": "reg_1924_2006.png",
+        "favicon_dark": false,
         "publisher": {
           "it": "Regolamento CE 1924/2006",
           "en": "Regulation (EC) 1924/2006"
@@ -755,8 +756,7 @@
         "title": {
           "it": "Indicazioni Nutrizionali e sulla Salute",
           "en": "Nutrition and Health Claims"
-        },
-        "favicon_dark": false
+        }
       },
       {
         "key": "reg_1169_2011",
@@ -964,6 +964,7 @@
         "site_url": "https://eur-lex.europa.eu/",
         "short_name": "Reg. UE 1169/2011",
         "favicon": "reg_1924_2006.png",
+        "favicon_dark": false,
         "publisher": {
           "it": "Regolamento UE 1169/2011",
           "en": "Regulation (EU) 1169/2011"
@@ -971,8 +972,7 @@
         "title": {
           "it": "Allegato XIII - Valori Nutritivi di Riferimento",
           "en": "Annex XIII - Nutrient Reference Values"
-        },
-        "favicon_dark": false
+        }
       },
       {
         "key": "larn_sinu",
@@ -1162,6 +1162,7 @@
         "site_url": "https://sinu.it/",
         "short_name": "LARN SINU",
         "favicon": "larn_sinu.png",
+        "favicon_dark": false,
         "publisher": {
           "it": "SINU",
           "en": "SINU"
@@ -1169,8 +1170,7 @@
         "title": {
           "it": "LARN - Livelli di Assunzione di Riferimento",
           "en": "LARN - Italian Dietary Reference Values"
-        },
-        "favicon_dark": false
+        }
       },
       {
         "key": "altroconsumo",
@@ -1311,6 +1311,7 @@
         "site_url": "https://www.altroconsumo.it/",
         "short_name": "Altroconsumo",
         "favicon": "altroconsumo.png",
+        "favicon_dark": false,
         "publisher": {
           "it": "Altroconsumo",
           "en": "Altroconsumo"
@@ -1318,8 +1319,7 @@
         "title": {
           "it": "Calendario della Frutta e Verdura",
           "en": "Fruit and Vegetable Calendar"
-        },
-        "favicon_dark": false
+        }
       },
       {
         "key": "greenpeace",
@@ -1427,6 +1427,7 @@
         "site_url": "https://www.greenpeace.org/",
         "short_name": "Greenpeace",
         "favicon": "greenpeace.png",
+        "favicon_dark": false,
         "publisher": {
           "it": "Greenpeace Italia",
           "en": "Greenpeace Italy"
@@ -1434,8 +1435,7 @@
         "title": {
           "it": "Guida alla Frutta e Verdura di Stagione",
           "en": "Guide to Seasonal Fruit and Vegetables"
-        },
-        "favicon_dark": false
+        }
       },
       {
         "key": "wwf",
@@ -1548,6 +1548,7 @@
         "site_url": "https://www.wwf.it/",
         "short_name": "WWF",
         "favicon": "wwf.png",
+        "favicon_dark": true,
         "publisher": {
           "it": "WWF Italia",
           "en": "WWF Italy"
@@ -1555,8 +1556,7 @@
         "title": {
           "it": "Calendario della Frutta e Verdura di Stagione",
           "en": "Seasonal Fruit and Vegetable Calendar"
-        },
-        "favicon_dark": true
+        }
       },
       {
         "key": "biosuisse",
@@ -1676,6 +1676,7 @@
         "site_url": "https://bio-suisse.ch/",
         "short_name": "Bio Suisse",
         "favicon": "biosuisse.png",
+        "favicon_dark": false,
         "publisher": {
           "it": "Bio Suisse",
           "en": "Bio Suisse"
@@ -1683,8 +1684,7 @@
         "title": {
           "it": "Calendario Stagionale",
           "en": "Seasonal Calendar"
-        },
-        "favicon_dark": false
+        }
       },
       {
         "key": "uc_davis",
@@ -1823,6 +1823,7 @@
         "site_url": "https://postharvest.ucdavis.edu/",
         "short_name": "UC Davis",
         "favicon": "uc_davis.png",
+        "favicon_dark": false,
         "publisher": {
           "it": "UC Davis",
           "en": "UC Davis"
@@ -1830,8 +1831,7 @@
         "title": {
           "it": "Schede Post-Raccolta dei Prodotti",
           "en": "Produce Fact Sheets"
-        },
-        "favicon_dark": false
+        }
       },
       {
         "key": "usda_hb66",
@@ -2062,6 +2062,7 @@
         "site_url": "https://www.ars.usda.gov/",
         "short_name": "USDA HB66",
         "favicon": "usda_hb66.png",
+        "favicon_dark": true,
         "publisher": {
           "it": "USDA ARS",
           "en": "USDA ARS"
@@ -2069,8 +2070,7 @@
         "title": {
           "it": "Agricultural Handbook 66 - Conservazione Commerciale",
           "en": "Agricultural Handbook 66 - Commercial Storage"
-        },
-        "favicon_dark": true
+        }
       },
       {
         "key": "ortodacoltivare",
@@ -2256,6 +2256,7 @@
         "site_url": "https://www.ortodacoltivare.it/",
         "short_name": "Orto da Coltivare",
         "favicon": "ortodacoltivare.png",
+        "favicon_dark": false,
         "publisher": {
           "it": "Orto da Coltivare",
           "en": "Orto da Coltivare"
@@ -2263,8 +2264,7 @@
         "title": {
           "it": "Calendari di Semina e Raccolta",
           "en": "Sowing and Harvest Calendars"
-        },
-        "favicon_dark": false
+        }
       },
       {
         "key": "ismea",
@@ -2299,6 +2299,7 @@
         "site_url": "https://www.ismeamercati.it/",
         "short_name": "ISMEA",
         "favicon": "ismea.png",
+        "favicon_dark": false,
         "publisher": {
           "it": "ISMEA",
           "en": "ISMEA"
@@ -2306,8 +2307,7 @@
         "title": {
           "it": "ISMEA Mercati",
           "en": "ISMEA Markets"
-        },
-        "favicon_dark": false
+        }
       },
       {
         "key": "regional",
@@ -2342,6 +2342,7 @@
         "site_url": "https://www.arsial.it/",
         "short_name": "Servizi Regionali",
         "favicon": "regional.png",
+        "favicon_dark": false,
         "publisher": {
           "it": "Servizi Agricoli Regionali",
           "en": "Regional Agricultural Services"
@@ -2349,8 +2350,7 @@
         "title": {
           "it": "Veneto Agricoltura, ERSA FVG, ARSIAL",
           "en": "Veneto Agricoltura, ERSA FVG, ARSIAL"
-        },
-        "favicon_dark": false
+        }
       },
       {
         "key": "eufic_map",
@@ -2519,6 +2519,7 @@
         "site_url": "https://www.eufic.org/",
         "short_name": "EUFIC",
         "favicon": "eufic_map.png",
+        "favicon_dark": false,
         "publisher": {
           "it": "EUFIC",
           "en": "EUFIC"
@@ -2526,8 +2527,7 @@
         "title": {
           "it": "Frutta e Verdura di Stagione in Europa",
           "en": "Explore Seasonal Fruit and Vegetables in Europe"
-        },
-        "favicon_dark": false
+        }
       },
       {
         "key": "eufic_national",
@@ -2563,6 +2563,7 @@
         "site_url": "https://www.eufic.org/",
         "short_name": "EUFIC",
         "favicon": "eufic_map.png",
+        "favicon_dark": false,
         "publisher": {
           "it": "EUFIC",
           "en": "EUFIC"
@@ -2570,8 +2571,7 @@
         "title": {
           "it": "Fonti Nazionali sulla Frutta e Verdura di Stagione",
           "en": "National Sources on Seasonal Fruit and Vegetables"
-        },
-        "favicon_dark": false
+        }
       },
       {
         "key": "eufic_article",
@@ -2607,6 +2607,7 @@
         "site_url": "https://www.eufic.org/",
         "short_name": "EUFIC",
         "favicon": "eufic_map.png",
+        "favicon_dark": false,
         "publisher": {
           "it": "EUFIC",
           "en": "EUFIC"
@@ -2614,8 +2615,7 @@
         "title": {
           "it": "La Frutta e Verdura di Stagione è Migliore per l'Ambiente?",
           "en": "Are Seasonal Fruit and Vegetables Better for the Environment?"
-        },
-        "favicon_dark": false
+        }
       },
       {
         "key": "eppo",
@@ -2810,6 +2810,7 @@
         "site_url": "https://gd.eppo.int/",
         "short_name": "EPPO",
         "favicon": "eppo.png",
+        "favicon_dark": false,
         "publisher": {
           "it": "EPPO",
           "en": "EPPO"
@@ -2817,8 +2818,7 @@
         "title": {
           "it": "EPPO Global Database",
           "en": "EPPO Global Database"
-        },
-        "favicon_dark": false
+        }
       },
       {
         "key": "wfo",
@@ -3005,6 +3005,7 @@
         "site_url": "https://list.worldfloraonline.org/",
         "short_name": "WFO",
         "favicon": "wfo.png",
+        "favicon_dark": false,
         "publisher": {
           "it": "World Flora Online",
           "en": "World Flora Online"
@@ -3012,8 +3013,7 @@
         "title": {
           "it": "Elenco delle Piante",
           "en": "Plant List"
-        },
-        "favicon_dark": false
+        }
       },
       {
         "key": "gbif",
@@ -3068,6 +3068,7 @@
         "site_url": "https://www.gbif.org/",
         "short_name": "GBIF",
         "favicon": "gbif.png",
+        "favicon_dark": true,
         "publisher": {
           "it": "GBIF",
           "en": "GBIF"
@@ -3075,8 +3076,7 @@
         "title": {
           "it": "Tassonomia di Riferimento (Funghi)",
           "en": "Backbone Taxonomy (Fungi)"
-        },
-        "favicon_dark": true
+        }
       },
       {
         "key": "eambrosia",
@@ -3110,7 +3110,7 @@
               }
             }
           ],
-          "items_count": 48,
+          "items_count": 47,
           "items": [
             "aglio_garlic",
             "amarena_sour_cherry",
@@ -3118,7 +3118,6 @@
             "arancia_orange",
             "asparago_asparagus",
             "basilico_basil",
-            "broccolo_romanesco_romanesco",
             "carciofo_artichoke",
             "carota_carrot",
             "castagna_chestnut",
@@ -3170,6 +3169,7 @@
         "site_url": "https://ec.europa.eu/",
         "short_name": "eAmbrosia",
         "favicon": "eambrosia.png",
+        "favicon_dark": false,
         "publisher": {
           "it": "Commissione Europea",
           "en": "European Commission"
@@ -3177,8 +3177,7 @@
         "title": {
           "it": "eAmbrosia - Registro delle Indicazioni Geografiche",
           "en": "eAmbrosia - Geographical Indications Register"
-        },
-        "favicon_dark": false
+        }
       },
       {
         "key": "wikimedia",
@@ -3212,7 +3211,7 @@
               }
             }
           ],
-          "items_count": 123,
+          "items_count": 143,
           "items": [
             "aglio_garlic",
             "agretti_saltwort",
@@ -3224,6 +3223,7 @@
             "arachide_peanut",
             "arancia_orange",
             "asparago_asparagus",
+            "asparago_selvatico_wild_asparagus",
             "avena_oat",
             "avocado_avocado",
             "banana_banana",
@@ -3231,16 +3231,21 @@
             "basilico_basil",
             "broccolo_romanesco_romanesco",
             "cachi_persimmon",
+            "carciofo_artichoke",
+            "cardo_cardoon",
             "cardoncello_king_oyster_mushroom",
             "carota_carrot",
             "carruba_carob",
+            "cavoletto_di_bruxelles_brussels_sprout",
             "cavolo_cappuccio_cabbage",
+            "cavolo_cinese_chinese_cabbage",
             "cavolo_nero_black_kale",
             "cavolo_rapa_kohlrabi",
-            "cavolo_verza_savoy_cabbage",
+            "cavolo_rosso_red_cabbage",
             "cece_chickpea",
             "cedro_citron",
             "cetriolo_cucumber",
+            "chinotto_chinotto",
             "cicerchia_grass_pea",
             "cicoria_da_taglio_cutting_chicory",
             "ciliegia_cherry",
@@ -3268,9 +3273,11 @@
             "fungo_porcino_porcini_mushroom",
             "gelso_mulberry",
             "giuggiola_jujube",
+            "gombo_okra",
             "grano_duro_durum_wheat",
             "grano_saraceno_buckwheat",
             "indivia_belga_belgian_endive",
+            "indivia_riccia_curly_endive",
             "kiwi_kiwifruit",
             "lampascioni_tassel_hyacinth",
             "lampone_raspberry",
@@ -3295,6 +3302,7 @@
             "mirtillo_blueberry",
             "mirtillo_rosso_lingonberry",
             "mora_blackberry",
+            "navone_swede",
             "nespola_comune_medlar",
             "nespola_loquat",
             "nocciola_hazelnut",
@@ -3309,25 +3317,36 @@
             "peperone_bell_pepper",
             "pera_pear",
             "pesca_noce_nectarine",
+            "pesca_peach",
             "pisello_pea",
             "pistacchio_pistachio",
             "pompelmo_grapefruit",
+            "porro_leek",
             "prezzemolo_parsley",
             "puntarelle_puntarelle",
             "rabarbaro_rhubarb",
+            "radicchio_radicchio",
             "rafano_horseradish",
             "rapa_turnip",
             "ribes_nero_blackcurrant",
             "ribes_redcurrant",
             "riso_rice",
+            "rosmarino_rosemary",
             "rucola_arugula",
             "salicornia_samphire",
             "salvia_sage",
             "sambuco_elderberry",
             "scalogno_shallot",
+            "scarola_escarole",
+            "scorzonera_black_salsify",
+            "sedano_celery",
+            "sedano_rapa_celeriac",
+            "shiitake_shiitake",
             "spinacio_spinach",
             "spugnola_morel",
             "susina_plum",
+            "taccola_snow_pea",
+            "tartufo_bianco_white_truffle",
             "tartufo_nero_black_truffle",
             "timo_thyme",
             "topinambur_jerusalem_artichoke",
@@ -3344,6 +3363,7 @@
         "site_url": "https://commons.wikimedia.org/",
         "short_name": "Wikimedia Commons",
         "favicon": "wikimedia.png",
+        "favicon_dark": false,
         "publisher": {
           "it": "Wikimedia Commons",
           "en": "Wikimedia Commons"
@@ -3351,8 +3371,7 @@
         "title": {
           "it": "Archivio di Immagini Libere",
           "en": "Free Media Repository"
-        },
-        "favicon_dark": false
+        }
       },
       {
         "key": "usda_ars_images",
@@ -3386,6 +3405,7 @@
         "site_url": "https://www.ars.usda.gov/",
         "short_name": "USDA ARS",
         "favicon": "usda_hb66.png",
+        "favicon_dark": true,
         "publisher": {
           "it": "USDA ARS",
           "en": "USDA ARS"
@@ -3393,8 +3413,7 @@
         "title": {
           "it": "Archivio Immagini",
           "en": "Image Gallery"
-        },
-        "favicon_dark": true
+        }
       },
       {
         "key": "inaturalist",
@@ -3438,6 +3457,7 @@
         "site_url": "https://www.inaturalist.org/",
         "short_name": "iNaturalist",
         "favicon": "inaturalist.png",
+        "favicon_dark": true,
         "publisher": {
           "it": "iNaturalist",
           "en": "iNaturalist"
@@ -3445,8 +3465,7 @@
         "title": {
           "it": "Osservazioni Naturalistiche (Foto con Licenza Libera)",
           "en": "Nature Observations (Openly Licensed Photos)"
-        },
-        "favicon_dark": true
+        }
       },
       {
         "key": "usda_fdc",
@@ -3642,6 +3661,7 @@
         "site_url": "https://fdc.nal.usda.gov/",
         "short_name": "USDA FDC",
         "favicon": "usda_fdc.png",
+        "favicon_dark": true,
         "publisher": {
           "it": "USDA",
           "en": "USDA"
@@ -3649,8 +3669,7 @@
         "title": {
           "it": "FoodData Central - SR Legacy (2018)",
           "en": "FoodData Central - SR Legacy (2018)"
-        },
-        "favicon_dark": true
+        }
       },
       {
         "key": "usda_foodkeeper",
@@ -3822,6 +3841,7 @@
         "site_url": "https://www.foodsafety.gov/",
         "short_name": "USDA FoodKeeper",
         "favicon": "usda_fdc.png",
+        "favicon_dark": true,
         "publisher": {
           "it": "USDA FSIS",
           "en": "USDA FSIS"
@@ -3829,8 +3849,7 @@
         "title": {
           "it": "FoodKeeper - Quanto Dura il Cibo",
           "en": "FoodKeeper - Food Storage Times"
-        },
-        "favicon_dark": true
+        }
       },
       {
         "key": "slow_food",
@@ -3917,6 +3936,7 @@
         "site_url": "https://www.fondazioneslowfood.com/",
         "short_name": "Slow Food",
         "favicon": "slow_food.png",
+        "favicon_dark": false,
         "publisher": {
           "it": "Fondazione Slow Food",
           "en": "Slow Food Foundation"
@@ -3924,8 +3944,7 @@
         "title": {
           "it": "Presìdi e Arca del Gusto",
           "en": "Presidia and Ark of Taste"
-        },
-        "favicon_dark": false
+        }
       },
       {
         "key": "unsplash",
@@ -3959,7 +3978,7 @@
               }
             }
           ],
-          "items_count": 63,
+          "items_count": 53,
           "items": [
             "aglio_garlic",
             "albicocca_apricot",
@@ -3973,17 +3992,11 @@
             "barbabietola_beetroot",
             "basilico_basil",
             "bietola_da_coste_swiss_chard",
-            "cachi_persimmon",
-            "carciofo_artichoke",
             "carota_carrot",
             "castagna_chestnut",
-            "cavolo_nero_black_kale",
             "cavolo_rapa_kohlrabi",
-            "cetriolo_cucumber",
             "ciliegia_cherry",
             "cipolla_estiva_summer_onion",
-            "clementine_clementine",
-            "fagiolino_green_bean",
             "fagiolo_bean",
             "farro_emmer",
             "fava_broad_bean",
@@ -3996,12 +4009,10 @@
             "litchi_lychee",
             "mais_corn",
             "mandarino_mandarin",
-            "maracuja_passion_fruit",
             "mela_apple",
             "mela_cotogna_quince",
             "melograno_pomegranate",
             "menta_mint",
-            "mirtillo_blueberry",
             "mora_blackberry",
             "orzo_barley",
             "papaya_papaya",
@@ -4011,7 +4022,6 @@
             "pera_pear",
             "pesca_peach",
             "pisello_pea",
-            "pomodoro_tomato",
             "pompelmo_grapefruit",
             "prezzemolo_parsley",
             "rapa_turnip",
@@ -4020,7 +4030,6 @@
             "riso_rice",
             "rosmarino_rosemary",
             "salvia_sage",
-            "spinacio_spinach",
             "susina_plum",
             "timo_thyme",
             "zucchina_zucchini"
@@ -4031,6 +4040,7 @@
         "site_url": "https://unsplash.com/",
         "short_name": "Unsplash",
         "favicon": "unsplash.png",
+        "favicon_dark": true,
         "publisher": {
           "it": "Unsplash",
           "en": "Unsplash"
@@ -4038,8 +4048,7 @@
         "title": {
           "it": "Foto Libere",
           "en": "Free Photos"
-        },
-        "favicon_dark": true
+        }
       },
       {
         "key": "pixabay",
@@ -4073,7 +4082,7 @@
               }
             }
           ],
-          "items_count": 124,
+          "items_count": 120,
           "items": [
             "aglio_garlic",
             "agretti_saltwort",
@@ -4092,7 +4101,6 @@
             "basilico_basil",
             "bietola_da_coste_swiss_chard",
             "broccolo_broccoli",
-            "broccolo_romanesco_romanesco",
             "cachi_persimmon",
             "carciofo_artichoke",
             "cardo_cardoon",
@@ -4158,7 +4166,6 @@
             "mora_blackberry",
             "nespola_comune_medlar",
             "nespola_loquat",
-            "nocciola_hazelnut",
             "noce_walnut",
             "oliva_olive",
             "origano_oregano",
@@ -4177,7 +4184,6 @@
             "pomodoro_tomato",
             "pompelmo_grapefruit",
             "prezzemolo_parsley",
-            "rabarbaro_rhubarb",
             "rapa_turnip",
             "ravanello_radish",
             "ribes_nero_blackcurrant",
@@ -4188,7 +4194,6 @@
             "sambuco_elderberry",
             "scalogno_shallot",
             "sedano_celery",
-            "sedano_rapa_celeriac",
             "shiitake_shiitake",
             "spinacio_spinach",
             "susina_plum",
@@ -4206,6 +4211,7 @@
         "site_url": "https://pixabay.com/",
         "short_name": "Pixabay",
         "favicon": "pixabay.png",
+        "favicon_dark": false,
         "publisher": {
           "it": "Pixabay",
           "en": "Pixabay"
@@ -4213,8 +4219,7 @@
         "title": {
           "it": "Foto Libere",
           "en": "Free Photos"
-        },
-        "favicon_dark": false
+        }
       },
       {
         "key": "usda_flavonoids",
@@ -4356,6 +4361,7 @@
         "site_url": "https://www.ars.usda.gov/",
         "short_name": "USDA Flavonoidi",
         "favicon": "usda_hb66.png",
+        "favicon_dark": true,
         "publisher": {
           "it": "USDA ARS",
           "en": "USDA ARS"
@@ -4363,8 +4369,7 @@
         "title": {
           "it": "Contenuto di Flavonoidi degli Alimenti (R3.3)",
           "en": "Flavonoid Content of Selected Foods (R3.3)"
-        },
-        "favicon_dark": true
+        }
       },
       {
         "key": "phenol_explorer",
@@ -4495,6 +4500,7 @@
         "site_url": "http://phenol-explorer.eu/",
         "short_name": "Phenol-Explorer",
         "favicon": "phenol_explorer.png",
+        "favicon_dark": false,
         "publisher": {
           "it": "INRAE",
           "en": "INRAE"
@@ -4502,8 +4508,7 @@
         "title": {
           "it": "Phenol-Explorer - Polifenoli negli Alimenti",
           "en": "Phenol-Explorer - Polyphenols in Foods"
-        },
-        "favicon_dark": false
+        }
       },
       {
         "key": "eu_plant_variety_portal",
@@ -4631,6 +4636,7 @@
         "site_url": "https://ec.europa.eu/",
         "short_name": "EU Plant Variety Portal",
         "favicon": "eambrosia.png",
+        "favicon_dark": false,
         "publisher": {
           "it": "Commissione Europea",
           "en": "European Commission"
@@ -4638,8 +4644,7 @@
         "title": {
           "it": "Catalogo Comune delle Varietà",
           "en": "Common Catalogue of Varieties"
-        },
-        "favicon_dark": false
+        }
       },
       {
         "key": "ieo_smartfood_portions",
@@ -4836,6 +4841,7 @@
         "site_url": "https://www.smartfood.ieo.it/",
         "short_name": "IEO SmartFood",
         "favicon": "ieo_smartfood_portions.png",
+        "favicon_dark": false,
         "publisher": {
           "it": "IEO SmartFood",
           "en": "IEO SmartFood"
@@ -4843,8 +4849,7 @@
         "title": {
           "it": "Porzioni e Frequenze di Consumo",
           "en": "Portions and Frequencies"
-        },
-        "favicon_dark": false
+        }
       },
       {
         "key": "su_eatable_life",
@@ -5019,6 +5024,7 @@
         "site_url": "https://doi.org/",
         "short_name": "SU-EATABLE LIFE",
         "favicon": "su_eatable_life.png",
+        "favicon_dark": false,
         "publisher": {
           "it": "SU-EATABLE LIFE",
           "en": "SU-EATABLE LIFE"
@@ -5026,8 +5032,7 @@
         "title": {
           "it": "Impronte di Carbonio e Idrica degli Alimenti",
           "en": "Carbon and Water Footprints of Foods"
-        },
-        "favicon_dark": false
+        }
       },
       {
         "key": "masaf_pat",
@@ -5196,6 +5201,7 @@
         "site_url": "https://www.masaf.gov.it/",
         "short_name": "MASAF PAT",
         "favicon": "masaf_pat.png",
+        "favicon_dark": false,
         "publisher": {
           "it": "MASAF",
           "en": "MASAF"
@@ -5203,8 +5209,7 @@
         "title": {
           "it": "Prodotti Agroalimentari Tradizionali (XXVI Revisione)",
           "en": "Traditional Agri-Food Products (26th Revision)"
-        },
-        "favicon_dark": false
+        }
       },
       {
         "key": "agribalyse",
@@ -5256,6 +5261,7 @@
         "site_url": "https://data.ademe.fr/",
         "short_name": "AGRIBALYSE",
         "favicon": "agribalyse.png",
+        "favicon_dark": false,
         "publisher": {
           "it": "ADEME",
           "en": "ADEME"
@@ -5263,8 +5269,7 @@
         "title": {
           "it": "AGRIBALYSE 3.1 - Impatti Ambientali degli Alimenti",
           "en": "AGRIBALYSE 3.1 - Environmental Impacts of Food"
-        },
-        "favicon_dark": false
+        }
       },
       {
         "key": "austria_gesundheitsportal",
@@ -5309,6 +5314,7 @@
         "site_url": "https://www.gesundheit.gv.at/",
         "short_name": "Gesundheitsportal",
         "favicon": "austria_gesundheitsportal.png",
+        "favicon_dark": false,
         "publisher": {
           "it": "Gesundheitsportal (Austria)",
           "en": "Gesundheitsportal (Austria)"
@@ -5316,8 +5322,7 @@
         "title": {
           "it": "Calendario Stagionale",
           "en": "Seasonal Calendar"
-        },
-        "favicon_dark": false
+        }
       },
       {
         "key": "uc_davis_storing_guide",
@@ -5470,6 +5475,7 @@
         "site_url": "https://homeorchard.ucanr.edu/",
         "short_name": "UC Davis (Casa)",
         "favicon": "uc_davis.png",
+        "favicon_dark": false,
         "publisher": {
           "it": "UC Davis",
           "en": "UC Davis"
@@ -5477,8 +5483,7 @@
         "title": {
           "it": "Conservare Frutta e Verdura per un Gusto Migliore",
           "en": "Storing Fresh Fruits and Vegetables for Better Taste"
-        },
-        "favicon_dark": false
+        }
       },
       {
         "key": "iss_istisan_09_47",
@@ -5524,6 +5529,7 @@
         "site_url": "https://www.iss.it/",
         "short_name": "ISS",
         "favicon": "iss_istisan_09_47.png",
+        "favicon_dark": false,
         "publisher": {
           "it": "Istituto Superiore di Sanità",
           "en": "Italian National Institute of Health"
@@ -5531,8 +5537,7 @@
         "title": {
           "it": "Rapporti ISTISAN 09/47 - Carenza di G6PD e Favismo",
           "en": "ISTISAN Report 09/47 - G6PD Deficiency and Favism"
-        },
-        "favicon_dark": false
+        }
       },
       {
         "key": "legge_752_1985",
@@ -5577,6 +5582,7 @@
         "site_url": "https://www.normattiva.it/",
         "short_name": "Legge 752/1985",
         "favicon": "legge_752_1985.png",
+        "favicon_dark": false,
         "publisher": {
           "it": "Legge 752/1985",
           "en": "Italian Law 752/1985"
@@ -5584,8 +5590,7 @@
         "title": {
           "it": "Normativa Quadro sui Tartufi",
           "en": "Framework Law on Truffles"
-        },
-        "favicon_dark": false
+        }
       },
       {
         "key": "provincia_cuneo_funghi",
@@ -5631,6 +5636,7 @@
         "site_url": "https://natura.provincia.cuneo.it/",
         "short_name": "Provincia di Cuneo",
         "favicon": "provincia_cuneo_funghi.png",
+        "favicon_dark": false,
         "publisher": {
           "it": "Provincia di Cuneo",
           "en": "Province of Cuneo"
@@ -5638,8 +5644,7 @@
         "title": {
           "it": "Schede dei Funghi Commestibili",
           "en": "Edible Mushroom Sheets"
-        },
-        "favicon_dark": false
+        }
       },
       {
         "key": "bur_emilia_romagna_amarene",
@@ -5683,6 +5688,7 @@
         "site_url": "https://bur.regione.emilia-romagna.it/",
         "short_name": "BUR Emilia-Romagna",
         "favicon": "bur_emilia_romagna_amarene.png",
+        "favicon_dark": false,
         "publisher": {
           "it": "Regione Emilia-Romagna",
           "en": "Emilia-Romagna Region"
@@ -5690,8 +5696,7 @@
         "title": {
           "it": "Disciplinare IGP Amarene Brusche di Modena",
           "en": "Amarene Brusche di Modena PGI Specification"
-        },
-        "favicon_dark": false
+        }
       },
       {
         "key": "biblioteca_bertoliana",
@@ -5735,6 +5740,7 @@
         "site_url": "https://www.bibliotecabertoliana.it/",
         "short_name": "Biblioteca Bertoliana",
         "favicon": "biblioteca_bertoliana.png",
+        "favicon_dark": false,
         "publisher": {
           "it": "Biblioteca Bertoliana",
           "en": "Bertoliana Library"
@@ -5742,8 +5748,7 @@
         "title": {
           "it": "Scheda Botanica del Lampascione",
           "en": "Botanical Sheet of the Tassel Hyacinth"
-        },
-        "favicon_dark": false
+        }
       },
       {
         "key": "naturasi",
@@ -5787,6 +5792,7 @@
         "site_url": "https://www.naturasi.it/",
         "short_name": "NaturaSì",
         "favicon": "naturasi.png",
+        "favicon_dark": false,
         "publisher": {
           "it": "NaturaSì",
           "en": "NaturaSì"
@@ -5794,8 +5800,7 @@
         "title": {
           "it": "Frutta e Verdura di Stagione",
           "en": "Seasonal Fruit and Vegetables"
-        },
-        "favicon_dark": false
+        }
       },
       {
         "key": "eea_biogeo",
@@ -5829,6 +5834,7 @@
         "site_url": "https://www.eea.europa.eu/",
         "short_name": "EEA",
         "favicon": "eea_biogeo.png",
+        "favicon_dark": true,
         "publisher": {
           "it": "Agenzia Europea dell'Ambiente",
           "en": "European Environment Agency"
@@ -5836,8 +5842,7 @@
         "title": {
           "it": "Regioni Biogeografiche d'Europa (2016)",
           "en": "Biogeographical Regions of Europe (2016)"
-        },
-        "favicon_dark": true
+        }
       },
       {
         "key": "fao_fnp77",
@@ -9888,12 +9893,12 @@
       "boreal"
     ],
     "seasonality_display_rules": {
-      "it": "Se per la zona scelta un prodotto non ha né dati né stima, l'app mostra \"Dati Non Disponibili\" (pallini grigi) e non lo indica mai come di stagione. Nel catalogo e nella ricerca il prodotto resta sempre visibile. Nelle liste del mese va in una sezione separata e chiusa, \"Senza Dati per Questa Zona (n)\", che non compare se è vuota; l'interruttore \"Includi Alimenti Senza Dati\" (spento di default) li riporta in fondo alla lista principale. Nella scheda del prodotto compare un \"Calendario di Riferimento\" preso dalla prima zona con dati veri nell'ordine di seasonality_reference_order (prima l'Italia), con la nota \"Non è la tua zona: indicazione generale.\"; mai da una stima, e solo se la zona scelta non ha un dato o una stima ≈ attiva.",
-      "en": "If a product has neither data nor an estimate for the chosen zone, the app shows \"No Data\" (grey dots) and never marks it as in season. In the catalogue and in search the product always stays visible. In monthly lists it goes into a separate, collapsed section, \"No Data for This Zone (n)\", which is hidden when empty; the \"Include Foods Without Data\" switch (off by default) puts them back at the end of the main list. The product page shows a \"Reference Calendar\" taken from the first zone with real data in seasonality_reference_order (Italy first), with the note \"Not your zone: general guidance.\"; never from an estimate, and only when the chosen zone has no data and no active ≈ estimate."
+      "it": "Se per la zona scelta un alimento non ha né dati né stima, l'app mostra \"Dati Non Disponibili\" (pallini grigi) e non lo indica mai come di stagione. Nel catalogo e nella ricerca l'alimento resta sempre visibile. Nelle liste del mese va in una sezione separata e chiusa, \"Senza Dati per Questa Zona (n)\", che non compare se è vuota; l'interruttore \"Includi Alimenti Senza Dati\" (spento di default) li riporta in fondo alla lista principale. Nella scheda dell'alimento compare un \"Calendario di Riferimento\" preso dalla prima zona con dati veri nell'ordine di seasonality_reference_order (prima l'Italia), con la nota \"Non è la tua zona: indicazione generale.\"; mai da una stima, e solo se la zona scelta non ha un dato o una stima ≈ attiva.",
+      "en": "If a food has neither data nor an estimate for the chosen zone, the app shows \"No Data\" (grey dots) and never marks it as in season. In the catalogue and in search the food always stays visible. In monthly lists it goes into a separate, collapsed section, \"No Data for This Zone (n)\", which is hidden when empty; the \"Include Foods Without Data\" switch (off by default) puts them back at the end of the main list. The food page shows a \"Reference Calendar\" taken from the first zone with real data in seasonality_reference_order (Italy first), with the note \"Not your zone: general guidance.\"; never from an estimate, and only when the chosen zone has no data and no active ≈ estimate."
     },
     "ethylene_rules": {
-      "it": "Classe di produzione di etilene da USDA HB66 (µL/kg·h a 20 °C): <0,1 molto bassa, 0,1-1 bassa, 1-10 moderata, 10-100 alta, >100 molto alta; un valore \"<x\" è letto come x/2. produces_ethylene = classe almeno moderata. keep_away_from = solo i produttori con classe alta o superiore, per i prodotti sensibili all'etilene. L'avviso \"incompatibilità nella spesa\" usa keep_away_from: segnala la coppia A-B quando B è nella lista di A.",
-      "en": "Ethylene production class from USDA HB66 (µL/kg·h at 20 °C): <0.1 very low, 0.1-1 low, 1-10 moderate, 10-100 high, >100 very high; a value \"<x\" is read as x/2. produces_ethylene = class moderate or above. keep_away_from = only producers of high class or above, for ethylene-sensitive produce. The \"incompatibility in your shopping\" warning uses keep_away_from: it flags the pair A-B when B is in A's list."
+      "it": "Classe di produzione di etilene da USDA HB66 (µL/kg·h a 20 °C): <0,1 molto bassa, 0,1-1 bassa, 1-10 moderata, 10-100 alta, >100 molto alta; un valore \"<x\" è letto come x/2. produces_ethylene = classe almeno moderata. keep_away_from = solo i produttori con classe alta o superiore, per gli alimenti sensibili all'etilene. L'avviso \"incompatibilità nella spesa\" usa keep_away_from: segnala la coppia A-B quando B è nella lista di A.",
+      "en": "Ethylene production class from USDA HB66 (µL/kg·h at 20 °C): <0.1 very low, 0.1-1 low, 1-10 moderate, 10-100 high, >100 very high; a value \"<x\" is read as x/2. produces_ethylene = class moderate or above. keep_away_from = only producers of high class or above, for ethylene-sensitive foods. The \"incompatibility in your shopping\" warning uses keep_away_from: it flags the pair A-B when B is in A's list."
     },
     "seasonality_curve_method": {
       "it": "Curva stagionale per le macro-aree italiane (revisione 12/11/2026). In ogni periodo continuo di stagione il primo mese è \"primizia\", l'ultimo \"fine stagione\"; il picco sono i mesi interni che cadono nella raccolta in pieno campo di Orto da Coltivare (per i prodotti da conservazione, i mesi di raccolta), altrimenti il terzo centrale del periodo. Periodi di 1 mese: picco; di 2: picco e fine stagione. Caso 1 (deperibili estivi, erbe, piccoli frutti): stagione allineata alla raccolta in pieno campo. Caso 2: un mese isolato fuori stagione si chiude con \"fine stagione\"; due mesi si chiudono se un'altra macro-area è di stagione; restano le pause reali (rabarbaro e crescione d'estate, aglio e pera tra fine scorte e nuovo raccolto). Caso 3 (conservazione naturale): raccolta e disponibilità distinte, spiegate in availability_note. Le curve con un picco già documentato da almeno due fonti concordi non sono modificate. Ogni curva calcolata ha curve_basis.",
@@ -15336,7 +15341,6 @@
               "images"
             ],
             "urls": [
-              "https://pixabay.com/photos/asparagus-green-asparagus-green-raw-2178164/",
               "https://pixabay.com/photos/asparagus-food-vegetable-produce-7749290/",
               "https://pixabay.com/photos/asparagus-plants-field-vegetable-6468205/"
             ],
@@ -17870,17 +17874,6 @@
             "local_files": []
           },
           {
-            "source_key": "unsplash",
-            "name": "Unsplash API",
-            "topics": [
-              "images"
-            ],
-            "urls": [
-              "https://unsplash.com/photos/close-up-photography-of-green-and-purple-vegetables-5XXfyMMan84?utm_source=peak_season&utm_medium=referral"
-            ],
-            "local_files": []
-          },
-          {
             "source_key": "pixabay",
             "name": "Pixabay API",
             "topics": [
@@ -17891,6 +17884,20 @@
               "https://pixabay.com/photos/artichoke-cynara-scolymus-medicinal-4559730/",
               "https://pixabay.com/photos/artichoke-cynara-cardunculus-thistle-8824434/",
               "https://pixabay.com/photos/artichokes-blossom-bloom-vegetables-5401152/"
+            ],
+            "local_files": []
+          },
+          {
+            "source_key": "wikimedia",
+            "name": "Wikimedia Commons API",
+            "topics": [
+              "images"
+            ],
+            "urls": [
+              "https://commons.wikimedia.org/wiki/File:Artichoke_stack.JPG",
+              "https://commons.wikimedia.org/wiki/File:Valencia_market_-_artichokes.jpg",
+              "https://commons.wikimedia.org/wiki/File:Ripe_artichoke_flowers.jpg",
+              "https://commons.wikimedia.org/wiki/File:Maltese_artichoke.jpg"
             ],
             "local_files": []
           }
@@ -20465,6 +20472,22 @@
             "local_files": []
           },
           {
+            "source_key": "wikimedia",
+            "name": "Wikimedia Commons API",
+            "topics": [
+              "images"
+            ],
+            "urls": [
+              "https://commons.wikimedia.org/wiki/File:Carrots_-_Daucus_carota_subsp._sativus.jpg",
+              "https://commons.wikimedia.org/wiki/File:Carrots_at_Ljubljana_Central_Market.JPG",
+              "https://commons.wikimedia.org/wiki/File:10_heriloom_carrots.jpg",
+              "https://commons.wikimedia.org/wiki/File%3ADaucus_carota_-_Prof._Dr._Thom%C3%A9-s_Flora_von_Deutschland_%28Pl._386%29_clean.jpg",
+              "https://commons.wikimedia.org/wiki/File%3ADaucus_carota_Sturm12033.jpg",
+              "https://commons.wikimedia.org/wiki/File%3ADaucus_carota_%E2%80%94_Flora_Batava_%E2%80%94_Volume_v2.jpg"
+            ],
+            "local_files": []
+          },
+          {
             "source_key": "unsplash",
             "name": "Unsplash API",
             "topics": [
@@ -20482,22 +20505,8 @@
               "images"
             ],
             "urls": [
-              "https://pixabay.com/photos/carrots-vegetables-healthy-155708/",
-              "https://pixabay.com/photos/carrot-landing-ridge-young-green-5300438/",
-              "https://pixabay.com/photos/carrot-growth-vegetables-1565597/"
-            ],
-            "local_files": []
-          },
-          {
-            "source_key": "wikimedia",
-            "name": "Wikimedia Commons API",
-            "topics": [
-              "images"
-            ],
-            "urls": [
-              "https://commons.wikimedia.org/wiki/File%3ADaucus_carota_-_Prof._Dr._Thom%C3%A9-s_Flora_von_Deutschland_%28Pl._386%29_clean.jpg",
-              "https://commons.wikimedia.org/wiki/File%3ADaucus_carota_Sturm12033.jpg",
-              "https://commons.wikimedia.org/wiki/File%3ADaucus_carota_%E2%80%94_Flora_Batava_%E2%80%94_Volume_v2.jpg"
+              "https://pixabay.com/photos/carrot-growth-vegetables-1565597/",
+              "https://pixabay.com/photos/carrots-vegetables-healthy-155708/"
             ],
             "local_files": []
           }
@@ -22832,19 +22841,29 @@
             "local_files": []
           },
           {
+            "source_key": "wikimedia",
+            "name": "Wikimedia Commons API",
+            "topics": [
+              "images"
+            ],
+            "urls": [
+              "https://commons.wikimedia.org/wiki/File:Beet_root.JPG",
+              "https://commons.wikimedia.org/wiki/File%3ABeetroot_Plants_Hullathy_Nov24_A7CR_05174.jpg"
+            ],
+            "local_files": []
+          },
+          {
             "source_key": "pixabay",
             "name": "Pixabay API",
             "topics": [
               "images"
             ],
             "urls": [
-              "https://pixabay.com/photos/beetroot-beets-vegetables-market-3440339/",
-              "https://pixabay.com/photos/beetroot-food-diet-vegetable-687251/",
               "https://pixabay.com/photos/beetroot-vegetables-healthy-3463259/",
+              "https://pixabay.com/photos/beetroot-beets-vegetables-market-3440339/",
               "https://pixabay.com/photos/beetroot-beets-vegetables-3490809/",
               "https://pixabay.com/photos/drops-beetroot-leaf-garden-leaves-2435136/",
-              "https://pixabay.com/photos/beetroot-vegetables-plant-field-3648330/",
-              "https://pixabay.com/photos/beetroot-vaihannes-vegetables-beet-3150856/"
+              "https://pixabay.com/photos/beetroot-vegetables-plant-field-3648330/"
             ],
             "local_files": []
           },
@@ -22856,17 +22875,6 @@
             ],
             "urls": [
               "https://unsplash.com/photos/freshly-cut-beets-displayed-in-macro-close-up-v-8GWPhPQfI?utm_source=peak_season&utm_medium=referral"
-            ],
-            "local_files": []
-          },
-          {
-            "source_key": "wikimedia",
-            "name": "Wikimedia Commons API",
-            "topics": [
-              "images"
-            ],
-            "urls": [
-              "https://commons.wikimedia.org/wiki/File%3ABeetroot_Plants_Hullathy_Nov24_A7CR_05174.jpg"
             ],
             "local_files": []
           }
@@ -25171,9 +25179,8 @@
               "images"
             ],
             "urls": [
-              "https://pixabay.com/photos/chard-beta-vulgaris-vegetable-plant-3689659/",
-              "https://pixabay.com/photos/swiss-chard-vegetable-kitchen-garden-3641280/",
               "https://pixabay.com/photos/chard-vegetables-food-6563454/",
+              "https://pixabay.com/photos/chard-beta-vulgaris-vegetable-plant-3689659/",
               "https://pixabay.com/photos/chard-food-plant-vegetables-163105/",
               "https://pixabay.com/photos/leaves-chard-vegetable-agriculture-7525359/",
               "https://pixabay.com/photos/chard-vegetable-plant-1580676/",
@@ -26989,6 +26996,18 @@
             ],
             "urls": [
               "https://www.fondazioneslowfood.com/it/presidi-slow-food/cardo-gobbo-di-nizza-monferrato/"
+            ],
+            "local_files": []
+          },
+          {
+            "source_key": "wikimedia",
+            "name": "Wikimedia Commons API",
+            "topics": [
+              "images"
+            ],
+            "urls": [
+              "https://commons.wikimedia.org/wiki/File:Cynara-cardunculus-Sitia-Crete-Greece-2.jpg",
+              "https://commons.wikimedia.org/wiki/File:Cynara_cardunculus_Prague_2011_4.jpg"
             ],
             "local_files": []
           },
@@ -29252,9 +29271,22 @@
               "images"
             ],
             "urls": [
-              "https://pixabay.com/photos/brussels-sprouts-vegetables-sprouts-22009/",
-              "https://pixabay.com/photos/brussels-sprouts-green-round-raw-3100702/",
-              "https://pixabay.com/photos/brussels-sprouts-vegetables-455967/"
+              "https://pixabay.com/photos/brussels-sprouts-vegetables-sprouts-22009/"
+            ],
+            "local_files": []
+          },
+          {
+            "source_key": "wikimedia",
+            "name": "Wikimedia Commons API",
+            "topics": [
+              "images"
+            ],
+            "urls": [
+              "https://commons.wikimedia.org/wiki/File:Brassica_oleracea_var._gemmifera_%27Red%27_kz01.jpg",
+              "https://commons.wikimedia.org/wiki/File:Rosenkohl_Brassica_oleracea.jpg",
+              "https://commons.wikimedia.org/wiki/File:Chou_de_Bruxelles_nain_Vilmorin-Andrieux_1904.png",
+              "https://commons.wikimedia.org/wiki/File:Chou_de_Bruxelles_demi-nain_de_la_Halle_Vilmorin-Andrieux_1904.png",
+              "https://commons.wikimedia.org/wiki/File:Chou_de_Bruxelles_ordinaire_Vilmorin-Andrieux_1904.png"
             ],
             "local_files": []
           }
@@ -31754,12 +31786,11 @@
             ],
             "urls": [
               "https://pixabay.com/photos/cauliflower-fruit-vegetable-healthy-6757483/",
-              "https://pixabay.com/photos/cauliflower-broccoli-vegetable-10005684/",
               "https://pixabay.com/photos/cauliflower-vegetable-food-5538616/",
               "https://pixabay.com/photos/cauliflower-vegetables-food-nature-9923626/",
               "https://pixabay.com/photos/cauliflower-vegetable-food-broccoli-9627690/",
-              "https://pixabay.com/photos/cauliflower-cabbage-flower-food-5406022/",
-              "https://pixabay.com/photos/cauliflower-vegetables-food-1465732/"
+              "https://pixabay.com/photos/cauliflower-vegetables-food-1465732/",
+              "https://pixabay.com/photos/cauliflower-cabbage-flower-food-5406022/"
             ],
             "local_files": []
           }
@@ -34219,10 +34250,9 @@
               "images"
             ],
             "urls": [
+              "https://pixabay.com/photos/broccoli-vegetable-health-fresh-10449881/",
               "https://pixabay.com/photos/vegetables-broccoli-cabbage-market-673181/",
               "https://pixabay.com/photos/broccoli-vegetable-food-1238250/",
-              "https://pixabay.com/photos/broccoli-vegetable-slate-food-6259464/",
-              "https://pixabay.com/photos/broccoli-vegetable-health-fresh-10449881/",
               "https://pixabay.com/photos/broccoli-vegetable-plant-fresh-494754/",
               "https://pixabay.com/photos/broccoli-vegetable-green-vegetable-7744338/"
             ],
@@ -36611,27 +36641,28 @@
             "local_files": []
           },
           {
-            "source_key": "pixabay",
-            "name": "Pixabay API",
-            "topics": [
-              "images"
-            ],
-            "urls": [
-              "https://pixabay.com/photos/cabbage-green-leaves-vegetable-9977603/",
-              "https://pixabay.com/photos/cabbage-herb-white-cabbage-3722517/",
-              "https://pixabay.com/photos/cabbage-food-vegetable-costs-7191817/",
-              "https://pixabay.com/photos/cabbage-vegetable-leaves-green-dew-3629774/"
-            ],
-            "local_files": []
-          },
-          {
             "source_key": "wikimedia",
             "name": "Wikimedia Commons API",
             "topics": [
               "images"
             ],
             "urls": [
-              "https://commons.wikimedia.org/wiki/File%3ACabbage_in_a_stack.jpg"
+              "https://commons.wikimedia.org/wiki/File:Starr_070730-7852_Brassica_oleracea_var._capitata.jpg",
+              "https://commons.wikimedia.org/wiki/File:Brassica-oleracea-alba.JPG",
+              "https://commons.wikimedia.org/wiki/File:Starr_070618-7337_Brassica_oleracea_var._capitata.jpg",
+              "https://commons.wikimedia.org/wiki/File:Brassica_oleracea_convar._capitata_var._alba_(Wei%C3%9Fkohl)_2024-07-25_(01).jpg"
+            ],
+            "local_files": []
+          },
+          {
+            "source_key": "pixabay",
+            "name": "Pixabay API",
+            "topics": [
+              "images"
+            ],
+            "urls": [
+              "https://pixabay.com/photos/cabbage-herb-white-cabbage-3722517/",
+              "https://pixabay.com/photos/cabbage-food-vegetable-costs-7191817/"
             ],
             "local_files": []
           }
@@ -38851,36 +38882,26 @@
             "local_files": []
           },
           {
-            "source_key": "pixabay",
-            "name": "Pixabay API",
-            "topics": [
-              "images"
-            ],
-            "urls": [
-              "https://pixabay.com/photos/kale-fresh-healthy-green-food-1681646/",
-              "https://pixabay.com/photos/kale-a-vegetable-healthy-green-4511500/"
-            ],
-            "local_files": []
-          },
-          {
-            "source_key": "unsplash",
-            "name": "Unsplash API",
-            "topics": [
-              "images"
-            ],
-            "urls": [
-              "https://unsplash.com/photos/dark-green-kale-with-blurred-orange-peppers-behind-dLI5EJ67CR0?utm_source=peak_season&utm_medium=referral"
-            ],
-            "local_files": []
-          },
-          {
             "source_key": "wikimedia",
             "name": "Wikimedia Commons API",
             "topics": [
               "images"
             ],
             "urls": [
-              "https://commons.wikimedia.org/wiki/File%3ABrassica_-_Gardenology.org-IMG_0606_bbg09.jpg"
+              "https://commons.wikimedia.org/wiki/File:Kluse_-_Brassica_oleracea_var._palmifolia_-_Ostfriesische_Palme_03_ies.jpg",
+              "https://commons.wikimedia.org/wiki/File:Kluse_-_Brassica_oleracea_var._palmifolia_-_Ostfriesische_Palme_01_ies.jpg",
+              "https://commons.wikimedia.org/wiki/File:Chou_palmier_Vilmorin-Andrieux_1904.png"
+            ],
+            "local_files": []
+          },
+          {
+            "source_key": "pixabay",
+            "name": "Pixabay API",
+            "topics": [
+              "images"
+            ],
+            "urls": [
+              "https://pixabay.com/photos/kale-fresh-healthy-green-food-1681646/"
             ],
             "local_files": []
           }
@@ -41021,7 +41042,6 @@
             "urls": [
               "https://pixabay.com/photos/kohlrabi-vegetables-wild-cabbage-2266665/",
               "https://pixabay.com/photos/kohlrabi-leaves-vegetables-cabbage-3837895/",
-              "https://pixabay.com/photos/kohlrabi-healthy-fresh-vitamins-8036251/",
               "https://pixabay.com/photos/kohlrabi-turnip-cabbage-59730/",
               "https://pixabay.com/photos/kohlrabi-vegetables-garden-fresh-825413/"
             ],
@@ -43103,17 +43123,6 @@
               "https://pixabay.com/photos/savoy-cabbage-vegetable-food-6914495/"
             ],
             "local_files": []
-          },
-          {
-            "source_key": "wikimedia",
-            "name": "Wikimedia Commons API",
-            "topics": [
-              "images"
-            ],
-            "urls": [
-              "https://commons.wikimedia.org/wiki/File%3ABrassica_oleracea_var._sabauda_JdP.jpg"
-            ],
-            "local_files": []
           }
         ],
         "useful_links": [
@@ -44841,27 +44850,27 @@
             "local_files": []
           },
           {
-            "source_key": "pixabay",
-            "name": "Pixabay API",
-            "topics": [
-              "images"
-            ],
-            "urls": [
-              "https://pixabay.com/photos/chickpeas-ceci-food-nature-healthy-3663027/",
-              "https://pixabay.com/photos/roasted-chickpea-chickpeas-roasted-6757516/"
-            ],
-            "local_files": []
-          },
-          {
             "source_key": "wikimedia",
             "name": "Wikimedia Commons API",
             "topics": [
               "images"
             ],
             "urls": [
+              "https://commons.wikimedia.org/wiki/File:Chickpeas_-_Cicer_arietinum_-_%E0%B4%95%E0%B4%9F%E0%B4%B2.jpg",
               "https://commons.wikimedia.org/wiki/File%3ACicer_arietinum_noir_MHNT.BOT.2017.12.2.jpg",
-              "https://commons.wikimedia.org/wiki/File%3ACicer_arietinum_Taub129.png",
-              "https://commons.wikimedia.org/wiki/File%3ACicer_sativum_-_Cece_rosso_-_Poids_chiche._%28Chick_pea%2C_Garbanzo%29_%28NYPL_b14444147-1130776%29%281%29b.png"
+              "https://commons.wikimedia.org/wiki/File%3ACicer_sativum_-_Cece_rosso_-_Poids_chiche._%28Chick_pea%2C_Garbanzo%29_%28NYPL_b14444147-1130776%29%281%29b.png",
+              "https://commons.wikimedia.org/wiki/File:Cicer_arietinum_001.JPG"
+            ],
+            "local_files": []
+          },
+          {
+            "source_key": "pixabay",
+            "name": "Pixabay API",
+            "topics": [
+              "images"
+            ],
+            "urls": [
+              "https://pixabay.com/photos/roasted-chickpea-chickpeas-roasted-6757516/"
             ],
             "local_files": []
           }
@@ -47119,17 +47128,6 @@
             "local_files": []
           },
           {
-            "source_key": "unsplash",
-            "name": "Unsplash API",
-            "topics": [
-              "images"
-            ],
-            "urls": [
-              "https://unsplash.com/photos/cucumber-lot-2GiRcLP_jkI?utm_source=peak_season&utm_medium=referral"
-            ],
-            "local_files": []
-          },
-          {
             "source_key": "pixabay",
             "name": "Pixabay API",
             "topics": [
@@ -48983,8 +48981,8 @@
               "images"
             ],
             "urls": [
-              "https://commons.wikimedia.org/wiki/File%3ACichorium_intybus_var_intybus.jpg",
-              "https://commons.wikimedia.org/wiki/File%3ACichorium_intybus_var_intybus_clean_no-description.jpg"
+              "https://commons.wikimedia.org/wiki/File:Cichorium_intybus_sl9.jpg",
+              "https://commons.wikimedia.org/wiki/File%3ACichorium_intybus_var_intybus.jpg"
             ],
             "local_files": []
           }
@@ -50873,7 +50871,6 @@
               "images"
             ],
             "urls": [
-              "https://pixabay.com/photos/turnip-greens-vegetables-food-2554139/",
               "https://pixabay.com/photos/broccoli-turnip-greens-friarielli-4822674/"
             ],
             "local_files": []
@@ -53457,7 +53454,6 @@
               "images"
             ],
             "urls": [
-              "https://pixabay.com/photos/onion-vegetables-fresh-food-healthy-959922/",
               "https://pixabay.com/photos/onions-vegetables-food-nourishment-3207191/"
             ],
             "local_files": []
@@ -53469,8 +53465,10 @@
               "images"
             ],
             "urls": [
-              "https://commons.wikimedia.org/wiki/File%3AIllustration_Allium_schoenoprasum_and_Allium_cepa0_clean.jpg",
-              "https://commons.wikimedia.org/wiki/File%3ACamerarius_Zwibeln.jpg"
+              "https://commons.wikimedia.org/wiki/File:Allium_cepa_(2944502550).jpg",
+              "https://commons.wikimedia.org/wiki/File:Allium_cepa_15-p.bot-lilia.alliu-011.jpg",
+              "https://commons.wikimedia.org/wiki/File%3ACamerarius_Zwibeln.jpg",
+              "https://commons.wikimedia.org/wiki/File%3AIllustration_Allium_schoenoprasum_and_Allium_cepa0_clean.jpg"
             ],
             "local_files": []
           }
@@ -55685,26 +55683,26 @@
             "local_files": []
           },
           {
-            "source_key": "pixabay",
-            "name": "Pixabay API",
-            "topics": [
-              "images"
-            ],
-            "urls": [
-              "https://pixabay.com/photos/foods-onion-vegetable-ingredient-4869862/",
-              "https://pixabay.com/photos/onion-root-vegetable-growth-harvest-3706937/"
-            ],
-            "local_files": []
-          },
-          {
             "source_key": "wikimedia",
             "name": "Wikimedia Commons API",
             "topics": [
               "images"
             ],
             "urls": [
+              "https://commons.wikimedia.org/wiki/File:Red_onions_-_San_Francisco,_CA.jpg",
               "https://commons.wikimedia.org/wiki/File%3ACamerarius_Zwibeln.jpg",
               "https://commons.wikimedia.org/wiki/File%3AIllustration_Allium_schoenoprasum_and_Allium_cepa0_clean.jpg"
+            ],
+            "local_files": []
+          },
+          {
+            "source_key": "pixabay",
+            "name": "Pixabay API",
+            "topics": [
+              "images"
+            ],
+            "urls": [
+              "https://pixabay.com/photos/foods-onion-vegetable-ingredient-4869862/"
             ],
             "local_files": []
           }
@@ -58326,6 +58324,7 @@
             ],
             "urls": [
               "https://commons.wikimedia.org/wiki/File%3APinto_Beans_Seeds.jpg",
+              "https://commons.wikimedia.org/wiki/File:Phaseolus_vulgaris_MHNT.BOT.2016.24.73.jpg",
               "https://commons.wikimedia.org/wiki/File%3APhaseolus_Indicus_Aldrovandi_5-2_175.png"
             ],
             "local_files": []
@@ -60657,17 +60656,6 @@
             "local_files": []
           },
           {
-            "source_key": "unsplash",
-            "name": "Unsplash API",
-            "topics": [
-              "images"
-            ],
-            "urls": [
-              "https://unsplash.com/photos/green-kentucky-beans-2JDWDtCGREA?utm_source=peak_season&utm_medium=referral"
-            ],
-            "local_files": []
-          },
-          {
             "source_key": "pixabay",
             "name": "Pixabay API",
             "topics": [
@@ -60685,7 +60673,8 @@
               "images"
             ],
             "urls": [
-              "https://commons.wikimedia.org/wiki/File%3APhaseolus_Indicus_Aldrovandi_5-2_175.png"
+              "https://commons.wikimedia.org/wiki/File:Green_Beans_(Alabama_Extension).jpg",
+              "https://commons.wikimedia.org/wiki/File:Green_beans_in_a_wooden_box.jpg"
             ],
             "local_files": []
           }
@@ -62923,10 +62912,9 @@
               "images"
             ],
             "urls": [
+              "https://commons.wikimedia.org/wiki/File:Dicke_Bohne_(Vicia_faba)_erntereife_H%C3%BClsen,_Josef_Schlaghecken.jpg",
               "https://commons.wikimedia.org/wiki/File%3ABonen_Fuchs_1543_393.jpg",
-              "https://commons.wikimedia.org/wiki/File%3AIllustration_Vicia_faba0.jpg",
-              "https://commons.wikimedia.org/wiki/File%3ANaturalis_Biodiversity_Center_-_RMNH.ART.337_-_Pisum_sativum_-_Vicia_faba_-_Vigna_unguiculata_-_Duchesnea_chrysantha_-_Fragaria_sp._-_indet_-_Y%C5%ABshi_Ishizaki_-_Cock_Blomhoff_Collection_-_pencil_drawing_-_water_colour.jpg",
-              "https://commons.wikimedia.org/wiki/File%3ATen_seedlings_with_different_types_of_cotyledon_or_seed_leav_Wellcome_V0044555_%28cropped1%29.jpg"
+              "https://commons.wikimedia.org/wiki/File%3AIllustration_Vicia_faba0.jpg"
             ],
             "local_files": []
           }
@@ -65219,6 +65207,23 @@
             "local_files": []
           },
           {
+            "source_key": "wikimedia",
+            "name": "Wikimedia Commons API",
+            "topics": [
+              "images"
+            ],
+            "urls": [
+              "https://commons.wikimedia.org/wiki/File:Stack_of_fennel.jpg",
+              "https://commons.wikimedia.org/wiki/File:Fenouil.jpg",
+              "https://commons.wikimedia.org/wiki/File:-2019-03-07_Fennel_(Foeniculum),_Trimingham_(1).JPG",
+              "https://commons.wikimedia.org/wiki/File:-2019-03-07_Fennel_(Foeniculum),_Trimingham_(2).JPG",
+              "https://commons.wikimedia.org/wiki/File%3AK%C3%B6hler_Foeniculum.jpg",
+              "https://commons.wikimedia.org/wiki/File%3ABrunfels_Fenchel.jpg",
+              "https://commons.wikimedia.org/wiki/File%3AIllustration_Foeniculum_vulgare1.jpg"
+            ],
+            "local_files": []
+          },
+          {
             "source_key": "pixabay",
             "name": "Pixabay API",
             "topics": [
@@ -65227,19 +65232,6 @@
             "urls": [
               "https://pixabay.com/photos/fennel-vegetables-produce-6947467/",
               "https://pixabay.com/photos/vegetables-fennel-forget-old-green-2924244/"
-            ],
-            "local_files": []
-          },
-          {
-            "source_key": "wikimedia",
-            "name": "Wikimedia Commons API",
-            "topics": [
-              "images"
-            ],
-            "urls": [
-              "https://commons.wikimedia.org/wiki/File%3AK%C3%B6hler_Foeniculum.jpg",
-              "https://commons.wikimedia.org/wiki/File%3ABrunfels_Fenchel.jpg",
-              "https://commons.wikimedia.org/wiki/File%3AIllustration_Foeniculum_vulgare1.jpg"
             ],
             "local_files": []
           }
@@ -67744,6 +67736,18 @@
             "local_files": []
           },
           {
+            "source_key": "wikimedia",
+            "name": "Wikimedia Commons API",
+            "topics": [
+              "images"
+            ],
+            "urls": [
+              "https://commons.wikimedia.org/wiki/File:Iceberg_lettuce_in_Poplar_Farmhouse.jpg",
+              "https://commons.wikimedia.org/wiki/File:Lettuce_%22Concept%22_(8070448172).jpg"
+            ],
+            "local_files": []
+          },
+          {
             "source_key": "pixabay",
             "name": "Pixabay API",
             "topics": [
@@ -67751,20 +67755,8 @@
             ],
             "urls": [
               "https://pixabay.com/photos/lettuce-cos-lettuce-romaine-lettuce-7487145/",
-              "https://pixabay.com/photos/lettuce-plant-vegetable-5541474/",
-              "https://pixabay.com/photos/lettuce-garden-greens-agriculture-7796410/"
-            ],
-            "local_files": []
-          },
-          {
-            "source_key": "wikimedia",
-            "name": "Wikimedia Commons API",
-            "topics": [
-              "images"
-            ],
-            "urls": [
-              "https://commons.wikimedia.org/wiki/File%3ALettuce_Mini_Heads_%287331119710%29.jpg",
-              "https://commons.wikimedia.org/wiki/File%3ALactuca_sativa_var._angustana_-_tablica_2_z_Rocznika_Wydzia%C5%82u_Lekarskiego_w_UJ_1840_T3.jpg"
+              "https://pixabay.com/photos/lettuce-garden-greens-agriculture-7796410/",
+              "https://pixabay.com/photos/lettuce-plant-vegetable-5541474/"
             ],
             "local_files": []
           }
@@ -69983,6 +69975,18 @@
             "local_files": []
           },
           {
+            "source_key": "wikimedia",
+            "name": "Wikimedia Commons API",
+            "topics": [
+              "images"
+            ],
+            "urls": [
+              "https://commons.wikimedia.org/wiki/File:Lactuca_sativa_2.jpg",
+              "https://commons.wikimedia.org/wiki/File:AlfaceDSC7218.jpg"
+            ],
+            "local_files": []
+          },
+          {
             "source_key": "pixabay",
             "name": "Pixabay API",
             "topics": [
@@ -69991,18 +69995,6 @@
             "urls": [
               "https://pixabay.com/photos/green-lettuce-leaves-garden-foliage-1710328/",
               "https://pixabay.com/photos/salad-oak-leaf-lettuce-vegetables-4665745/"
-            ],
-            "local_files": []
-          },
-          {
-            "source_key": "wikimedia",
-            "name": "Wikimedia Commons API",
-            "topics": [
-              "images"
-            ],
-            "urls": [
-              "https://commons.wikimedia.org/wiki/File%3ALactuca_sativa_var._angustana_-_tablica_1_z_Rocznika_Wydzia%C5%82u_Lekarskiego_w_UJ_1840_T3.jpg",
-              "https://commons.wikimedia.org/wiki/File%3ALactuca_sativa_-_001x.jpg"
             ],
             "local_files": []
           }
@@ -71793,8 +71785,8 @@
               "images"
             ],
             "urls": [
-              "https://commons.wikimedia.org/wiki/File%3AProf._Dr._Thom%C3%A9%27s_Flora_von_Deutschland%2C_%C3%96sterreich_und_der_Schweiz%2C_in_Wort_und_Bild%2C_f%C3%BCr_Schule_und_Haus%3B_mit_..._Tafeln_..._von_Walter_M%C3%BCller_%28Pl._450%29_%287982430575%29a.png",
-              "https://commons.wikimedia.org/wiki/File%3ABrown_lentil444.jpg"
+              "https://commons.wikimedia.org/wiki/File%3ABrown_lentil444.jpg",
+              "https://commons.wikimedia.org/wiki/File%3AProf._Dr._Thom%C3%A9%27s_Flora_von_Deutschland%2C_%C3%96sterreich_und_der_Schweiz%2C_in_Wort_und_Bild%2C_f%C3%BCr_Schule_und_Haus%3B_mit_..._Tafeln_..._von_Walter_M%C3%BCller_%28Pl._450%29_%287982430575%29a.png"
             ],
             "local_files": []
           }
@@ -76176,17 +76168,6 @@
             "local_files": []
           },
           {
-            "source_key": "wikimedia",
-            "name": "Wikimedia Commons API",
-            "topics": [
-              "images"
-            ],
-            "urls": [
-              "https://commons.wikimedia.org/wiki/File%3APastinaca_sativa_Sturm28.jpg"
-            ],
-            "local_files": []
-          },
-          {
             "source_key": "pixabay",
             "name": "Pixabay API",
             "topics": [
@@ -76194,6 +76175,17 @@
             ],
             "urls": [
               "https://pixabay.com/photos/parsnip-vegetables-fresh-root-food-20320/"
+            ],
+            "local_files": []
+          },
+          {
+            "source_key": "wikimedia",
+            "name": "Wikimedia Commons API",
+            "topics": [
+              "images"
+            ],
+            "urls": [
+              "https://commons.wikimedia.org/wiki/File%3APastinaca_sativa_Sturm28.jpg"
             ],
             "local_files": []
           }
@@ -83857,7 +83849,6 @@
               "images"
             ],
             "urls": [
-              "https://pixabay.com/photos/peas-vegetables-green-food-healthy-1205673/",
               "https://pixabay.com/photos/peas-legumes-vegetables-diet-food-72339/",
               "https://pixabay.com/photos/peas-pods-green-flowers-vegetables-2469262/",
               "https://pixabay.com/photos/peas-vegetable-healthy-health-16803/",
@@ -86670,22 +86661,10 @@
               "https://pixabay.com/photos/tomatoes-vine-tomatoes-red-3121960/",
               "https://pixabay.com/photos/tomatoes-vine-tomatoes-red-3117502/",
               "https://pixabay.com/photos/tomatoes-red-green-summer-2048418/",
-              "https://pixabay.com/photos/tomatoes-red-two-on-a-branch-5247985/",
-              "https://pixabay.com/photos/tomatoes-vegetables-fresh-bush-5566741/",
-              "https://pixabay.com/photos/tomatoes-green-plant-close-up-7467255/",
               "https://pixabay.com/photos/fruit-tomato-vegetable-nature-200473/",
-              "https://pixabay.com/photos/tomatoes-cut-open-vegetables-macro-1303010/"
-            ],
-            "local_files": []
-          },
-          {
-            "source_key": "unsplash",
-            "name": "Unsplash API",
-            "topics": [
-              "images"
-            ],
-            "urls": [
-              "https://unsplash.com/photos/red-tomato-on-gray-concrete-surface-OlXUUQedQyM?utm_source=peak_season&utm_medium=referral"
+              "https://pixabay.com/photos/tomatoes-cut-open-vegetables-macro-1303010/",
+              "https://pixabay.com/photos/tomatoes-green-plant-close-up-7467255/",
+              "https://pixabay.com/photos/tomatoes-vegetables-fresh-bush-5566741/"
             ],
             "local_files": []
           }
@@ -89091,6 +89070,19 @@
               "https://www.fondazioneslowfood.com/it/arca-del-gusto-slow-food/porro-blu-di-solaize/"
             ],
             "local_files": []
+          },
+          {
+            "source_key": "wikimedia",
+            "name": "Wikimedia Commons API",
+            "topics": [
+              "images"
+            ],
+            "urls": [
+              "https://commons.wikimedia.org/wiki/File:Porree_(Allium_porrum)_junge_Pflanzen_in_einer_Dammkultur_-_Josef_Schlaghecken.jpg",
+              "https://commons.wikimedia.org/wiki/File:BlanchedYoungLeeks_(8324507691).jpg",
+              "https://commons.wikimedia.org/wiki/File:Daily_Nourishment.jpg"
+            ],
+            "local_files": []
           }
         ],
         "useful_links": [
@@ -91238,6 +91230,21 @@
               "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/details/EUGI00000013393",
               "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/details/EUGI00000013742",
               "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/details/EUGI00000013753"
+            ],
+            "local_files": []
+          },
+          {
+            "source_key": "wikimedia",
+            "name": "Wikimedia Commons API",
+            "topics": [
+              "images"
+            ],
+            "urls": [
+              "https://commons.wikimedia.org/wiki/File:Radicchio_Chioggia_Torino.jpg",
+              "https://commons.wikimedia.org/wiki/File:Radicchio_Treviso_Torino.jpg",
+              "https://commons.wikimedia.org/wiki/File:Chioggia_Radicchio.jpg",
+              "https://commons.wikimedia.org/wiki/File:Radiccio_near_the_Arsenale,_Venice.jpg",
+              "https://commons.wikimedia.org/wiki/File:Radicchio_(5680915288).jpg"
             ],
             "local_files": []
           }
@@ -97795,6 +97802,9 @@
               "images"
             ],
             "urls": [
+              "https://commons.wikimedia.org/wiki/File:Arugula_(51107429934).jpg",
+              "https://commons.wikimedia.org/wiki/File:Atlas_roslin_pl_Rokietta_siewna_123_6958.jpg",
+              "https://commons.wikimedia.org/wiki/File:Rucola_Bestand_erntefertig_-_15-05-2023.jpg",
               "https://commons.wikimedia.org/wiki/File%3AErucastrumsp_and_Eruca_sp_Sturm06035.jpg"
             ],
             "local_files": []
@@ -99790,10 +99800,10 @@
               "images"
             ],
             "urls": [
-              "https://pixabay.com/photos/shallot-shallots-noble-onion-onion-5770/",
               "https://pixabay.com/photos/onions-shallots-vegetable-food-7069990/",
-              "https://pixabay.com/photos/shallots-cook-vegetale-food-fresh-4720814/",
-              "https://pixabay.com/photos/shallot-small-red-onion-bunch-3271256/"
+              "https://pixabay.com/photos/shallot-small-red-onion-bunch-3271256/",
+              "https://pixabay.com/photos/shallot-shallots-noble-onion-onion-5770/",
+              "https://pixabay.com/photos/shallots-cook-vegetale-food-fresh-4720814/"
             ],
             "local_files": []
           },
@@ -102348,6 +102358,19 @@
               "https://pixabay.com/photos/celery-vegetable-agriculture-fresh-753293/"
             ],
             "local_files": []
+          },
+          {
+            "source_key": "wikimedia",
+            "name": "Wikimedia Commons API",
+            "topics": [
+              "images"
+            ],
+            "urls": [
+              "https://commons.wikimedia.org/wiki/File:C%C3%A9leri.jpg",
+              "https://commons.wikimedia.org/wiki/File:Celery_cross_section.jpg",
+              "https://commons.wikimedia.org/wiki/File:Apio_Hoja.jpg"
+            ],
+            "local_files": []
           }
         ],
         "useful_links": [
@@ -104772,18 +104795,8 @@
               "images"
             ],
             "urls": [
+              "https://commons.wikimedia.org/wiki/File:Pseudoperonospora_farinosa_f.sp._spinaciae_at_Spinacia_oleracea_(8).jpg",
               "https://commons.wikimedia.org/wiki/File%3AIllustration_Spinacia_oleracea1.jpg"
-            ],
-            "local_files": []
-          },
-          {
-            "source_key": "unsplash",
-            "name": "Unsplash API",
-            "topics": [
-              "images"
-            ],
-            "urls": [
-              "https://unsplash.com/photos/green-leaves-on-blue-plastic-bowl-4VMqrwYfmDw?utm_source=peak_season&utm_medium=referral"
             ],
             "local_files": []
           }
@@ -106828,6 +106841,12 @@
               "images"
             ],
             "urls": [
+              "https://commons.wikimedia.org/wiki/File:Boucheries_Andr%C3%A9_(Rillieux-la-Pape)_-_des_topinambours.jpg",
+              "https://commons.wikimedia.org/wiki/File:Topinambour.JPG",
+              "https://commons.wikimedia.org/wiki/File:Helianthus_tuberosus_2018-10-09_2774.jpg",
+              "https://commons.wikimedia.org/wiki/File:Topinambur_H2ase1.jpg",
+              "https://commons.wikimedia.org/wiki/File:Jerusalem_Artichokes_tubers.jpg",
+              "https://commons.wikimedia.org/wiki/File:Jerusalem_artichokes.jpg",
               "https://commons.wikimedia.org/wiki/File%3AHelianthus_tuberosus_-_001x.jpg"
             ],
             "local_files": []
@@ -108674,6 +108693,9 @@
               "images"
             ],
             "urls": [
+              "https://commons.wikimedia.org/wiki/File:Au_march%C3%A9_-_m%C3%A2che_2.JPG",
+              "https://commons.wikimedia.org/wiki/File:Wohnanlage_Ute-Strittmatter-Strasse_05.jpg",
+              "https://commons.wikimedia.org/wiki/File:Valerianella_locusta_116794382.jpg",
               "https://commons.wikimedia.org/wiki/File%3AIllustration_Valerianella_locusta0.jpg"
             ],
             "local_files": []
@@ -115336,10 +115358,10 @@
               "images"
             ],
             "urls": [
+              "https://commons.wikimedia.org/wiki/File%3APeanuts_%28Arachis_hypogaea%29_-_in_shell%2C_shell_cracked_open%2C_shelled%2C_peeled.jpg",
               "https://commons.wikimedia.org/wiki/File%3AArachis_hypogaea_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-163.jpg",
               "https://commons.wikimedia.org/wiki/File%3AArachis_hypogaea%2C_Caryocar_villosum.png",
-              "https://commons.wikimedia.org/wiki/File%3AArachis_hypogaea_Blanco1.157.png",
-              "https://commons.wikimedia.org/wiki/File%3APeanuts_%28Arachis_hypogaea%29_-_in_shell%2C_shell_cracked_open%2C_shelled%2C_peeled.jpg"
+              "https://commons.wikimedia.org/wiki/File%3AArachis_hypogaea_Blanco1.157.png"
             ],
             "local_files": []
           }
@@ -122175,8 +122197,8 @@
               "images"
             ],
             "urls": [
-              "https://pixabay.com/photos/apricots-fruits-food-harvest-fresh-3433818/",
               "https://pixabay.com/photos/apricots-fruit-fresh-vitamins-10348176/",
+              "https://pixabay.com/photos/apricots-fruits-food-harvest-fresh-3433818/",
               "https://pixabay.com/photos/fruit-apricots-still-life-healthy-374749/",
               "https://pixabay.com/photos/apricot-fruit-yummy-garden-4363217/",
               "https://pixabay.com/photos/apricots-sugar-apricots-peach-fruit-2527193/"
@@ -124353,6 +124375,20 @@
             "local_files": []
           },
           {
+            "source_key": "wikimedia",
+            "name": "Wikimedia Commons API",
+            "topics": [
+              "images"
+            ],
+            "urls": [
+              "https://commons.wikimedia.org/wiki/File:Picture_Oranges.jpg",
+              "https://commons.wikimedia.org/wiki/File%3AMandarin_Oranges_%28Citrus_Reticulata%29.jpg",
+              "https://commons.wikimedia.org/wiki/File%3APomological_Watercolor_POM00006609.jpg",
+              "https://commons.wikimedia.org/wiki/File%3APomological_Watercolor_POM00006446.jpg"
+            ],
+            "local_files": []
+          },
+          {
             "source_key": "unsplash",
             "name": "Unsplash API",
             "topics": [
@@ -124370,21 +124406,8 @@
               "images"
             ],
             "urls": [
-              "https://pixabay.com/photos/orange-fruit-food-health-healthy-5156683/",
-              "https://pixabay.com/photos/oranges-fruits-grove-orange-trees-1117628/"
-            ],
-            "local_files": []
-          },
-          {
-            "source_key": "wikimedia",
-            "name": "Wikimedia Commons API",
-            "topics": [
-              "images"
-            ],
-            "urls": [
-              "https://commons.wikimedia.org/wiki/File%3APomological_Watercolor_POM00006609.jpg",
-              "https://commons.wikimedia.org/wiki/File%3AMandarin_Oranges_%28Citrus_Reticulata%29.jpg",
-              "https://commons.wikimedia.org/wiki/File%3APomological_Watercolor_POM00006446.jpg"
+              "https://pixabay.com/photos/oranges-fruits-grove-orange-trees-1117628/",
+              "https://pixabay.com/photos/orange-fruit-food-health-healthy-5156683/"
             ],
             "local_files": []
           }
@@ -126298,17 +126321,6 @@
               "https://commons.wikimedia.org/wiki/File%3A%D0%A5%D1%83%D1%80%D0%BC%D0%B0-%D1%88%D0%B8%D1%88%D0%B1%D1%83%D1%80%D1%83%D0%BD_%28%C5%9Ei%C5%9F_burun_persimmons%29_%D0%BD%D0%BE%D1%8F%D0%B1%D1%80%D1%8C_2025_08.jpg",
               "https://commons.wikimedia.org/wiki/File%3AFuyu_Persimmon_%28Diospyros_Kaki%29.jpg",
               "https://commons.wikimedia.org/wiki/File%3APomological_Watercolor_POM00003827.jpg"
-            ],
-            "local_files": []
-          },
-          {
-            "source_key": "unsplash",
-            "name": "Unsplash API",
-            "topics": [
-              "images"
-            ],
-            "urls": [
-              "https://unsplash.com/photos/3-red-tomato-on-black-textile-wEjZtyvHs1w?utm_source=peak_season&utm_medium=referral"
             ],
             "local_files": []
           }
@@ -130767,19 +130779,6 @@
             "local_files": []
           },
           {
-            "source_key": "pixabay",
-            "name": "Pixabay API",
-            "topics": [
-              "images"
-            ],
-            "urls": [
-              "https://pixabay.com/photos/cherries-wet-washed-waterdrop-5360265/",
-              "https://pixabay.com/photos/berry-cherries-cherry-delicious-1836672/",
-              "https://pixabay.com/photos/cherries-waterdrop-raindrop-9879407/"
-            ],
-            "local_files": []
-          },
-          {
             "source_key": "wikimedia",
             "name": "Wikimedia Commons API",
             "topics": [
@@ -130789,6 +130788,19 @@
               "https://commons.wikimedia.org/wiki/File%3AFresh_Cherries_%28Unsplash%29.jpg",
               "https://commons.wikimedia.org/wiki/File%3APrunus_avium.png",
               "https://commons.wikimedia.org/wiki/File%3ALe_Merisier_ou_Cerisier_Sauvage_%28Prunus_avium%29%2C_par_Genevi%C3%A8ve_de_Nangis-Regnault_%281746-1802%29.jpg"
+            ],
+            "local_files": []
+          },
+          {
+            "source_key": "pixabay",
+            "name": "Pixabay API",
+            "topics": [
+              "images"
+            ],
+            "urls": [
+              "https://pixabay.com/photos/cherries-wet-washed-waterdrop-5360265/",
+              "https://pixabay.com/photos/berry-cherries-cherry-delicious-1836672/",
+              "https://pixabay.com/photos/cherries-waterdrop-raindrop-9879407/"
             ],
             "local_files": []
           },
@@ -132642,7 +132654,6 @@
             ],
             "urls": [
               "https://pixabay.com/photos/citrus-clementine-food-fresh-fruit-15779/",
-              "https://pixabay.com/photos/mandarins-clementines-fruit-3114765/",
               "https://pixabay.com/photos/oranges-mandarins-clementines-795634/",
               "https://pixabay.com/photos/mandarin-fruit-flavor-clementines-1884418/"
             ],
@@ -132655,19 +132666,9 @@
               "images"
             ],
             "urls": [
+              "https://commons.wikimedia.org/wiki/File:Fruit_Reference_-60.jpg",
               "https://commons.wikimedia.org/wiki/File%3AClementine_orange.jpg",
               "https://commons.wikimedia.org/wiki/File%3ACitrus_clementine.JPG"
-            ],
-            "local_files": []
-          },
-          {
-            "source_key": "unsplash",
-            "name": "Unsplash API",
-            "topics": [
-              "images"
-            ],
-            "urls": [
-              "https://unsplash.com/photos/oranges-on-top-of-gray-wooden-table-uiPaZkzjv64?utm_source=peak_season&utm_medium=referral"
             ],
             "local_files": []
           }
@@ -134856,12 +134857,9 @@
             ],
             "urls": [
               "https://pixabay.com/photos/figs-green-figs-green-real-coward-2691523/",
-              "https://pixabay.com/photos/fig-slice-food-fruit-organic-972271/",
               "https://pixabay.com/photos/fruit-figs-sweet-healthy-ripe-6316492/",
               "https://pixabay.com/photos/fig-fig-tree-fruit-sweet-nature-2612609/",
-              "https://pixabay.com/photos/fig-fruit-real-coward-fig-tree-929268/",
-              "https://pixabay.com/photos/fruit-figs-organic-healthy-vitamin-7383451/",
-              "https://pixabay.com/photos/figs-fruits-food-2619978/"
+              "https://pixabay.com/photos/fig-fruit-real-coward-fig-tree-929268/"
             ],
             "local_files": []
           },
@@ -137250,8 +137248,7 @@
               "https://pixabay.com/photos/strawberry-fruit-yummy-red-cute-272810/",
               "https://pixabay.com/photos/strawberry-red-fruit-ripe-fruit-3413972/",
               "https://pixabay.com/photos/strawberry-fruit-food-red-sweet-4942791/",
-              "https://pixabay.com/photos/fruit-strawberry-food-sweet-3248839/",
-              "https://pixabay.com/photos/strawberry-fruit-food-red-fruits-7475493/"
+              "https://pixabay.com/photos/fruit-strawberry-food-sweet-3248839/"
             ],
             "local_files": []
           },
@@ -137262,7 +137259,6 @@
               "images"
             ],
             "urls": [
-              "https://commons.wikimedia.org/wiki/File%3AFresh_and_ripe_strawberry_resting_in_an_open_palm_surrounded_by_natural_light.jpg",
               "https://commons.wikimedia.org/wiki/File%3AThe_Downton_strawberry_plant_%28Fragaria_cv.%29%3B_fruiting_stem_a_Wellcome_V0044479.jpg",
               "https://commons.wikimedia.org/wiki/File%3ATwo_strawberry_plants_%28Fragaria_cultivars%29%3B_fruit_and_flower_Wellcome_V0044250.jpg"
             ],
@@ -139173,6 +139169,21 @@
             "local_files": []
           },
           {
+            "source_key": "wikimedia",
+            "name": "Wikimedia Commons API",
+            "topics": [
+              "images"
+            ],
+            "urls": [
+              "https://commons.wikimedia.org/wiki/File:(kiwifruit_or_Chinese_gooseberry)_is_the_edible_berry_of_a_woody_vine_in_the_genus_Actinidia.JPG",
+              "https://commons.wikimedia.org/wiki/File%3AKiwi_%28Actinidia_chinensis%29_1_Luc_Viatour.jpg",
+              "https://commons.wikimedia.org/wiki/File%3AKiwifruit-Actinidia_deliciosa_half.jpg",
+              "https://commons.wikimedia.org/wiki/File:Actinidia_chinensis_-_Austins_Ferry.jpg",
+              "https://commons.wikimedia.org/wiki/File%3AActinidia_deliciosa_BYN.jpg"
+            ],
+            "local_files": []
+          },
+          {
             "source_key": "pixabay",
             "name": "Pixabay API",
             "topics": [
@@ -139180,19 +139191,6 @@
             ],
             "urls": [
               "https://pixabay.com/photos/kiwis-kiwi-plantation-green-kiwi-196807/"
-            ],
-            "local_files": []
-          },
-          {
-            "source_key": "wikimedia",
-            "name": "Wikimedia Commons API",
-            "topics": [
-              "images"
-            ],
-            "urls": [
-              "https://commons.wikimedia.org/wiki/File%3AActinidia_deliciosa_BYN.jpg",
-              "https://commons.wikimedia.org/wiki/File%3AKiwi_%28Actinidia_chinensis%29_1_Luc_Viatour.jpg",
-              "https://commons.wikimedia.org/wiki/File%3AKiwifruit-Actinidia_deliciosa_half.jpg"
             ],
             "local_files": []
           }
@@ -143600,13 +143598,25 @@
             "local_files": []
           },
           {
+            "source_key": "wikimedia",
+            "name": "Wikimedia Commons API",
+            "topics": [
+              "images"
+            ],
+            "urls": [
+              "https://commons.wikimedia.org/wiki/File:Citrus_limon_(Rutaceae).jpg",
+              "https://commons.wikimedia.org/wiki/File%3ACitrus_limonum_%28K%C3%B6hler%29.jpg",
+              "https://commons.wikimedia.org/wiki/File%3ANaturgeschichte_des_Pflanzenreichs_Tafel_XXVII-Citrus_limon.jpg"
+            ],
+            "local_files": []
+          },
+          {
             "source_key": "pixabay",
             "name": "Pixabay API",
             "topics": [
               "images"
             ],
             "urls": [
-              "https://pixabay.com/photos/citrus-lemon-citrus-lemon-yellow-2462779/",
               "https://pixabay.com/photos/lemon-mint-healthy-food-leaf-3184253/",
               "https://pixabay.com/photos/lemon-fruit-vegetable-2121307/",
               "https://pixabay.com/photos/agriculture-lemon-fruit-citrus-1846358/",
@@ -143624,18 +143634,6 @@
             ],
             "urls": [
               "https://unsplash.com/photos/yellow-lemon-fruit-on-white-surface-7WAGthfGJ9w?utm_source=peak_season&utm_medium=referral"
-            ],
-            "local_files": []
-          },
-          {
-            "source_key": "wikimedia",
-            "name": "Wikimedia Commons API",
-            "topics": [
-              "images"
-            ],
-            "urls": [
-              "https://commons.wikimedia.org/wiki/File%3ACitrus_limonum_%28K%C3%B6hler%29.jpg",
-              "https://commons.wikimedia.org/wiki/File%3ANaturgeschichte_des_Pflanzenreichs_Tafel_XXVII-Citrus_limon.jpg"
             ],
             "local_files": []
           }
@@ -148225,19 +148223,6 @@
             "local_files": []
           },
           {
-            "source_key": "pixabay",
-            "name": "Pixabay API",
-            "topics": [
-              "images"
-            ],
-            "urls": [
-              "https://pixabay.com/photos/apples-orchard-apple-trees-1873078/",
-              "https://pixabay.com/photos/apple-ripe-red-apple-fresh-apple-7205616/",
-              "https://pixabay.com/photos/apple-red-red-apple-2788616/"
-            ],
-            "local_files": []
-          },
-          {
             "source_key": "wikimedia",
             "name": "Wikimedia Commons API",
             "topics": [
@@ -148245,7 +148230,20 @@
             ],
             "urls": [
               "https://commons.wikimedia.org/wiki/File%3AFresh_red_apple_closeup.jpg",
+              "https://commons.wikimedia.org/wiki/File:Malus_domestica_Allington_Pippin_01.JPG",
               "https://commons.wikimedia.org/wiki/File%3AMalus_domestica_Sturm08007.jpg"
+            ],
+            "local_files": []
+          },
+          {
+            "source_key": "pixabay",
+            "name": "Pixabay API",
+            "topics": [
+              "images"
+            ],
+            "urls": [
+              "https://pixabay.com/photos/apple-ripe-red-apple-fresh-apple-7205616/",
+              "https://pixabay.com/photos/apple-red-red-apple-2788616/"
             ],
             "local_files": []
           }
@@ -150230,6 +150228,20 @@
             "local_files": []
           },
           {
+            "source_key": "wikimedia",
+            "name": "Wikimedia Commons API",
+            "topics": [
+              "images"
+            ],
+            "urls": [
+              "https://commons.wikimedia.org/wiki/File:Pomegranate_3.jpg",
+              "https://commons.wikimedia.org/wiki/File%3AGc7_Punica_granatum_fruits.jpg",
+              "https://commons.wikimedia.org/wiki/File%3APunica_granatum_Blanco1.211-cropped.jpg",
+              "https://commons.wikimedia.org/wiki/File%3AGc6_Punica_granatum_flower.jpg"
+            ],
+            "local_files": []
+          },
+          {
             "source_key": "pixabay",
             "name": "Pixabay API",
             "topics": [
@@ -150253,19 +150265,6 @@
             ],
             "urls": [
               "https://unsplash.com/photos/red-sliced-fruit-on-white-surface-Vs5aLVkgcRk?utm_source=peak_season&utm_medium=referral"
-            ],
-            "local_files": []
-          },
-          {
-            "source_key": "wikimedia",
-            "name": "Wikimedia Commons API",
-            "topics": [
-              "images"
-            ],
-            "urls": [
-              "https://commons.wikimedia.org/wiki/File%3AGc7_Punica_granatum_fruits.jpg",
-              "https://commons.wikimedia.org/wiki/File%3APunica_granatum_Blanco1.211-cropped.jpg",
-              "https://commons.wikimedia.org/wiki/File%3AGc6_Punica_granatum_flower.jpg"
             ],
             "local_files": []
           }
@@ -152360,17 +152359,6 @@
             "local_files": []
           },
           {
-            "source_key": "unsplash",
-            "name": "Unsplash API",
-            "topics": [
-              "images"
-            ],
-            "urls": [
-              "https://unsplash.com/photos/blueberries-on-white-ceramic-container-4qujjbj3srs?utm_source=peak_season&utm_medium=referral"
-            ],
-            "local_files": []
-          },
-          {
             "source_key": "wikimedia",
             "name": "Wikimedia Commons API",
             "topics": [
@@ -154341,26 +154329,16 @@
             "local_files": []
           },
           {
-            "source_key": "pixabay",
-            "name": "Pixabay API",
-            "topics": [
-              "images"
-            ],
-            "urls": [
-              "https://pixabay.com/photos/berry-blackberries-fruit-food-3513546/"
-            ],
-            "local_files": []
-          },
-          {
             "source_key": "wikimedia",
             "name": "Wikimedia Commons API",
             "topics": [
               "images"
             ],
             "urls": [
-              "https://commons.wikimedia.org/wiki/File%3ATheRomanceOfNature_0348.jpg",
+              "https://commons.wikimedia.org/wiki/File:Blackberries_from_the_Wincheap_Orchards.jpg",
               "https://commons.wikimedia.org/wiki/File%3ABlackberries_%28Rubus_fruticosus%29.jpg",
-              "https://commons.wikimedia.org/wiki/File%3ABlackberry_%28Rubus_fruticosus%29.jpg"
+              "https://commons.wikimedia.org/wiki/File%3ABlackberry_%28Rubus_fruticosus%29.jpg",
+              "https://commons.wikimedia.org/wiki/File%3ATheRomanceOfNature_0348.jpg"
             ],
             "local_files": []
           },
@@ -154372,6 +154350,17 @@
             ],
             "urls": [
               "https://unsplash.com/photos/a-close-up-of-some-grapes-mlbjZzxg3_g?utm_source=peak_season&utm_medium=referral"
+            ],
+            "local_files": []
+          },
+          {
+            "source_key": "pixabay",
+            "name": "Pixabay API",
+            "topics": [
+              "images"
+            ],
+            "urls": [
+              "https://pixabay.com/photos/berry-blackberries-fruit-food-3513546/"
             ],
             "local_files": []
           }
@@ -156809,9 +156798,6 @@
               "https://pixabay.com/photos/fruits-pears-green-fresh-ripe-1534494/",
               "https://pixabay.com/photos/pear-fruit-food-tree-williams-pear-7360921/",
               "https://pixabay.com/photos/pear-green-pear-fruit-2533194/",
-              "https://pixabay.com/photos/fruit-pear-yellow-eat-food-1161136/",
-              "https://pixabay.com/photos/pear-compote-fruit-food-175255/",
-              "https://pixabay.com/photos/fruit-pear-green-food-ripe-fruit-2248395/",
               "https://pixabay.com/photos/pear-fruit-tree-food-healthy-5726298/",
               "https://pixabay.com/photos/pear-fruit-tree-food-healthy-5726303/",
               "https://pixabay.com/photos/pear-leaves-fruit-yummy-branch-1586866/",
@@ -159188,8 +159174,19 @@
             "urls": [
               "https://pixabay.com/photos/peaches-fruits-food-fresh-healthy-379893/",
               "https://pixabay.com/photos/peaches-fruit-summer-vitamins-eat-3529802/",
-              "https://pixabay.com/photos/peach-fruit-food-fresh-healthy-2721852/",
-              "https://pixabay.com/photos/peach-fruit-red-ripe-yummy-cute-2527208/"
+              "https://pixabay.com/photos/peach-fruit-food-fresh-healthy-2721852/"
+            ],
+            "local_files": []
+          },
+          {
+            "source_key": "wikimedia",
+            "name": "Wikimedia Commons API",
+            "topics": [
+              "images"
+            ],
+            "urls": [
+              "https://commons.wikimedia.org/wiki/File:White-Peaches-Bunch.jpg",
+              "https://commons.wikimedia.org/wiki/File:Pomological_Watercolor_POM00005183.jpg"
             ],
             "local_files": []
           }
@@ -175260,6 +175257,7 @@
               "images"
             ],
             "urls": [
+              "https://commons.wikimedia.org/wiki/File:Starr_070112-3393_Petroselinum_crispum.jpg",
               "https://commons.wikimedia.org/wiki/File%3APetroselinum_crispum_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-103.jpg"
             ],
             "local_files": []
@@ -177141,6 +177139,19 @@
             "local_files": []
           },
           {
+            "source_key": "pixabay",
+            "name": "Pixabay API",
+            "topics": [
+              "images"
+            ],
+            "urls": [
+              "https://pixabay.com/photos/rosemary-spices-herbs-nature-green-1049531/",
+              "https://pixabay.com/photos/rosemary-blossoms-blue-violet-1090419/",
+              "https://pixabay.com/photos/branch-rosemary-blossom-bloom-1525050/"
+            ],
+            "local_files": []
+          },
+          {
             "source_key": "unsplash",
             "name": "Unsplash API",
             "topics": [
@@ -177152,15 +177163,13 @@
             "local_files": []
           },
           {
-            "source_key": "pixabay",
-            "name": "Pixabay API",
+            "source_key": "wikimedia",
+            "name": "Wikimedia Commons API",
             "topics": [
               "images"
             ],
             "urls": [
-              "https://pixabay.com/photos/rosemary-spices-herbs-nature-green-1049531/",
-              "https://pixabay.com/photos/rosemary-blossoms-blue-violet-1090419/",
-              "https://pixabay.com/photos/branch-rosemary-blossom-bloom-1525050/"
+              "https://commons.wikimedia.org/wiki/File:Rosmarinus_officinalis_var_1zz.jpg"
             ],
             "local_files": []
           }
@@ -178688,6 +178697,19 @@
             "local_files": []
           },
           {
+            "source_key": "wikimedia",
+            "name": "Wikimedia Commons API",
+            "topics": [
+              "images"
+            ],
+            "urls": [
+              "https://commons.wikimedia.org/wiki/File:Salvia_officinalis_in_Cardaillac_(1).jpg",
+              "https://commons.wikimedia.org/wiki/File:Salvia_officinalis_Sza%C5%82wia_lekarska_2023-07-21_01.jpg",
+              "https://commons.wikimedia.org/wiki/File%3ASalvia_clusii_Scharf.jpg"
+            ],
+            "local_files": []
+          },
+          {
             "source_key": "unsplash",
             "name": "Unsplash API",
             "topics": [
@@ -178706,17 +178728,6 @@
             ],
             "urls": [
               "https://pixabay.com/photos/real-sage-sage-leaves-115351/"
-            ],
-            "local_files": []
-          },
-          {
-            "source_key": "wikimedia",
-            "name": "Wikimedia Commons API",
-            "topics": [
-              "images"
-            ],
-            "urls": [
-              "https://commons.wikimedia.org/wiki/File%3ASalvia_clusii_Scharf.jpg"
             ],
             "local_files": []
           }
@@ -181787,8 +181798,8 @@
               "images"
             ],
             "urls": [
-              "https://pixabay.com/photos/thyme-herbs-culinary-herbs-cook-1781005/",
               "https://pixabay.com/photos/thyme-real-thyme-culinary-herbs-115349/",
+              "https://pixabay.com/photos/thyme-herbs-culinary-herbs-cook-1781005/",
               "https://pixabay.com/photos/thymes-herb-seasoning-food-plant-1287441/",
               "https://pixabay.com/photos/thyme-blossom-bloom-flower-177261/"
             ],
@@ -184946,27 +184957,28 @@
             "local_files": []
           },
           {
-            "source_key": "pixabay",
-            "name": "Pixabay API",
-            "topics": [
-              "images"
-            ],
-            "urls": [
-              "https://pixabay.com/photos/chives-herbs-food-seasoning-plant-70374/",
-              "https://pixabay.com/photos/chives-flowers-purple-chive-flowers-3411894/",
-              "https://pixabay.com/photos/chives-chive-flower-blossoms-purple-4224438/",
-              "https://pixabay.com/photos/chives-young-cabbage-spring-plant-3308468/"
-            ],
-            "local_files": []
-          },
-          {
             "source_key": "wikimedia",
             "name": "Wikimedia Commons API",
             "topics": [
               "images"
             ],
             "urls": [
+              "https://commons.wikimedia.org/wiki/File:Allium_schoenoprasum_15-p.bot-lilia.alliu-068.jpg",
               "https://commons.wikimedia.org/wiki/File%3AFlore_colori%C3%A9e_des_Alpes_et_Pyr%C3%A9n%C3%A9es_p133_-_Allium_victorialis%2C_Allium_schoenoprasum.jpg"
+            ],
+            "local_files": []
+          },
+          {
+            "source_key": "pixabay",
+            "name": "Pixabay API",
+            "topics": [
+              "images"
+            ],
+            "urls": [
+              "https://pixabay.com/photos/chives-flowers-purple-chive-flowers-3411894/",
+              "https://pixabay.com/photos/chives-chive-flower-blossoms-purple-4224438/",
+              "https://pixabay.com/photos/chives-herbs-food-seasoning-plant-70374/",
+              "https://pixabay.com/photos/chives-young-cabbage-spring-plant-3308468/"
             ],
             "local_files": []
           }
@@ -186040,6 +186052,18 @@
             "local_files": []
           },
           {
+            "source_key": "wikimedia",
+            "name": "Wikimedia Commons API",
+            "topics": [
+              "images"
+            ],
+            "urls": [
+              "https://commons.wikimedia.org/wiki/File:Safran-Weinviertel_Niederreiter_2_Gramm_8285.jpg",
+              "https://commons.wikimedia.org/wiki/File%3AIllustration_Crocus_vernus0.jpg"
+            ],
+            "local_files": []
+          },
+          {
             "source_key": "pixabay",
             "name": "Pixabay API",
             "topics": [
@@ -186051,17 +186075,6 @@
               "https://pixabay.com/photos/saffron-spice-pistils-4562092/",
               "https://pixabay.com/photos/crocuses-saffron-violet-crocus-4073076/",
               "https://pixabay.com/photos/saffron-crocus-sativus-harvest-2828532/"
-            ],
-            "local_files": []
-          },
-          {
-            "source_key": "wikimedia",
-            "name": "Wikimedia Commons API",
-            "topics": [
-              "images"
-            ],
-            "urls": [
-              "https://commons.wikimedia.org/wiki/File%3AIllustration_Crocus_vernus0.jpg"
             ],
             "local_files": []
           }
@@ -189156,14 +189169,24 @@
             "local_files": []
           },
           {
+            "source_key": "unsplash",
+            "name": "Unsplash API",
+            "topics": [
+              "images"
+            ],
+            "urls": [
+              "https://unsplash.com/photos/brown-mushrooms---9pYUo2f04?utm_source=peak_season&utm_medium=referral"
+            ],
+            "local_files": []
+          },
+          {
             "source_key": "pixabay",
             "name": "Pixabay API",
             "topics": [
               "images"
             ],
             "urls": [
-              "https://pixabay.com/photos/mushrooms-button-mushrooms-6757668/",
-              "https://pixabay.com/photos/mushrooms-food-mushroom-nature-2044114/"
+              "https://pixabay.com/photos/mushrooms-button-mushrooms-6757668/"
             ],
             "local_files": []
           },
@@ -189175,19 +189198,8 @@
             ],
             "urls": [
               "https://commons.wikimedia.org/wiki/File%3A2016-01_Agaricus_bisporus_07.jpg",
-              "https://commons.wikimedia.org/wiki/File%3AIllustrations_of_British_mycology_%28Plate_XC%29_%288618327785%29.jpg",
-              "https://commons.wikimedia.org/wiki/File%3AWHITE_MUSHROOM.jpg"
-            ],
-            "local_files": []
-          },
-          {
-            "source_key": "unsplash",
-            "name": "Unsplash API",
-            "topics": [
-              "images"
-            ],
-            "urls": [
-              "https://unsplash.com/photos/brown-mushrooms---9pYUo2f04?utm_source=peak_season&utm_medium=referral"
+              "https://commons.wikimedia.org/wiki/File%3AWHITE_MUSHROOM.jpg",
+              "https://commons.wikimedia.org/wiki/File%3AIllustrations_of_British_mycology_%28Plate_XC%29_%288618327785%29.jpg"
             ],
             "local_files": []
           }
@@ -190749,6 +190761,19 @@
             "local_files": []
           },
           {
+            "source_key": "pixabay",
+            "name": "Pixabay API",
+            "topics": [
+              "images"
+            ],
+            "urls": [
+              "https://pixabay.com/photos/oyster-mushrooms-mushrooms-5725948/",
+              "https://pixabay.com/photos/oyster-mushrooms-mushrooms-fungi-6905605/",
+              "https://pixabay.com/photos/oyster-mushrooms-mushrooms-5725947/"
+            ],
+            "local_files": []
+          },
+          {
             "source_key": "wikimedia",
             "name": "Wikimedia Commons API",
             "topics": [
@@ -190782,19 +190807,6 @@
             ],
             "urls": [
               "https://unsplash.com/photos/white-and-brown-mushroom-in-close-up-photography-f4aZTdkI0Qk?utm_source=peak_season&utm_medium=referral"
-            ],
-            "local_files": []
-          },
-          {
-            "source_key": "pixabay",
-            "name": "Pixabay API",
-            "topics": [
-              "images"
-            ],
-            "urls": [
-              "https://pixabay.com/photos/oyster-mushrooms-mushrooms-fungi-6905605/",
-              "https://pixabay.com/photos/oyster-mushrooms-mushrooms-5725947/",
-              "https://pixabay.com/photos/oyster-mushrooms-mushrooms-5725948/"
             ],
             "local_files": []
           }
@@ -192626,6 +192638,17 @@
             "local_files": []
           },
           {
+            "source_key": "unsplash",
+            "name": "Unsplash API",
+            "topics": [
+              "images"
+            ],
+            "urls": [
+              "https://unsplash.com/photos/a-close-up-of-corn-on-the-cob-HE_MjmWh9eQ?utm_source=peak_season&utm_medium=referral"
+            ],
+            "local_files": []
+          },
+          {
             "source_key": "pixabay",
             "name": "Pixabay API",
             "topics": [
@@ -192638,17 +192661,6 @@
             "local_files": []
           },
           {
-            "source_key": "unsplash",
-            "name": "Unsplash API",
-            "topics": [
-              "images"
-            ],
-            "urls": [
-              "https://unsplash.com/photos/a-close-up-of-corn-on-the-cob-HE_MjmWh9eQ?utm_source=peak_season&utm_medium=referral"
-            ],
-            "local_files": []
-          },
-          {
             "source_key": "wikimedia",
             "name": "Wikimedia Commons API",
             "topics": [
@@ -192657,8 +192669,7 @@
             "urls": [
               "https://commons.wikimedia.org/wiki/File%3ACorn_001.jpg",
               "https://commons.wikimedia.org/wiki/File%3AMaize_field_in_Bavaria_in_Summer_2013.JPG",
-              "https://commons.wikimedia.org/wiki/File%3AZea_mays_Blanco2.279-cropped.jpg",
-              "https://commons.wikimedia.org/wiki/File%3AZea_mays_Blanco2.279.jpg"
+              "https://commons.wikimedia.org/wiki/File%3AZea_mays_Blanco2.279-cropped.jpg"
             ],
             "local_files": []
           }
@@ -194261,6 +194272,18 @@
             "local_files": []
           },
           {
+            "source_key": "wikimedia",
+            "name": "Wikimedia Commons API",
+            "topics": [
+              "images"
+            ],
+            "urls": [
+              "https://commons.wikimedia.org/wiki/File:Emmer_wheat_berries.jpg",
+              "https://commons.wikimedia.org/wiki/File%3ATriticum_turgidum_%28as_T._dicoccum%29_HC-1922.png"
+            ],
+            "local_files": []
+          },
+          {
             "source_key": "pixabay",
             "name": "Pixabay API",
             "topics": [
@@ -194281,17 +194304,6 @@
             ],
             "urls": [
               "https://unsplash.com/photos/wheat-field-y4xZxzN754M?utm_source=peak_season&utm_medium=referral"
-            ],
-            "local_files": []
-          },
-          {
-            "source_key": "wikimedia",
-            "name": "Wikimedia Commons API",
-            "topics": [
-              "images"
-            ],
-            "urls": [
-              "https://commons.wikimedia.org/wiki/File%3ATriticum_turgidum_%28as_T._dicoccum%29_HC-1922.png"
             ],
             "local_files": []
           }
@@ -198586,6 +198598,18 @@
             "local_files": []
           },
           {
+            "source_key": "wikimedia",
+            "name": "Wikimedia Commons API",
+            "topics": [
+              "images"
+            ],
+            "urls": [
+              "https://commons.wikimedia.org/wiki/File:Rice_Grains_at_Bakin_Dogo_Market_Kaduna_North.jpg",
+              "https://commons.wikimedia.org/wiki/File%3AOryza_sativa_Blanco1.102.png"
+            ],
+            "local_files": []
+          },
+          {
             "source_key": "unsplash",
             "name": "Unsplash API",
             "topics": [
@@ -198606,17 +198630,6 @@
               "https://pixabay.com/photos/rice-grain-plant-food-harvest-7176354/",
               "https://pixabay.com/photos/rice-ppt-background-squad-collection-2094253/",
               "https://pixabay.com/photos/dew-rice-food-autumn-suummer-4416207/"
-            ],
-            "local_files": []
-          },
-          {
-            "source_key": "wikimedia",
-            "name": "Wikimedia Commons API",
-            "topics": [
-              "images"
-            ],
-            "urls": [
-              "https://commons.wikimedia.org/wiki/File%3AOryza_sativa_Blanco1.102.png"
             ],
             "local_files": []
           }
@@ -201338,7 +201351,6 @@
             ],
             "urls": [
               "https://pixabay.com/photos/groats-buckwheat-food-cereals-4968946/",
-              "https://pixabay.com/photos/buckwheat-corn-grains-texture-3478554/",
               "https://pixabay.com/photos/plant-buckwheat-white-field-4372162/",
               "https://pixabay.com/photos/buckwheat-flowers-field-farm-5581466/"
             ],
@@ -203051,10 +203063,21 @@
               "images"
             ],
             "urls": [
+              "https://pixabay.com/photos/red-cabbages-cabbages-vegetables-6804099/",
               "https://pixabay.com/photos/cabbage-red-cabbage-vegetables-7352276/",
               "https://pixabay.com/photos/red-cabbage-cabbage-vegetables-4398122/",
-              "https://pixabay.com/photos/red-cabbages-cabbages-vegetables-6804099/",
               "https://pixabay.com/photos/red-cabbage-cabbage-red-violet-293349/"
+            ],
+            "local_files": []
+          },
+          {
+            "source_key": "wikimedia",
+            "name": "Wikimedia Commons API",
+            "topics": [
+              "images"
+            ],
+            "urls": [
+              "https://commons.wikimedia.org/wiki/File:Planche_botanique_de_formes_cultiv%C3%A9es_de_Brassica_oleracea_(chou_rouge).jpg"
             ],
             "local_files": []
           }
@@ -204653,13 +204676,17 @@
             "local_files": []
           },
           {
-            "source_key": "pixabay",
-            "name": "Pixabay API",
+            "source_key": "wikimedia",
+            "name": "Wikimedia Commons API",
             "topics": [
               "images"
             ],
             "urls": [
-              "https://pixabay.com/photos/celery-celeriac-vegetables-turnip-228002/"
+              "https://commons.wikimedia.org/wiki/File:Celeriac.JPG",
+              "https://commons.wikimedia.org/wiki/File:C%C3%A9leri_Boule_Cl1JWeber_(23568799442).jpg",
+              "https://commons.wikimedia.org/wiki/File:Sellerieknolle.jpg",
+              "https://commons.wikimedia.org/wiki/File:Celery_root.jpg",
+              "https://commons.wikimedia.org/wiki/File:Celeriac_J2.jpg"
             ],
             "local_files": []
           }
@@ -206070,7 +206097,8 @@
               "images"
             ],
             "urls": [
-              "https://commons.wikimedia.org/wiki/File%3ACichorium_intybus_var_intybus_clean_no-description.jpg"
+              "https://commons.wikimedia.org/wiki/File:Endive_p1160063.jpg",
+              "https://commons.wikimedia.org/wiki/File:Zuckerhut_Zubereitung,_schneiden-4-Josef_Schlaghecken.jpg"
             ],
             "local_files": []
           }
@@ -207605,6 +207633,20 @@
               "https://www.worldfloraonline.org/taxon/wfo-0001040372"
             ],
             "local_files": []
+          },
+          {
+            "source_key": "wikimedia",
+            "name": "Wikimedia Commons API",
+            "topics": [
+              "images"
+            ],
+            "urls": [
+              "https://commons.wikimedia.org/wiki/File:Endive_leafs.jpg",
+              "https://commons.wikimedia.org/wiki/File:Indivia.jpg",
+              "https://commons.wikimedia.org/wiki/File:Chicor%C3%A9e_fris%C3%A9e_fine_de_Louviers_Vilmorin-Andrieux_1904.png",
+              "https://commons.wikimedia.org/wiki/File:Chicor%C3%A9e_fris%C3%A9e_d%27Anjou_Vilmorin-Andrieux_1904.png"
+            ],
+            "local_files": []
           }
         ],
         "useful_links": [
@@ -208972,6 +209014,21 @@
             ],
             "urls": [
               "https://www.worldfloraonline.org/taxon/wfo-0001040371"
+            ],
+            "local_files": []
+          },
+          {
+            "source_key": "wikimedia",
+            "name": "Wikimedia Commons API",
+            "topics": [
+              "images"
+            ],
+            "urls": [
+              "https://commons.wikimedia.org/wiki/File:Au_march%C3%A9_-_salade_fris%C3%A9e.JPG",
+              "https://commons.wikimedia.org/wiki/File:Au_march%C3%A9_-_salade_fris%C3%A9e_2.JPG",
+              "https://commons.wikimedia.org/wiki/File:Cichorium_endivia_var._crispum_(01).jpg",
+              "https://commons.wikimedia.org/wiki/File:Cichorium_endivia_var._crispum_(02).jpg",
+              "https://commons.wikimedia.org/wiki/File:Chicoree_frisee.jpg"
             ],
             "local_files": []
           }
@@ -210458,8 +210515,7 @@
               "images"
             ],
             "urls": [
-              "https://pixabay.com/photos/green-onions-new-onion-vegetables-699943/",
-              "https://pixabay.com/photos/spring-onions-vegetables-845032/"
+              "https://pixabay.com/photos/green-onions-new-onion-vegetables-699943/"
             ],
             "local_files": []
           },
@@ -210470,6 +210526,7 @@
               "images"
             ],
             "urls": [
+              "https://commons.wikimedia.org/wiki/File:SpringOnions.JPG",
               "https://commons.wikimedia.org/wiki/File%3AIllustration_Allium_schoenoprasum_and_Allium_cepa0_clean.jpg"
             ],
             "local_files": []
@@ -211533,6 +211590,19 @@
             "local_files": []
           },
           {
+            "source_key": "wikimedia",
+            "name": "Wikimedia Commons API",
+            "topics": [
+              "images"
+            ],
+            "urls": [
+              "https://commons.wikimedia.org/wiki/File:Salsola_soda_6330.jpg",
+              "https://commons.wikimedia.org/wiki/File:M%C3%B6nchsbart-(Salsola_soda)-in_der_K%C3%BCche-gewaschen-1-Josef_Schlaghecken.jpg",
+              "https://commons.wikimedia.org/wiki/File%3A%22Salsola_soda%2C_des_marais_dAntibes%2C_Salicornia%2C_des_marais_dAntibes%22.jpg"
+            ],
+            "local_files": []
+          },
+          {
             "source_key": "pixabay",
             "name": "Pixabay API",
             "topics": [
@@ -211540,17 +211610,6 @@
             ],
             "urls": [
               "https://pixabay.com/photos/saltwort-barba-di-frate-agretti-2521827/"
-            ],
-            "local_files": []
-          },
-          {
-            "source_key": "wikimedia",
-            "name": "Wikimedia Commons API",
-            "topics": [
-              "images"
-            ],
-            "urls": [
-              "https://commons.wikimedia.org/wiki/File%3A%22Salsola_soda%2C_des_marais_dAntibes%2C_Salicornia%2C_des_marais_dAntibes%22.jpg"
             ],
             "local_files": []
           }
@@ -212837,6 +212896,19 @@
             "local_files": []
           },
           {
+            "source_key": "wikimedia",
+            "name": "Wikimedia Commons API",
+            "topics": [
+              "images"
+            ],
+            "urls": [
+              "https://commons.wikimedia.org/wiki/File:Starr-180909-0775-Nasturtium_officinale-leaves-Lower_Kula_Pipeline_Waikamoi-Maui_(45815387931).jpg",
+              "https://commons.wikimedia.org/wiki/File:Nasturtium_officinale_(s._str.)_sl53.jpg",
+              "https://commons.wikimedia.org/wiki/File%3ANasturtium_officinale_%E2%80%94_Flora_Batava_%E2%80%94_Volume_v10.jpg"
+            ],
+            "local_files": []
+          },
+          {
             "source_key": "pixabay",
             "name": "Pixabay API",
             "topics": [
@@ -212844,17 +212916,6 @@
             ],
             "urls": [
               "https://pixabay.com/photos/watercress-blossom-bloom-spring-333746/"
-            ],
-            "local_files": []
-          },
-          {
-            "source_key": "wikimedia",
-            "name": "Wikimedia Commons API",
-            "topics": [
-              "images"
-            ],
-            "urls": [
-              "https://commons.wikimedia.org/wiki/File%3ANasturtium_officinale_%E2%80%94_Flora_Batava_%E2%80%94_Volume_v10.jpg"
             ],
             "local_files": []
           }
@@ -214293,24 +214354,17 @@
             "local_files": []
           },
           {
-            "source_key": "pixabay",
-            "name": "Pixabay API",
-            "topics": [
-              "images"
-            ],
-            "urls": [
-              "https://pixabay.com/photos/rhubarb-farmers-local-market-market-1422546/"
-            ],
-            "local_files": []
-          },
-          {
             "source_key": "wikimedia",
             "name": "Wikimedia Commons API",
             "topics": [
               "images"
             ],
             "urls": [
-              "https://commons.wikimedia.org/wiki/File%3AIllustration_from_Medical_Botany%2C_digitally_enhanced_from_rawpixel%27s_own_original_plates_43.jpg"
+              "https://commons.wikimedia.org/wiki/File:Rhubarb(byMSwarnyk).jpg",
+              "https://commons.wikimedia.org/wiki/File:CSA-Rhubarb.jpg",
+              "https://commons.wikimedia.org/wiki/File:Rheum_australe_Oulu_05.jpg",
+              "https://commons.wikimedia.org/wiki/File%3AIllustration_from_Medical_Botany%2C_digitally_enhanced_from_rawpixel%27s_own_original_plates_43.jpg",
+              "https://commons.wikimedia.org/wiki/File:Rhubarbe_hybride_Vilmorin-Andrieux_1904.png"
             ],
             "local_files": []
           }
@@ -215503,6 +215557,7 @@
               "images"
             ],
             "urls": [
+              "https://commons.wikimedia.org/wiki/File:Armoracia_rusticana_04_ies.jpg",
               "https://commons.wikimedia.org/wiki/File%3ACochlearia_armoracia_%E2%80%94_Flora_Batava_%E2%80%94_Volume_v4.jpg"
             ],
             "local_files": []
@@ -216817,6 +216872,20 @@
             ],
             "urls": [
               "https://www.worldfloraonline.org/taxon/wfo-0000119365"
+            ],
+            "local_files": []
+          },
+          {
+            "source_key": "wikimedia",
+            "name": "Wikimedia Commons API",
+            "topics": [
+              "images"
+            ],
+            "urls": [
+              "https://commons.wikimedia.org/wiki/File:Scorzonera_hispanica.jpg",
+              "https://commons.wikimedia.org/wiki/File:Scorzonera_hispanica_var._glastifolia_%E2%80%94_Flora_Batava_%E2%80%94_Volume_v16.jpg",
+              "https://commons.wikimedia.org/wiki/File:Scorzonera_humilis001.jpg",
+              "https://commons.wikimedia.org/wiki/File:Salsify_%22Oyster-plant%22,_and_Scorzonera_%22Black_Salsify,%22_illustration_from_The_Encyclopedia_of_Food_by_Artemas_Ward.jpg"
             ],
             "local_files": []
           }
@@ -218335,6 +218404,19 @@
               "https://www.worldfloraonline.org/taxon/wfo-0001257430"
             ],
             "local_files": []
+          },
+          {
+            "source_key": "wikimedia",
+            "name": "Wikimedia Commons API",
+            "topics": [
+              "images"
+            ],
+            "urls": [
+              "https://commons.wikimedia.org/wiki/File:Bok_Choy_-28.jpg",
+              "https://commons.wikimedia.org/wiki/File:Vegetable_Reference_-32.jpg",
+              "https://commons.wikimedia.org/wiki/File:Brassica_rapa_Pak_Choi_Wei%C3%9F_(white-stemmed_pak_choi)_(SaatPilot).jpg"
+            ],
+            "local_files": []
           }
         ],
         "useful_links": [
@@ -219576,9 +219658,9 @@
             ],
             "urls": [
               "https://pixabay.com/photos/sweet-potato-red-purple-pile-fruit-1666707/",
+              "https://pixabay.com/photos/sweet-potato-sweet-potato-background-5318960/",
               "https://pixabay.com/photos/sweet-potato-snack-936680/",
-              "https://pixabay.com/photos/bat%C3%A1ta-sweet-potato-2782146/",
-              "https://pixabay.com/photos/sweet-potato-sweet-potato-background-5318960/"
+              "https://pixabay.com/photos/bat%C3%A1ta-sweet-potato-2782146/"
             ],
             "local_files": []
           }
@@ -220982,6 +221064,19 @@
               "https://www.worldfloraonline.org/taxon/wfo-1200108835"
             ],
             "local_files": []
+          },
+          {
+            "source_key": "wikimedia",
+            "name": "Wikimedia Commons API",
+            "topics": [
+              "images"
+            ],
+            "urls": [
+              "https://commons.wikimedia.org/wiki/File:Rutabaga_(16422869763).jpg",
+              "https://commons.wikimedia.org/wiki/File:Swede_-_rutabaga_-_veggiegroup.jpg",
+              "https://commons.wikimedia.org/wiki/File:Rutabaga.jpg"
+            ],
+            "local_files": []
           }
         ],
         "useful_links": [
@@ -222154,6 +222249,9 @@
               "images"
             ],
             "urls": [
+              "https://commons.wikimedia.org/wiki/File:Daikon-pakistani.jpg",
+              "https://commons.wikimedia.org/wiki/File:Raphanus_sativus_Daikon_White_(white_daikon_radish)_(SaatPilot).jpg",
+              "https://commons.wikimedia.org/wiki/File:Raphanus_sativus_Daikon_White_(white_daikon_radish),_view_2_(SaatPilot).jpg",
               "https://commons.wikimedia.org/wiki/File%3ALeiden_University_Library_-_Seikei_Zusetsu_vol._21%2C_page_021_-_%E5%80%89%E6%A2%AF%E8%91%8D%2C_%E7%B4%AB%E8%91%8D_-_Raphanus_raphanistrum_subsp._sativus_%28L.%29_Domin_-_%E6%AB%BB%E5%B3%B6%E8%91%8D_-_idem%2C_1804.jpg"
             ],
             "local_files": []
@@ -223528,6 +223626,19 @@
               "https://www.worldfloraonline.org/taxon/wfo-0001448577"
             ],
             "local_files": []
+          },
+          {
+            "source_key": "wikimedia",
+            "name": "Wikimedia Commons API",
+            "topics": [
+              "images"
+            ],
+            "urls": [
+              "https://commons.wikimedia.org/wiki/File:Starr-070730-7859-Pisum_sativum_var_macrocarpum-sugar_snap_peas-Foodland_Pukalani-Maui_(24864191996).jpg",
+              "https://commons.wikimedia.org/wiki/File:Snow_Pea_(4996848357).jpg",
+              "https://commons.wikimedia.org/wiki/File:Pisum_sativum_Grey_Sugar_(snow_pea,_mangetout),_view_2_(SaatPilot).jpg"
+            ],
+            "local_files": []
           }
         ],
         "useful_links": [
@@ -223756,10 +223867,8 @@
       },
       "italian_varieties_and_territories": {
         "notable_varieties": null,
-        "has_dop_igp": true,
-        "dop_igp_labels": [
-          "Carciofo Romanesco del Lazio IGP"
-        ],
+        "has_dop_igp": false,
+        "dop_igp_labels": [],
         "eambrosia_verified": true
       },
       "images": {
@@ -224834,37 +224943,20 @@
             "local_files": []
           },
           {
-            "source_key": "eambrosia",
-            "name": "eAmbrosia - registro UE delle indicazioni geografiche",
-            "topics": [
-              "dop_igp"
-            ],
-            "urls": [
-              "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/details/EUGI00000013498"
-            ],
-            "local_files": []
-          },
-          {
-            "source_key": "pixabay",
-            "name": "Pixabay API",
-            "topics": [
-              "images"
-            ],
-            "urls": [
-              "https://pixabay.com/photos/romanesco-broccoli-green-1741608/",
-              "https://pixabay.com/photos/romanesco-broccoli-green-1741605/",
-              "https://pixabay.com/photos/green-cauliflower-romanesco-cabbage-96893/"
-            ],
-            "local_files": []
-          },
-          {
             "source_key": "wikimedia",
             "name": "Wikimedia Commons API",
             "topics": [
               "images"
             ],
             "urls": [
-              "https://commons.wikimedia.org/wiki/File%3ARomanesco_--_2021_--_5784.jpg"
+              "https://commons.wikimedia.org/wiki/File%3ARomanesco_--_2021_--_5784.jpg",
+              "https://commons.wikimedia.org/wiki/File:Romanesco_broccoli_texture.jpg",
+              "https://commons.wikimedia.org/wiki/File:Romanesco_broccoli_2025_G2.jpg",
+              "https://commons.wikimedia.org/wiki/File:Fractal_Broccoli.jpg",
+              "https://commons.wikimedia.org/wiki/File:Romanesco_broccoli_(Brassica_oleracea).jpg",
+              "https://commons.wikimedia.org/wiki/File:Chou_Romanesco-coupe_longitudinale.jpg",
+              "https://commons.wikimedia.org/wiki/File:Romanesco_broccoli_in_Rome,_Italy.jpg",
+              "https://commons.wikimedia.org/wiki/File:Vitoria_-_Huertas_de_Olarizu_-_Romanescu_BT_01.jpg"
             ],
             "local_files": []
           }
@@ -224887,15 +224979,6 @@
             "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf#page=65",
             "source_key": "usda_hb66",
             "topic": "postharvest"
-          },
-          {
-            "title": {
-              "it": "Carciofo Romanesco del Lazio IGP - Registro UE delle DOP/IGP",
-              "en": "Carciofo Romanesco Del Lazio IGP - EU Register of PDO/PGI"
-            },
-            "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/details/EUGI00000013498",
-            "source_key": "eambrosia",
-            "topic": "dop_igp"
           },
           {
             "title": {
@@ -225045,12 +225128,6 @@
           "glossary_id": "chilling_injury",
           "fields": [
             "ripening_and_storage.postharvest_physiology.chilling_injury.symptoms"
-          ]
-        },
-        {
-          "glossary_id": "dop_igp",
-          "fields": [
-            "italian_varieties_and_territories.dop_igp_labels"
           ]
         },
         {
@@ -226086,7 +226163,9 @@
               "images"
             ],
             "urls": [
-              "https://commons.wikimedia.org/wiki/File%3ACichorium_intybus_var_intybus_clean_no-description.jpg"
+              "https://commons.wikimedia.org/wiki/File:Innere_Bl%C3%BCtenknospen_der_Puntarelle.jpg",
+              "https://commons.wikimedia.org/wiki/File:Cicoria_puntarelle_Torino.JPG",
+              "https://commons.wikimedia.org/wiki/File:Cicoria_puntarelle_Torino_coup%C3%A9e.JPG"
             ],
             "local_files": []
           }
@@ -227246,6 +227325,18 @@
               "https://www.worldfloraonline.org/taxon/wfo-0000631143"
             ],
             "local_files": []
+          },
+          {
+            "source_key": "wikimedia",
+            "name": "Wikimedia Commons API",
+            "topics": [
+              "images"
+            ],
+            "urls": [
+              "https://commons.wikimedia.org/wiki/File:New_stem_of_common_aspharagus.jpg",
+              "https://commons.wikimedia.org/wiki/File:Wild_asparagus_cut.JPG"
+            ],
+            "local_files": []
           }
         ],
         "useful_links": [
@@ -228130,6 +228221,7 @@
               "images"
             ],
             "urls": [
+              "https://commons.wikimedia.org/wiki/File:Salicornia_europaea_en_Bretagne.jpg",
               "https://commons.wikimedia.org/wiki/File%3AIllustration_Salicornia_europaea0_clean.jpg"
             ],
             "local_files": []
@@ -229447,8 +229539,20 @@
               "images"
             ],
             "urls": [
-              "https://pixabay.com/photos/okra-vegetables-chopped-okra-7357328/",
-              "https://pixabay.com/photos/okra-plant-vegetable-irrigation-588935/"
+              "https://pixabay.com/photos/okra-vegetables-chopped-okra-7357328/"
+            ],
+            "local_files": []
+          },
+          {
+            "source_key": "wikimedia",
+            "name": "Wikimedia Commons API",
+            "topics": [
+              "images"
+            ],
+            "urls": [
+              "https://commons.wikimedia.org/wiki/File:Fleur_et_fruit_de_gombo_(Abelmoschus_esculentus)_en_culture_au_Burkina_Faso_(78732).jpg",
+              "https://commons.wikimedia.org/wiki/File:Okra_pods_on_Abelmoschus_esculentus_plant_in_Margarita_Island,_Venezuela.jpg",
+              "https://commons.wikimedia.org/wiki/File:Abelmoschus_esculentus_%27Clemson_Spineless%27_(okra),_flowering_plant_(SaatPilot).jpg"
             ],
             "local_files": []
           }
@@ -230532,25 +230636,27 @@
             "local_files": []
           },
           {
-            "source_key": "pixabay",
-            "name": "Pixabay API",
-            "topics": [
-              "images"
-            ],
-            "urls": [
-              "https://pixabay.com/photos/chayote-chayotes-chayote-background-5318923/",
-              "https://pixabay.com/photos/mexican-cucumber-chayote-3672857/"
-            ],
-            "local_files": []
-          },
-          {
             "source_key": "wikimedia",
             "name": "Wikimedia Commons API",
             "topics": [
               "images"
             ],
             "urls": [
+              "https://commons.wikimedia.org/wiki/File:Chouchou_in_Reunion.jpg",
+              "https://commons.wikimedia.org/wiki/File:%D0%A7%D0%B0%D0%B9%D0%BE%D1%82%D1%8B.JPG",
+              "https://commons.wikimedia.org/wiki/File:Sechium_edule_Chayote_on_the_vine.jpg",
               "https://commons.wikimedia.org/wiki/File%3ASechium_edule_143-8738.jpg"
+            ],
+            "local_files": []
+          },
+          {
+            "source_key": "pixabay",
+            "name": "Pixabay API",
+            "topics": [
+              "images"
+            ],
+            "urls": [
+              "https://pixabay.com/photos/chayote-chayotes-chayote-background-5318923/"
             ],
             "local_files": []
           }
@@ -231207,7 +231313,7 @@
               "images"
             ],
             "urls": [
-              "https://commons.wikimedia.org/wiki/File%3ALampascioni.jpg"
+              "https://commons.wikimedia.org/wiki/File:Muscari_comosum_sl13.jpg"
             ],
             "local_files": []
           }
@@ -231927,7 +232033,8 @@
               "images"
             ],
             "urls": [
-              "https://commons.wikimedia.org/wiki/File%3AAb_food_16.jpg"
+              "https://commons.wikimedia.org/wiki/File%3AAb_food_16.jpg",
+              "https://commons.wikimedia.org/wiki/File:Lathyrus_sativus_sl29.jpg"
             ],
             "local_files": []
           },
@@ -233223,6 +233330,8 @@
               "images"
             ],
             "urls": [
+              "https://commons.wikimedia.org/wiki/File:Loquat_-_whole_and_cross_section.jpg",
+              "https://commons.wikimedia.org/wiki/File:Eriobotrya_japonica_Fruits.jpg",
               "https://commons.wikimedia.org/wiki/File%3AEriobotrya_japonica_SZ97.png"
             ],
             "local_files": []
@@ -234783,17 +234892,6 @@
             "local_files": []
           },
           {
-            "source_key": "wikimedia",
-            "name": "Wikimedia Commons API",
-            "topics": [
-              "images"
-            ],
-            "urls": [
-              "https://commons.wikimedia.org/wiki/File%3ACitrus_paradisi_%28Grapefruit%2C_pink%29_white_bg.jpg"
-            ],
-            "local_files": []
-          },
-          {
             "source_key": "pixabay",
             "name": "Pixabay API",
             "topics": [
@@ -234802,6 +234900,18 @@
             "urls": [
               "https://pixabay.com/photos/grapefruit-fruit-citrus-fruit-7650535/",
               "https://pixabay.com/photos/grapefruit-fruit-lemon-citrus-8197000/"
+            ],
+            "local_files": []
+          },
+          {
+            "source_key": "wikimedia",
+            "name": "Wikimedia Commons API",
+            "topics": [
+              "images"
+            ],
+            "urls": [
+              "https://commons.wikimedia.org/wiki/File:Grapefruit_from_Diamniadio,_Senegal_03.jpg",
+              "https://commons.wikimedia.org/wiki/File%3ACitrus_paradisi_%28Grapefruit%2C_pink%29_white_bg.jpg"
             ],
             "local_files": []
           },
@@ -236458,6 +236568,17 @@
             "local_files": []
           },
           {
+            "source_key": "unsplash",
+            "name": "Unsplash API",
+            "topics": [
+              "images"
+            ],
+            "urls": [
+              "https://unsplash.com/photos/three-ripe-quinces-hang-from-a-tree-branch-Px-MLp8RAts?utm_source=peak_season&utm_medium=referral"
+            ],
+            "local_files": []
+          },
+          {
             "source_key": "wikimedia",
             "name": "Wikimedia Commons API",
             "topics": [
@@ -236466,17 +236587,6 @@
             "urls": [
               "https://commons.wikimedia.org/wiki/File%3ACydonia_oblonga_Sturm08005.jpg",
               "https://commons.wikimedia.org/wiki/File%3ACydonia_oblonga_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-049.jpg"
-            ],
-            "local_files": []
-          },
-          {
-            "source_key": "unsplash",
-            "name": "Unsplash API",
-            "topics": [
-              "images"
-            ],
-            "urls": [
-              "https://unsplash.com/photos/three-ripe-quinces-hang-from-a-tree-branch-Px-MLp8RAts?utm_source=peak_season&utm_medium=referral"
             ],
             "local_files": []
           }
@@ -238097,6 +238207,7 @@
               "images"
             ],
             "urls": [
+              "https://commons.wikimedia.org/wiki/File:Ribes_rubrum_-_(PL)_Porzeczka_(27941676160).jpg",
               "https://commons.wikimedia.org/wiki/File%3ARedcurrant_%28Ribes_rubrum%29_fruits.jpg",
               "https://commons.wikimedia.org/wiki/File%3ARibes_rubrum00.jpg",
               "https://commons.wikimedia.org/wiki/File%3AHoffmann-Dennert_botanischer_Bilderatlas_%28Taf._47%29_%286425005559%29.jpg",
@@ -247481,6 +247592,20 @@
             "local_files": []
           },
           {
+            "source_key": "wikimedia",
+            "name": "Wikimedia Commons API",
+            "topics": [
+              "images"
+            ],
+            "urls": [
+              "https://commons.wikimedia.org/wiki/File:%22Passion_fruit%22.jpg",
+              "https://commons.wikimedia.org/wiki/File:Passionfruit_and_cross_section.jpg",
+              "https://commons.wikimedia.org/wiki/File:Passion_fruits_-_whole_and_halved.jpg",
+              "https://commons.wikimedia.org/wiki/File%3APassiflora_rubricaulis_1844_Joseph_Franz_Jacquin.jpg"
+            ],
+            "local_files": []
+          },
+          {
             "source_key": "pixabay",
             "name": "Pixabay API",
             "topics": [
@@ -247489,28 +247614,6 @@
             "urls": [
               "https://pixabay.com/photos/passion-fruit-fruit-plant-5710222/",
               "https://pixabay.com/photos/passion-fruit-fruit-plant-vines-5703284/"
-            ],
-            "local_files": []
-          },
-          {
-            "source_key": "wikimedia",
-            "name": "Wikimedia Commons API",
-            "topics": [
-              "images"
-            ],
-            "urls": [
-              "https://commons.wikimedia.org/wiki/File%3APassiflora_rubricaulis_1844_Joseph_Franz_Jacquin.jpg"
-            ],
-            "local_files": []
-          },
-          {
-            "source_key": "unsplash",
-            "name": "Unsplash API",
-            "topics": [
-              "images"
-            ],
-            "urls": [
-              "https://unsplash.com/photos/red-and-yellow-round-fruit-on-brown-wooden-table-dVBxFStU7kQ?utm_source=peak_season&utm_medium=referral"
             ],
             "local_files": []
           }
@@ -248802,6 +248905,20 @@
             "local_files": []
           },
           {
+            "source_key": "wikimedia",
+            "name": "Wikimedia Commons API",
+            "topics": [
+              "images"
+            ],
+            "urls": [
+              "https://commons.wikimedia.org/wiki/File:Owoce_wisni.jpg",
+              "https://commons.wikimedia.org/wiki/File%3ASauerkirschenfrucht_Prunus_cerasus_2.JPG",
+              "https://commons.wikimedia.org/wiki/File%3APrunus_cerasus_Sturm08060.jpg",
+              "https://commons.wikimedia.org/wiki/File%3AHoffmann-Dennert_botanischer_Bilderatlas_%28Taf._50%29_%286425006941%29.jpg"
+            ],
+            "local_files": []
+          },
+          {
             "source_key": "pixabay",
             "name": "Pixabay API",
             "topics": [
@@ -248809,19 +248926,6 @@
             ],
             "urls": [
               "https://pixabay.com/photos/sour-cherrys-fruit-fresh-branch-4296481/"
-            ],
-            "local_files": []
-          },
-          {
-            "source_key": "wikimedia",
-            "name": "Wikimedia Commons API",
-            "topics": [
-              "images"
-            ],
-            "urls": [
-              "https://commons.wikimedia.org/wiki/File%3ASauerkirschenfrucht_Prunus_cerasus_2.JPG",
-              "https://commons.wikimedia.org/wiki/File%3APrunus_cerasus_Sturm08060.jpg",
-              "https://commons.wikimedia.org/wiki/File%3AHoffmann-Dennert_botanischer_Bilderatlas_%28Taf._50%29_%286425006941%29.jpg"
             ],
             "local_files": []
           }
@@ -250119,6 +250223,8 @@
               "images"
             ],
             "urls": [
+              "https://commons.wikimedia.org/wiki/File:Walnuts_(6280039650).jpg",
+              "https://commons.wikimedia.org/wiki/File:Walnuts_(from_France).jpg",
               "https://commons.wikimedia.org/wiki/File%3AWalnuss_freigestellt_2022.jpg",
               "https://commons.wikimedia.org/wiki/File%3ANAS-029_Juglans_regia.png",
               "https://commons.wikimedia.org/wiki/File%3AK%C3%B6hler_Walnuss_1887.jpg"
@@ -250132,8 +250238,8 @@
               "images"
             ],
             "urls": [
-              "https://pixabay.com/photos/walnut-cracked-kernel-edible-nuts-13984/",
               "https://pixabay.com/photos/walnuts-walnut-tree-tree-green-nut-3549580/",
+              "https://pixabay.com/photos/walnut-cracked-kernel-edible-nuts-13984/",
               "https://pixabay.com/photos/walnuts-shell-nut-brown-snack-1739021/",
               "https://pixabay.com/photos/walnut-nut-shell-nutshell-open-3072681/"
             ],
@@ -251536,23 +251642,18 @@
             "local_files": []
           },
           {
-            "source_key": "pixabay",
-            "name": "Pixabay API",
-            "topics": [
-              "images"
-            ],
-            "urls": [
-              "https://pixabay.com/photos/hazelnuts-nuts-market-brown-nut-1583221/"
-            ],
-            "local_files": []
-          },
-          {
             "source_key": "wikimedia",
             "name": "Wikimedia Commons API",
             "topics": [
               "images"
             ],
             "urls": [
+              "https://commons.wikimedia.org/wiki/File:Hazelnut_Market_.jpg",
+              "https://commons.wikimedia.org/wiki/File:Hazelnuts_(Corylus_avellana)_-_whole_with_kernels.jpg",
+              "https://commons.wikimedia.org/wiki/File:Hazelnuts_(Corylus_avellana).jpg",
+              "https://commons.wikimedia.org/wiki/File:SmokedHazelnuts_(8364526026).jpg",
+              "https://commons.wikimedia.org/wiki/File:Hazelnut_(51283027793).jpg",
+              "https://commons.wikimedia.org/wiki/File:Corylus_avellana_-_Hazelnut_02.jpg",
               "https://commons.wikimedia.org/wiki/File%3ACorylus_avellana_Sturm04032.jpg",
               "https://commons.wikimedia.org/wiki/File%3ACorylus_avellana%2C_Lehrbuch_der_Botanik_%28Schmeil_1911%2C_Tafel_1%2C_HG_wei%C3%9F%29.jpg"
             ],
@@ -252935,6 +253036,23 @@
             "local_files": []
           },
           {
+            "source_key": "wikimedia",
+            "name": "Wikimedia Commons API",
+            "topics": [
+              "images"
+            ],
+            "urls": [
+              "https://commons.wikimedia.org/wiki/File:Mandorle_sgusciate.jpg",
+              "https://commons.wikimedia.org/wiki/File:Almonds_(from_France).jpg",
+              "https://commons.wikimedia.org/wiki/File:Almonds_-_in_shell,_shell_cracked_open,_shelled,_blanched.jpg",
+              "https://commons.wikimedia.org/wiki/File:Almendras_(Prunus_dulcis),_Hu%C3%A9rmeda,_Espa%C3%B1a_2012-05-19,_DD_01.JPG",
+              "https://commons.wikimedia.org/wiki/File:Prunus_dulcis_kz01.jpg",
+              "https://commons.wikimedia.org/wiki/File:Illustration_from_Medical_Botany,_digitally_enhanced_from_rawpixel%27s_own_original_plates_62.jpg",
+              "https://commons.wikimedia.org/wiki/File:The_American_Flora._Vol._1,_1855_-_pl._43_Prunus_amygdalus,_Oxalis_acetosella_(6022340342).jpg"
+            ],
+            "local_files": []
+          },
+          {
             "source_key": "pixabay",
             "name": "Pixabay API",
             "topics": [
@@ -252944,17 +253062,6 @@
               "https://pixabay.com/photos/almonds-food-healthy-almond-5179952/",
               "https://pixabay.com/photos/almond-nuts-healthy-eating-food-1474961/",
               "https://pixabay.com/photos/almond-nuts-nutrition-natural-5120350/"
-            ],
-            "local_files": []
-          },
-          {
-            "source_key": "wikimedia",
-            "name": "Wikimedia Commons API",
-            "topics": [
-              "images"
-            ],
-            "urls": [
-              "https://commons.wikimedia.org/wiki/File%3AHoffmann-Dennert_botanischer_Bilderatlas_%28Taf._50%29_%286425006941%29.jpg"
             ],
             "local_files": []
           }
@@ -254287,7 +254394,6 @@
               "images"
             ],
             "urls": [
-              "https://pixabay.com/photos/pistachios-shells-wood-pile-nuts-10218575/",
               "https://pixabay.com/photos/pistachio-peanut-tree-1137886/",
               "https://pixabay.com/photos/pistachio-nut-plant-flower-5200357/"
             ],
@@ -255807,6 +255913,7 @@
               "images"
             ],
             "urls": [
+              "https://commons.wikimedia.org/wiki/File:Ribes_nigrum_Finland.jpg",
               "https://commons.wikimedia.org/wiki/File%3ARibes_nigrum_%E2%80%94_Flora_Batava_%E2%80%94_Volume_v12.jpg",
               "https://commons.wikimedia.org/wiki/File%3ARibes_nigrum_%28Thorus_-_fig5%29.jpg"
             ],
@@ -257261,6 +257368,23 @@
             "local_files": []
           },
           {
+            "source_key": "wikimedia",
+            "name": "Wikimedia Commons API",
+            "topics": [
+              "images"
+            ],
+            "urls": [
+              "https://commons.wikimedia.org/wiki/File:Gooseberries.jpg",
+              "https://commons.wikimedia.org/wiki/File:Gooseberries.JPG",
+              "https://commons.wikimedia.org/wiki/File:Gooseberries_(5980340315).jpg",
+              "https://commons.wikimedia.org/wiki/File:Gooseberry-spring.jpg",
+              "https://commons.wikimedia.org/wiki/File:Gooseberry_closeup.jpg",
+              "https://commons.wikimedia.org/wiki/File%3ARibes_uva_crispa%2C_var_rosea_%28Thory_-_fig9%29.jpg",
+              "https://commons.wikimedia.org/wiki/File%3ARibes_uva_crispa_%28Thory_-_fig6%29.jpg"
+            ],
+            "local_files": []
+          },
+          {
             "source_key": "pixabay",
             "name": "Pixabay API",
             "topics": [
@@ -257268,18 +257392,6 @@
             ],
             "urls": [
               "https://pixabay.com/photos/gooseberry-fruits-tree-176450/"
-            ],
-            "local_files": []
-          },
-          {
-            "source_key": "wikimedia",
-            "name": "Wikimedia Commons API",
-            "topics": [
-              "images"
-            ],
-            "urls": [
-              "https://commons.wikimedia.org/wiki/File%3ARibes_uva_crispa%2C_var_rosea_%28Thory_-_fig9%29.jpg",
-              "https://commons.wikimedia.org/wiki/File%3ARibes_uva_crispa_%28Thory_-_fig6%29.jpg"
             ],
             "local_files": []
           }
@@ -258499,8 +258611,8 @@
               "images"
             ],
             "urls": [
-              "https://pixabay.com/photos/lingonberry-berries-shrub-plant-5613693/",
-              "https://pixabay.com/photos/cranberry-spoon-fruit-sour-red-1767427/"
+              "https://pixabay.com/photos/cranberry-spoon-fruit-sour-red-1767427/",
+              "https://pixabay.com/photos/lingonberry-berries-shrub-plant-5613693/"
             ],
             "local_files": []
           },
@@ -258511,6 +258623,8 @@
               "images"
             ],
             "urls": [
+              "https://commons.wikimedia.org/wiki/File:Vaccinium_vitis-idaea_Bor%C3%B3wka_brusznica_2023-08-25_Dolina_Roztoki_02.jpg",
+              "https://commons.wikimedia.org/wiki/File:Vaccinium_vitis-idaea_in_Mount_Ontake.jpg",
               "https://commons.wikimedia.org/wiki/File%3AVaccinium_vitis-idaea_%E2%80%94_Flora_Batava_%E2%80%94_Volume_v6.jpg"
             ],
             "local_files": []
@@ -259781,8 +259895,12 @@
               "images"
             ],
             "urls": [
-              "https://commons.wikimedia.org/wiki/File%3ASambucus_nigra_Sturm12042.jpg",
-              "https://commons.wikimedia.org/wiki/File%3ASambucus_nigra.jpg"
+              "https://commons.wikimedia.org/wiki/File:Sambucus_racemosa_RF.jpg",
+              "https://commons.wikimedia.org/wiki/File:Berries_sambucus_racemosa.jpg",
+              "https://commons.wikimedia.org/wiki/File:00_3775_Schwarzer_Hollunder_(Sambucus_nigra).jpg",
+              "https://commons.wikimedia.org/wiki/File:150_Sambucus_nigra_L.jpg",
+              "https://commons.wikimedia.org/wiki/File%3ASambucus_nigra.jpg",
+              "https://commons.wikimedia.org/wiki/File%3ASambucus_nigra_Sturm12042.jpg"
             ],
             "local_files": []
           }
@@ -261055,6 +261173,19 @@
             "local_files": []
           },
           {
+            "source_key": "wikimedia",
+            "name": "Wikimedia Commons API",
+            "topics": [
+              "images"
+            ],
+            "urls": [
+              "https://commons.wikimedia.org/wiki/File:Morus_alba_(white_mulberry),_fruit_(SaatPilot).jpg",
+              "https://commons.wikimedia.org/wiki/File:Morus_sp._01.jpg",
+              "https://commons.wikimedia.org/wiki/File%3AThe_American_Flora._Vol._1%2C_1855_-_pl._44_Morus_nigra_%286021785145%29.jpg"
+            ],
+            "local_files": []
+          },
+          {
             "source_key": "pixabay",
             "name": "Pixabay API",
             "topics": [
@@ -261063,21 +261194,7 @@
             "urls": [
               "https://pixabay.com/photos/mulberry-tree-nature-2121183/",
               "https://pixabay.com/photos/mulberry-mulberry-red-mulberry-tree-2353908/",
-              "https://pixabay.com/photos/mulberry-israel-tree-organic-74643/",
               "https://pixabay.com/photos/mulberry-mulberries-fruit-berry-248026/"
-            ],
-            "local_files": []
-          },
-          {
-            "source_key": "wikimedia",
-            "name": "Wikimedia Commons API",
-            "topics": [
-              "images"
-            ],
-            "urls": [
-              "https://commons.wikimedia.org/wiki/File%3AEB1911_Moraceae_-_Morus_nigra.jpg",
-              "https://commons.wikimedia.org/wiki/File%3AThe_American_Flora._Vol._1%2C_1855_-_pl._44_Morus_nigra_%286021785145%29.jpg",
-              "https://commons.wikimedia.org/wiki/File%3AWWB-0283-138-Morus_nigra-crop.png"
             ],
             "local_files": []
           }
@@ -262019,6 +262136,22 @@
             "local_files": []
           },
           {
+            "source_key": "wikimedia",
+            "name": "Wikimedia Commons API",
+            "topics": [
+              "images"
+            ],
+            "urls": [
+              "https://commons.wikimedia.org/wiki/File:Unpeeled_cape_gooseberries.jpg",
+              "https://commons.wikimedia.org/wiki/File:Lampionblume_(Physalis_alkekengi)-20260208-RM-121159.jpg",
+              "https://commons.wikimedia.org/wiki/File:Physalis_peruviana_fruits_close-up.jpg",
+              "https://commons.wikimedia.org/wiki/File:Physalis_peruviana_calix_open_close-up.jpg",
+              "https://commons.wikimedia.org/wiki/File:Physalis_rz.jpg",
+              "https://commons.wikimedia.org/wiki/File%3APhysalis_peruviana_%28Claire_Felloni%29.jpg"
+            ],
+            "local_files": []
+          },
+          {
             "source_key": "pixabay",
             "name": "Pixabay API",
             "topics": [
@@ -262027,19 +262160,7 @@
             "urls": [
               "https://pixabay.com/photos/physalis-cape-gooseberry-nature-8610807/",
               "https://pixabay.com/photos/cape-gooseberry-physalis-peruviana-3590722/",
-              "https://pixabay.com/photos/physalis-bladder-cherry-6704508/",
-              "https://pixabay.com/photos/physalis-fall-food-leaf-fruit-2908594/"
-            ],
-            "local_files": []
-          },
-          {
-            "source_key": "wikimedia",
-            "name": "Wikimedia Commons API",
-            "topics": [
-              "images"
-            ],
-            "urls": [
-              "https://commons.wikimedia.org/wiki/File%3APhysalis_peruviana_%28Claire_Felloni%29.jpg"
+              "https://pixabay.com/photos/physalis-bladder-cherry-6704508/"
             ],
             "local_files": []
           }
@@ -263074,6 +263195,8 @@
               "images"
             ],
             "urls": [
+              "https://commons.wikimedia.org/wiki/File:Coconuts,_Shaheed_Island,_Andamans.jpg",
+              "https://commons.wikimedia.org/wiki/File:Coconuts,_Andamans.jpg",
               "https://commons.wikimedia.org/wiki/File%3AOval_shaped_brown_coconut_%284268223207%29.jpg",
               "https://commons.wikimedia.org/wiki/File%3ACocos_nucifera_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-187.jpg"
             ],
@@ -264160,8 +264283,8 @@
             ],
             "urls": [
               "https://pixabay.com/photos/carob-pods-carob-pods-seeds-73764/",
-              "https://pixabay.com/photos/beans-carob-food-fruit-ingredient-72058/",
-              "https://pixabay.com/photos/black-carob-ceratonia-siliqua-tree-88477/"
+              "https://pixabay.com/photos/black-carob-ceratonia-siliqua-tree-88477/",
+              "https://pixabay.com/photos/beans-carob-food-fruit-ingredient-72058/"
             ],
             "local_files": []
           },
@@ -264172,6 +264295,9 @@
               "images"
             ],
             "urls": [
+              "https://commons.wikimedia.org/wiki/File:Ceratonia_siliqua_-_Carob_02.jpg",
+              "https://commons.wikimedia.org/wiki/File:Ceratonia_siliqua_-_Carob_05.jpg",
+              "https://commons.wikimedia.org/wiki/File:Ceratonia_siliqua_-_Carob_01.jpg",
               "https://commons.wikimedia.org/wiki/File%3AIllustration_from_Pomona_Italiana_Giorgio_Gallesio_by_rawpixel00034.jpg"
             ],
             "local_files": []
@@ -265268,6 +265394,23 @@
             "local_files": []
           },
           {
+            "source_key": "wikimedia",
+            "name": "Wikimedia Commons API",
+            "topics": [
+              "images"
+            ],
+            "urls": [
+              "https://commons.wikimedia.org/wiki/File:Ziziphus_jujuba_cv._Dongzao_(20240716).jpg",
+              "https://commons.wikimedia.org/wiki/File:Ziziphus_jujuba_(fruit).jpg",
+              "https://commons.wikimedia.org/wiki/File:Ziziphus_jujuba_(California).jpg",
+              "https://commons.wikimedia.org/wiki/File:%E6%A3%97%E6%A8%B9_Jujube_Tree_-_panoramio.jpg",
+              "https://commons.wikimedia.org/wiki/File:Jujubes_%C3%A0_Fossano.jpg",
+              "https://commons.wikimedia.org/wiki/File:Jujube_n.jpg",
+              "https://commons.wikimedia.org/wiki/File%3AZizyphus_zizyphus_Ypey54.jpg"
+            ],
+            "local_files": []
+          },
+          {
             "source_key": "pixabay",
             "name": "Pixabay API",
             "topics": [
@@ -265276,17 +265419,6 @@
             "urls": [
               "https://pixabay.com/photos/jujube-fruit-nature-tree-2646606/",
               "https://pixabay.com/photos/jujube-fruits-harvest-produce-5559837/"
-            ],
-            "local_files": []
-          },
-          {
-            "source_key": "wikimedia",
-            "name": "Wikimedia Commons API",
-            "topics": [
-              "images"
-            ],
-            "urls": [
-              "https://commons.wikimedia.org/wiki/File%3AZizyphus_zizyphus_Ypey54.jpg"
             ],
             "local_files": []
           }
@@ -266161,7 +266293,9 @@
               "images"
             ],
             "urls": [
+              "https://commons.wikimedia.org/wiki/File:Mespilus_germanica_03.jpg",
               "https://commons.wikimedia.org/wiki/File%3AMespilus_germanica-002.jpg",
+              "https://commons.wikimedia.org/wiki/File:Mespilus_germanica_St-Cyr-Montmalin_08_septembre_2014_0363.JPG",
               "https://commons.wikimedia.org/wiki/File%3AMespilus_germanica_Sturm3.jpg"
             ],
             "local_files": []
@@ -267255,6 +267389,20 @@
             "local_files": []
           },
           {
+            "source_key": "wikimedia",
+            "name": "Wikimedia Commons API",
+            "topics": [
+              "images"
+            ],
+            "urls": [
+              "https://commons.wikimedia.org/wiki/File:Mirabelles.jpg",
+              "https://commons.wikimedia.org/wiki/File:Prunus_domestica_subsp_syriaca.jpg",
+              "https://commons.wikimedia.org/wiki/File:RoscheiderhofMiarabelleVonNancy58.jpg",
+              "https://commons.wikimedia.org/wiki/File%3AIllustration_from_Pomona_Italiana_Giorgio_Gallesio_by_rawpixel00030.jpg"
+            ],
+            "local_files": []
+          },
+          {
             "source_key": "pixabay",
             "name": "Pixabay API",
             "topics": [
@@ -267265,17 +267413,6 @@
               "https://pixabay.com/photos/mirabelle-mirabelle-flowers-plum-720640/",
               "https://pixabay.com/photos/mirabelle-small-yellow-plum-4953467/",
               "https://pixabay.com/photos/mirabelle-mirabelles-yellow-tree-3614351/"
-            ],
-            "local_files": []
-          },
-          {
-            "source_key": "wikimedia",
-            "name": "Wikimedia Commons API",
-            "topics": [
-              "images"
-            ],
-            "urls": [
-              "https://commons.wikimedia.org/wiki/File%3AIllustration_from_Pomona_Italiana_Giorgio_Gallesio_by_rawpixel00030.jpg"
             ],
             "local_files": []
           }
@@ -268185,7 +268322,10 @@
               "images"
             ],
             "urls": [
-              "https://commons.wikimedia.org/wiki/File%3ACitron.jpg",
+              "https://commons.wikimedia.org/wiki/File:Citrons_de_Menton_(close-up).jpg",
+              "https://commons.wikimedia.org/wiki/File:Citrus_medica_001.jpg",
+              "https://commons.wikimedia.org/wiki/File:Citrus_medica_L.JPG",
+              "https://commons.wikimedia.org/wiki/File:Citrus_medica.JPG",
               "https://commons.wikimedia.org/wiki/File%3ACitron_%28Citrus_medica%29%3B_fruiting_branch._Coloured_etching_by_Wellcome_V0044301.jpg",
               "https://commons.wikimedia.org/wiki/File%3ACitron_%28Citrus_medica_L.%29%3B_flowering_and_fruiting_stem._Colo_Wellcome_V0043083.jpg"
             ],
@@ -269064,6 +269204,21 @@
             ],
             "urls": [
               "https://www.worldfloraonline.org/taxon/wfo-0000608176"
+            ],
+            "local_files": []
+          },
+          {
+            "source_key": "wikimedia",
+            "name": "Wikimedia Commons API",
+            "topics": [
+              "images"
+            ],
+            "urls": [
+              "https://commons.wikimedia.org/wiki/File:Citrus_myrtifolia_2.jpg",
+              "https://commons.wikimedia.org/wiki/File:Citrus_aurantium_var._myrtifolia_Chinotto_1zz.jpg",
+              "https://commons.wikimedia.org/wiki/File:Citrus_myrtifolia_(villa_Hanbury,_Italy).jpg",
+              "https://commons.wikimedia.org/wiki/File:Flore_m%C3%A9dicale_des_Antilles,_ou,_Trait%C3%A9_des_plantes_usuelles_(Pl._219)_(8182078589).jpg",
+              "https://commons.wikimedia.org/wiki/File:The_Botanical_register_consisting_of_coloured_figures_of_(1815)_(14793099233).jpg"
             ],
             "local_files": []
           }
@@ -270311,27 +270466,28 @@
             "local_files": []
           },
           {
-            "source_key": "pixabay",
-            "name": "Pixabay API",
-            "topics": [
-              "images"
-            ],
-            "urls": [
-              "https://pixabay.com/photos/olives-nature-oil-green-natural-1586638/",
-              "https://pixabay.com/photos/olives-tree-olive-tree-green-789140/",
-              "https://pixabay.com/photos/olives-rain-green-tree-spain-5043603/"
-            ],
-            "local_files": []
-          },
-          {
             "source_key": "wikimedia",
             "name": "Wikimedia Commons API",
             "topics": [
               "images"
             ],
             "urls": [
-              "https://commons.wikimedia.org/wiki/File%3AOlive_%28Olea_europaea%29_and_Russian_olive_%28Elaeagnus_angustifo_Wellcome_V0044252.jpg",
-              "https://commons.wikimedia.org/wiki/File%3AIllustrations_of_the_botany_and_other_branches_of_the_natural_history_of_the_Himalayan_Mountains_%28Pl._65%29_%286982085484%29%2C_Olea_ferruginea.jpg"
+              "https://commons.wikimedia.org/wiki/File:Lamiales_-_Olea_europaea_-_9.jpg",
+              "https://commons.wikimedia.org/wiki/File:Olivenbaum_(Olea_europaea)_15.jpg",
+              "https://commons.wikimedia.org/wiki/File:Olea_europaea._Olivar.jpg",
+              "https://commons.wikimedia.org/wiki/File:NAS-087_Olea_europaea.png",
+              "https://commons.wikimedia.org/wiki/File%3AOlive_%28Olea_europaea%29_and_Russian_olive_%28Elaeagnus_angustifo_Wellcome_V0044252.jpg"
+            ],
+            "local_files": []
+          },
+          {
+            "source_key": "pixabay",
+            "name": "Pixabay API",
+            "topics": [
+              "images"
+            ],
+            "urls": [
+              "https://pixabay.com/photos/olives-tree-olive-tree-green-789140/"
             ],
             "local_files": []
           }
@@ -271570,7 +271726,9 @@
               "images"
             ],
             "urls": [
+              "https://commons.wikimedia.org/wiki/File:Oronges.jpg",
               "https://commons.wikimedia.org/wiki/File%3AAmanita_sp_Tunisia.jpg",
+              "https://commons.wikimedia.org/wiki/File:Amanita_caesarea_collection.jpg",
               "https://commons.wikimedia.org/wiki/File%3AAtlas_des_champignons_comestibles_et_v%C3%A9n%C3%A9neux_%28Planche_2%29_%286358013309%29.jpg",
               "https://commons.wikimedia.org/wiki/File%3ABresadola_-_Amanita_caesarea.png"
             ],
@@ -272762,8 +272920,11 @@
               "images"
             ],
             "urls": [
-              "https://commons.wikimedia.org/wiki/File%3ALeiodes_cinnamomea_and_Tuber_melanosporum_%28illustration_by_John_Curtis%2C_1829-1840%29.jpg",
-              "https://commons.wikimedia.org/wiki/File%3ATuber_melanosporum_Vittadini_1831_%28Fungi_Ascomycota_Pezizomycotina_Pezizomycetes_Pezizales_Tuberace%C3%A6%29_%2825817500456%29.jpg"
+              "https://commons.wikimedia.org/wiki/File:%E1%83%96%E1%83%90%E1%83%A4%E1%83%AE%E1%83%A3%E1%83%9A%E1%83%98%E1%83%A1_%E1%83%A2%E1%83%A0%E1%83%98%E1%83%A3%E1%83%A4%E1%83%94%E1%83%9A%E1%83%98_Summer_Truffle_-_Tuber_aestivum.jpg",
+              "https://commons.wikimedia.org/wiki/File%3ATuber_melanosporum_Vittadini_1831_%28Fungi_Ascomycota_Pezizomycotina_Pezizomycetes_Pezizales_Tuberace%C3%A6%29_%2825817500456%29.jpg",
+              "https://commons.wikimedia.org/wiki/File:Summer_Truffle_%E1%83%96%E1%83%90%E1%83%A4%E1%83%AE%E1%83%A3%E1%83%9A%E1%83%98%E1%83%A1_%E1%83%A2%E1%83%A0%E1%83%98%E1%83%A3%E1%83%A4%E1%83%94%E1%83%9A%E1%83%98.jpg",
+              "https://commons.wikimedia.org/wiki/File:Tuber_macrosporum_486366.jpg",
+              "https://commons.wikimedia.org/wiki/File%3ALeiodes_cinnamomea_and_Tuber_melanosporum_%28illustration_by_John_Curtis%2C_1829-1840%29.jpg"
             ],
             "local_files": []
           }
@@ -273652,6 +273813,18 @@
               "https://www.gbif.org/species/5258456"
             ],
             "local_files": []
+          },
+          {
+            "source_key": "wikimedia",
+            "name": "Wikimedia Commons API",
+            "topics": [
+              "images"
+            ],
+            "urls": [
+              "https://commons.wikimedia.org/wiki/File:Donbalan_or_Truffle_Fungus.jpg",
+              "https://commons.wikimedia.org/wiki/File:White-truffle-pic.jpg"
+            ],
+            "local_files": []
           }
         ],
         "useful_links": [
@@ -273703,6 +273876,9 @@
           "images.gallery",
           "images.image_details",
           "images.primary",
+          "italian_varieties_and_territories.dop_igp_labels",
+          "italian_varieties_and_territories.eambrosia_verified",
+          "italian_varieties_and_territories.has_dop_igp",
           "names",
           "nutrition_and_sustainability.allergens_eu",
           "nutrition_and_sustainability.culinary_waste_reduction",
@@ -277244,9 +277420,21 @@
               "images"
             ],
             "urls": [
-              "https://pixabay.com/photos/edible-mushroom-shiitake-mushrooms-3581915/",
-              "https://pixabay.com/photos/food-shiitake-mushrooms-dried-2990320/",
-              "https://pixabay.com/photos/food-shiitake-mushrooms-dried-2990321/"
+              "https://pixabay.com/photos/edible-mushroom-shiitake-mushrooms-3581915/"
+            ],
+            "local_files": []
+          },
+          {
+            "source_key": "wikimedia",
+            "name": "Wikimedia Commons API",
+            "topics": [
+              "images"
+            ],
+            "urls": [
+              "https://commons.wikimedia.org/wiki/File:Shiitake_(Lentinula_edodes).jpg",
+              "https://commons.wikimedia.org/wiki/File:Suizhou_pattern_shiitake_mushrooms.jpg",
+              "https://commons.wikimedia.org/wiki/File:Shiitake_(3413384832).jpg",
+              "https://commons.wikimedia.org/wiki/File:Shiitake_Growing_On_Logs_In_Our_Garden_(8143332267).jpg"
             ],
             "local_files": []
           }
@@ -278268,7 +278456,10 @@
               "images"
             ],
             "urls": [
+              "https://commons.wikimedia.org/wiki/File:Pleurotus_eryngii_mushrooms_at_the_Edgar_Quinet_market.jpg",
               "https://commons.wikimedia.org/wiki/File%3ASeta_de_cardo_%28Pleurotus_eryngii%29%2C_2012-10-03%2C_DD_01.JPG",
+              "https://commons.wikimedia.org/wiki/File:Mushroom_Reference_-27.jpg",
+              "https://commons.wikimedia.org/wiki/File:Kr%C3%A4uter-Seitling_Pleurotus_eryngii.jpg",
               "https://commons.wikimedia.org/wiki/File%3ANouvel_atlas_de_poche_des_champignons_comestibles_et_v%C3%A9n%C3%A9neux_%28Pl._30%29_%286459636521%29.jpg"
             ],
             "local_files": []
