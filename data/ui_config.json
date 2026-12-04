@@ -1,7 +1,7 @@
 {
   "_meta": {
     "description": "Map of the app icons, editable with the Admin Studio (Icons tab). icon = svg:<folder>/<name> (app/assets/icons) or material:<name> (Material Symbols Rounded). target database = also written into the database by build_app_support_metadata.py.",
-    "updated": "2026-11-12"
+    "updated": "2026-12-04"
   },
   "icon_slots": [
     {
@@ -893,6 +893,96 @@
       "description": "Titoletto Composti Bioattivi",
       "description_en": "\"Bioactive Compounds\" subtitle",
       "icon": "svg:ui/bioactive",
+      "target": "app"
+    },
+    {
+      "slot": "onboarding.welcome",
+      "group": "Tour di benvenuto",
+      "group_en": "Welcome tour",
+      "description": "Pagina 1, Benvenuto",
+      "description_en": "Page 1, Welcome",
+      "icon": "svg:season/peak_season",
+      "target": "app"
+    },
+    {
+      "slot": "onboarding.method",
+      "group": "Tour di benvenuto",
+      "group_en": "Welcome tour",
+      "description": "Pagina 2, Il lavoro dietro i dati",
+      "description_en": "Page 2, The work behind the data",
+      "icon": "material:verified",
+      "target": "app"
+    },
+    {
+      "slot": "onboarding.season",
+      "group": "Tour di benvenuto",
+      "group_en": "Welcome tour",
+      "description": "Pagina 3, Stagionalità",
+      "description_en": "Page 3, Seasonality",
+      "icon": "material:calendar_month",
+      "target": "app"
+    },
+    {
+      "slot": "onboarding.detail",
+      "group": "Tour di benvenuto",
+      "group_en": "Welcome tour",
+      "description": "Pagina 4, Scheda prodotto",
+      "description_en": "Page 4, Product page",
+      "icon": "material:menu_book",
+      "target": "app"
+    },
+    {
+      "slot": "onboarding.shopping",
+      "group": "Tour di benvenuto",
+      "group_en": "Welcome tour",
+      "description": "Pagina 5, Spesa",
+      "description_en": "Page 5, Shopping",
+      "icon": "svg:ui/shopping_mode",
+      "target": "app"
+    },
+    {
+      "slot": "onboarding.privacy",
+      "group": "Tour di benvenuto",
+      "group_en": "Welcome tour",
+      "description": "Pagina 6, Open source e privacy",
+      "description_en": "Page 6, Open source and privacy",
+      "icon": "material:visibility_off",
+      "target": "app"
+    },
+    {
+      "slot": "onboarding.open_source",
+      "group": "Tour di benvenuto",
+      "group_en": "Welcome tour",
+      "description": "Pagina 6, punto open source",
+      "description_en": "Page 6, open source point",
+      "icon": "material:code",
+      "target": "app"
+    },
+    {
+      "slot": "onboarding.on_device",
+      "group": "Tour di benvenuto",
+      "group_en": "Welcome tour",
+      "description": "Pagina 6, punto dati sul telefono",
+      "description_en": "Page 6, data on the phone point",
+      "icon": "material:storage",
+      "target": "app"
+    },
+    {
+      "slot": "onboarding.ready",
+      "group": "Tour di benvenuto",
+      "group_en": "Welcome tour",
+      "description": "Pagina 7, Pronto",
+      "description_en": "Page 7, Ready",
+      "icon": "material:auto_awesome",
+      "target": "app"
+    },
+    {
+      "slot": "settings.tour",
+      "group": "Impostazioni",
+      "group_en": "Settings",
+      "description": "Voce Rivedi il Tour",
+      "description_en": "\"Replay the Tour\" entry",
+      "icon": "material:tips_and_updates",
       "target": "app"
     }
   ]

@@ -1,7 +1,7 @@
 {
   "_meta": {
     "description": "Testi dell'interfaccia dell'app Peak Season (IT/EN). Li legge CopyService all'avvio; si modificano con scripts/copy_editor.py. I segnaposto tra graffe, es. {n}, vanno lasciati invariati. Chiavi uniche nel formato schermata.elemento.",
-    "updated": "2026-11-25"
+    "updated": "2026-12-04"
   },
   "strings": [
     {
@@ -2460,6 +2460,447 @@
       "element_description": "Settings: About, licence details",
       "it": "Codice MIT · Dati CC BY 4.0 · I dati di terzi seguono le condizioni delle rispettive fonti",
       "en": "Code MIT · Data CC BY 4.0 · Third-party data follow the terms of their sources"
+    },
+    {
+      "screen": "onboarding",
+      "key": "onboarding.skip",
+      "element_description": "Welcome tour: Button to skip the tour",
+      "it": "Salta",
+      "en": "Skip"
+    },
+    {
+      "screen": "onboarding",
+      "key": "onboarding.next",
+      "element_description": "Welcome tour: Button to the next page",
+      "it": "Avanti",
+      "en": "Next"
+    },
+    {
+      "screen": "onboarding",
+      "key": "onboarding.start",
+      "element_description": "Welcome tour: Button on the last page that closes the tour",
+      "it": "Inizia",
+      "en": "Get Started"
+    },
+    {
+      "screen": "onboarding",
+      "key": "onboarding.welcome_title",
+      "element_description": "Welcome tour: page 1 title",
+      "it": "Benvenuto in Peak Season",
+      "en": "Welcome to Peak Season"
+    },
+    {
+      "screen": "onboarding",
+      "key": "onboarding.welcome_body",
+      "element_description": "Welcome tour: page 1 text",
+      "it": "Peak Season ti informa sulla stagionalità di {n} prodotti tra frutta, verdura, erbe, funghi e cereali.",
+      "en": "Peak Season tells you about the seasonality of {n} items across fruit, vegetables, herbs, mushrooms and grains."
+    },
+    {
+      "screen": "onboarding",
+      "key": "onboarding.welcome_1_title",
+      "element_description": "Welcome tour: page 1, point 1 title",
+      "it": "Segui la Stagionalità",
+      "en": "Follow the Seasons"
+    },
+    {
+      "screen": "onboarding",
+      "key": "onboarding.welcome_1_text",
+      "element_description": "Welcome tour: page 1, point 1 text",
+      "it": "Al picco della stagione i prodotti hanno più sapore, spesso costano meno e di solito hanno un impatto ambientale minore, perché richiedono meno risorse per essere prodotti e meno energia per arrivare in tavola.",
+      "en": "At their seasonal peak, items taste better, often cost less and usually have a smaller environmental impact, because they need fewer resources to grow and less energy to reach your table."
+    },
+    {
+      "screen": "onboarding",
+      "key": "onboarding.welcome_2_title",
+      "element_description": "Welcome tour: page 1, point 2 title",
+      "it": "Non Solo un Calendario",
+      "en": "More Than a Calendar"
+    },
+    {
+      "screen": "onboarding",
+      "key": "onboarding.welcome_2_text",
+      "element_description": "Welcome tour: page 1, point 2 text",
+      "it": "Per ogni prodotto l'app ti dà informazioni su come sceglierlo e conservarlo, sul suo valore nutrizionale e sul suo impatto ambientale. Trovi anche le varietà italiane e le indicazioni per coltivarlo, se hai un orto.",
+      "en": "For every item the app tells you how to choose and store it, its nutritional value and its environmental impact. You also find Italian varieties and growing tips, if you have a vegetable garden."
+    },
+    {
+      "screen": "onboarding",
+      "key": "onboarding.welcome_3_title",
+      "element_description": "Welcome tour: page 1, point 3 title",
+      "it": "Tutto in Locale",
+      "en": "All Stored Locally"
+    },
+    {
+      "screen": "onboarding",
+      "key": "onboarding.welcome_3_text",
+      "element_description": "Welcome tour: page 1, point 3 text",
+      "it": "L'app funziona anche senza connessione internet.",
+      "en": "The app works without an internet connection too."
+    },
+    {
+      "screen": "onboarding",
+      "key": "onboarding.method_title",
+      "element_description": "Welcome tour: page 2 title",
+      "it": "Il Lavoro Dietro i Dati",
+      "en": "The Work Behind the Data"
+    },
+    {
+      "screen": "onboarding",
+      "key": "onboarding.method_body",
+      "element_description": "Welcome tour: page 2 text",
+      "it": "Ogni informazione viene da fonti ufficiali e scientifiche, confrontate tra loro e citate nella scheda del prodotto.",
+      "en": "Every piece of information comes from official and scientific sources, cross-checked and cited on the item's page."
+    },
+    {
+      "screen": "onboarding",
+      "key": "onboarding.method_1_title",
+      "element_description": "Welcome tour: page 2, point 1 title",
+      "it": "{sources} Fonti Consultate",
+      "en": "{sources} Sources Consulted"
+    },
+    {
+      "screen": "onboarding",
+      "key": "onboarding.method_1_text",
+      "element_description": "Welcome tour: page 2, point 1 text",
+      "it": "Tra cui CREA, EUFIC, USDA, UC Davis, i regolamenti UE, il registro europeo DOP e IGP e l'elenco ministeriale dei prodotti tradizionali.",
+      "en": "Including CREA, EUFIC, USDA, UC Davis, EU regulations, the EU register of PDO and PGI products and the Italian list of traditional products."
+    },
+    {
+      "screen": "onboarding",
+      "key": "onboarding.method_2_title",
+      "element_description": "Welcome tour: page 2, point 2 title",
+      "it": "Niente Dati Inventati",
+      "en": "No Made-Up Data"
+    },
+    {
+      "screen": "onboarding",
+      "key": "onboarding.method_2_text",
+      "element_description": "Welcome tour: page 2, point 2 text",
+      "it": "Se un dato manca l'app lo dice; le stime sono sempre segnate con ≈ e spiegate con approfondimenti dedicati.",
+      "en": "If a value is missing the app says so; estimates are always marked with ≈ and explained in dedicated notes."
+    },
+    {
+      "screen": "onboarding",
+      "key": "onboarding.method_3_title",
+      "element_description": "Welcome tour: page 2, point 3 title",
+      "it": "Tutto Verificabile",
+      "en": "Everything Can Be Checked"
+    },
+    {
+      "screen": "onboarding",
+      "key": "onboarding.method_3_text",
+      "element_description": "Welcome tour: page 2, point 3 text",
+      "it": "Nella scheda di ogni prodotto trovi le fonti per ciascun argomento, e il \"?\" spiega cosa significa ogni valore e come è stato ottenuto.",
+      "en": "On each item's page you find the sources for every topic, and the \"?\" explains what each value means and how it was obtained."
+    },
+    {
+      "screen": "onboarding",
+      "key": "onboarding.season_title",
+      "element_description": "Welcome tour: page 3 title",
+      "it": "Stagionalità Locale",
+      "en": "Local Seasonality"
+    },
+    {
+      "screen": "onboarding",
+      "key": "onboarding.season_body",
+      "element_description": "Welcome tour: page 3 text",
+      "it": "La stagionalità cambia con il clima: l'app usa le zone climatiche europee EUFIC e, per l'Italia, i calendari di Nord, Centro e Sud Italia.",
+      "en": "Seasonality depends on climate: the app uses the EUFIC European climate zones and, for Italy, the calendars of Northern, Central and Southern Italy."
+    },
+    {
+      "screen": "onboarding",
+      "key": "onboarding.season_1_title",
+      "element_description": "Welcome tour: page 3, point 1 title",
+      "it": "Sei Fasi di Stagionalità",
+      "en": "Six Season Stages"
+    },
+    {
+      "screen": "onboarding",
+      "key": "onboarding.season_1_text",
+      "element_description": "Welcome tour: page 3, point 1 text",
+      "it": "Primizia, Di Stagione, Picco, Fine Stagione, Fuori Stagione e Non Coltivato Qui: capisci subito se è il momento giusto.",
+      "en": "Early Season, In Season, Peak, End of Season, Out of Season and Not Grown Locally: you see at once whether it is the right time."
+    },
+    {
+      "screen": "onboarding",
+      "key": "onboarding.season_2_title",
+      "element_description": "Welcome tour: page 3, point 2 title",
+      "it": "Ogni Mese a Colpo d'Occhio",
+      "en": "Every Month at a Glance"
+    },
+    {
+      "screen": "onboarding",
+      "key": "onboarding.season_2_text",
+      "element_description": "Welcome tour: page 3, point 2 text",
+      "it": "Scorri i mesi e passa dalla griglia alla lista o al calendario annuale per organizzare la spesa in anticipo.",
+      "en": "Browse the months and switch between grid, list and the yearly calendar to plan your shopping ahead."
+    },
+    {
+      "screen": "onboarding",
+      "key": "onboarding.season_3_title",
+      "element_description": "Welcome tour: page 3, point 3 title",
+      "it": "La Tua Zona",
+      "en": "Your Zone"
+    },
+    {
+      "screen": "onboarding",
+      "key": "onboarding.season_3_text",
+      "element_description": "Welcome tour: page 3, point 3 text",
+      "it": "Scegli la tua zona climatica nelle Impostazioni; se per la tua zona manca un dato, puoi vedere la stima della zona con il clima più simile, segnata con ≈.",
+      "en": "Pick your climate zone in Settings; if a value is missing for your zone, you can see the estimate from the zone with the most similar climate, marked with ≈."
+    },
+    {
+      "screen": "onboarding",
+      "key": "onboarding.detail_title",
+      "element_description": "Welcome tour: page 4 title",
+      "it": "Tutto su Ogni Prodotto",
+      "en": "Everything About Each Item"
+    },
+    {
+      "screen": "onboarding",
+      "key": "onboarding.detail_body",
+      "element_description": "Welcome tour: page 4 text",
+      "it": "La scheda di ogni prodotto raccoglie tutte le informazioni utili prima, durante e dopo la spesa.",
+      "en": "Each item's page gathers all the information that helps before, during and after shopping."
+    },
+    {
+      "screen": "onboarding",
+      "key": "onboarding.detail_1_title",
+      "element_description": "Welcome tour: page 4, point 1 title",
+      "it": "Sceglierlo e Conservarlo",
+      "en": "Choosing and Storing It"
+    },
+    {
+      "screen": "onboarding",
+      "key": "onboarding.detail_1_text",
+      "element_description": "Welcome tour: page 4, point 1 text",
+      "it": "Indicazioni per riconoscere qualità e maturazione, per conservarlo nel modo giusto e farlo durare più a lungo, per sapere se matura dopo la raccolta e con quali prodotti non tenerlo vicino in casa.",
+      "en": "Tips to recognise quality and ripeness, store it the right way so it lasts longer, know whether it ripens after harvest and which items not to keep it next to at home."
+    },
+    {
+      "screen": "onboarding",
+      "key": "onboarding.detail_2_title",
+      "element_description": "Welcome tour: page 4, point 2 title",
+      "it": "Valori Nutrizionali e Salute",
+      "en": "Nutritional Values and Health"
+    },
+    {
+      "screen": "onboarding",
+      "key": "onboarding.detail_2_text",
+      "element_description": "Welcome tour: page 4, point 2 text",
+      "it": "Valori per 100 g dalle tabelle CREA, vitamine e minerali, indicazioni nutrizionali secondo le regole UE e allergeni.",
+      "en": "Values per 100 g from the CREA tables, vitamins and minerals, nutrition claims under EU rules, and allergens."
+    },
+    {
+      "screen": "onboarding",
+      "key": "onboarding.detail_3_title",
+      "element_description": "Welcome tour: page 4, point 3 title",
+      "it": "Impatto Ambientale",
+      "en": "Environmental Impact"
+    },
+    {
+      "screen": "onboarding",
+      "key": "onboarding.detail_3_text",
+      "element_description": "Welcome tour: page 4, point 3 text",
+      "it": "Impronta di carbonio e idrica, confrontata con la carne di manzo, e idee per sprecare meno.",
+      "en": "Carbon and water footprint, compared with beef, and ideas to waste less."
+    },
+    {
+      "screen": "onboarding",
+      "key": "onboarding.detail_4_title",
+      "element_description": "Welcome tour: page 4, point 4 title",
+      "it": "Varietà, Territorio e Orto",
+      "en": "Varieties, Origin and Garden"
+    },
+    {
+      "screen": "onboarding",
+      "key": "onboarding.detail_4_text",
+      "element_description": "Welcome tour: page 4, point 4 text",
+      "it": "Varietà italiane, DOP e IGP verificate sul registro UE, prodotti tradizionali e quando seminarlo e raccoglierlo.",
+      "en": "Italian varieties, PDO and PGI products checked against the EU register, traditional products, and when to sow and harvest it."
+    },
+    {
+      "screen": "onboarding",
+      "key": "onboarding.detail_5_title",
+      "element_description": "Welcome tour: page 4, point 5 title",
+      "it": "Su Misura per Te",
+      "en": "Made to Fit You"
+    },
+    {
+      "screen": "onboarding",
+      "key": "onboarding.detail_5_text",
+      "element_description": "Welcome tour: page 4, point 5 text",
+      "it": "Ordina, chiudi o nascondi le sezioni che non ti servono. Segna i prodotti come Preferiti o Non lo Mangio per personalizzare la Home e gli Avvisi \"Picco di Stagione\" del 1° di ogni mese.",
+      "en": "Reorder, collapse or hide the sections you don't need. Mark items as Favourites or I Don't Eat It to tailor Home and the \"Peak Season\" Alerts on the 1st of each month."
+    },
+    {
+      "screen": "onboarding",
+      "key": "onboarding.shopping_title",
+      "element_description": "Welcome tour: page 5 title",
+      "it": "La Spesa",
+      "en": "Shopping"
+    },
+    {
+      "screen": "onboarding",
+      "key": "onboarding.shopping_body",
+      "element_description": "Welcome tour: page 5 text",
+      "it": "Peak Season ti accompagna in tutta la spesa, non solo nella scelta.",
+      "en": "Peak Season helps with the whole shop, not just with choosing."
+    },
+    {
+      "screen": "onboarding",
+      "key": "onboarding.shopping_1_title",
+      "element_description": "Welcome tour: page 5, point 1 title",
+      "it": "Lista Spesa",
+      "en": "Shopping List"
+    },
+    {
+      "screen": "onboarding",
+      "key": "onboarding.shopping_1_text",
+      "element_description": "Welcome tour: page 5, point 1 text",
+      "it": "Aggiungi i prodotti dell'app e qualsiasi altro articolo: tutto in un'unica lista.",
+      "en": "Add the app's items and anything else: everything in one list."
+    },
+    {
+      "screen": "onboarding",
+      "key": "onboarding.shopping_2_title",
+      "element_description": "Welcome tour: page 5, point 2 title",
+      "it": "Modalità Spesa",
+      "en": "Shopping Mode"
+    },
+    {
+      "screen": "onboarding",
+      "key": "onboarding.shopping_2_text",
+      "element_description": "Welcome tour: page 5, point 2 text",
+      "it": "Una notifica fissa con la lista e i prodotti di stagione, da guardare anche a schermo bloccato mentre sei al banco o al supermercato.",
+      "en": "A pinned notification with your list and the seasonal produce, to check even on the lock screen at the market stall or in the supermarket."
+    },
+    {
+      "screen": "onboarding",
+      "key": "onboarding.shopping_3_title",
+      "element_description": "Welcome tour: page 5, point 3 title",
+      "it": "Quanto Comprarne",
+      "en": "How Much to Buy"
+    },
+    {
+      "screen": "onboarding",
+      "key": "onboarding.shopping_3_text",
+      "element_description": "Welcome tour: page 5, point 3 text",
+      "it": "Se una ricetta indica dosi precise, calcola quanto prodotto comprare partendo dalla parte edibile, cioè senza bucce e parti non commestibili.",
+      "en": "If a recipe gives exact amounts, work out how much to buy from the edible part, that is without peel and inedible parts."
+    },
+    {
+      "screen": "onboarding",
+      "key": "onboarding.shopping_4_title",
+      "element_description": "Welcome tour: page 5, point 4 title",
+      "it": "Come Conservarli",
+      "en": "How to Store Them"
+    },
+    {
+      "screen": "onboarding",
+      "key": "onboarding.shopping_4_text",
+      "element_description": "Welcome tour: page 5, point 4 text",
+      "it": "A spesa finita ti dice dove riporre ogni prodotto e quali tenere separati.",
+      "en": "When you are done shopping, it tells you where to put each item and which ones to keep apart."
+    },
+    {
+      "screen": "onboarding",
+      "key": "onboarding.privacy_title",
+      "element_description": "Welcome tour: page 6 title",
+      "it": "Open Source e Senza Tracciamento",
+      "en": "Open Source, No Tracking"
+    },
+    {
+      "screen": "onboarding",
+      "key": "onboarding.privacy_body",
+      "element_description": "Welcome tour: page 6 text",
+      "it": "Peak Season è un progetto indipendente e open source, fatto per essere usato, controllato, validato e riutilizzato.",
+      "en": "Peak Season is an independent, open-source project, made to be used, checked, validated and reused."
+    },
+    {
+      "screen": "onboarding",
+      "key": "onboarding.privacy_1_title",
+      "element_description": "Welcome tour: page 6, point 1 title",
+      "it": "Open Source",
+      "en": "Open Source"
+    },
+    {
+      "screen": "onboarding",
+      "key": "onboarding.privacy_1_text",
+      "element_description": "Welcome tour: page 6, point 1 text",
+      "it": "Il codice dell'app (licenza MIT) e il database (CC BY 4.0) sono pubblici su GitHub: chiunque può verificarli, segnalare errori o riusarli.",
+      "en": "The app's code (MIT licence) and the database (CC BY 4.0) are public on GitHub: anyone can check them, report errors or reuse them."
+    },
+    {
+      "screen": "onboarding",
+      "key": "onboarding.privacy_2_title",
+      "element_description": "Welcome tour: page 6, point 2 title",
+      "it": "Nessun Dato Raccolto",
+      "en": "No Data Collected"
+    },
+    {
+      "screen": "onboarding",
+      "key": "onboarding.privacy_2_text",
+      "element_description": "Welcome tour: page 6, point 2 text",
+      "it": "Niente account, pubblicità, statistiche o tracciamento, per sempre.",
+      "en": "No accounts, ads, analytics or tracking, ever."
+    },
+    {
+      "screen": "onboarding",
+      "key": "onboarding.privacy_3_title",
+      "element_description": "Welcome tour: page 6, point 3 title",
+      "it": "Tutto Resta sul Telefono",
+      "en": "Everything Stays on Your Phone"
+    },
+    {
+      "screen": "onboarding",
+      "key": "onboarding.privacy_3_text",
+      "element_description": "Welcome tour: page 6, point 3 text",
+      "it": "Preferiti, lista e impostazioni non lasciano il dispositivo; l'app va online solo se controlli gli aggiornamenti o apri un link esterno.",
+      "en": "Favourites, list and settings never leave the device; the app only goes online when you check for updates or open an external link."
+    },
+    {
+      "screen": "onboarding",
+      "key": "onboarding.ready_title",
+      "element_description": "Welcome tour: page 7 title",
+      "it": "Pronto per la Prossima Spesa",
+      "en": "Ready for Your Next Shop"
+    },
+    {
+      "screen": "onboarding",
+      "key": "onboarding.ready_body",
+      "element_description": "Welcome tour: page 7 text",
+      "it": "Parti dal mese corrente e lasciati guidare dalla stagionalità dei prodotti.",
+      "en": "Start from the current month and let the seasonality of the produce guide you."
+    },
+    {
+      "screen": "onboarding",
+      "key": "onboarding.ready_1_title",
+      "element_description": "Welcome tour: page 7, point 1 title",
+      "it": "Sempre a Portata di Mano",
+      "en": "Always at Hand"
+    },
+    {
+      "screen": "onboarding",
+      "key": "onboarding.ready_1_text",
+      "element_description": "Welcome tour: page 7, point 1 text",
+      "it": "Rivedi questo tour quando vuoi da Impostazioni → Informazioni.",
+      "en": "See this tour again whenever you like from Settings → About."
+    },
+    {
+      "screen": "settings",
+      "key": "settings.tour_title",
+      "element_description": "Settings: About, replay the welcome tour",
+      "it": "Rivedi il Tour",
+      "en": "Replay the Tour"
+    },
+    {
+      "screen": "settings",
+      "key": "settings.tour_sub",
+      "element_description": "Settings: About, subtitle of the welcome tour entry",
+      "it": "Le funzioni dell'app spiegate in poche pagine",
+      "en": "The app's features explained in a few pages"
     }
   ]
 }

@@ -37,6 +37,7 @@ NOTIF_JSON = ROOT / "app" / "build" / "notification_preview.json"
 
 # Starting state: a few favourites and something on the list, to see the active icons.
 BASE_PREFS = {
+    "onboardingSeen": True,  # welcome tour already seen (its pages have their own shots)
     "favoriteIds": ["cavolo_nero_black_kale", "cachi_persimmon", "mela_apple"],
     "shoppingListIds": ["mela_apple", "zucca_pumpkin", "finocchio_fennel", "porro_leek", "pomodoro_tomato"],
     "dislikedIds": [],
@@ -216,6 +217,11 @@ def main():
         ("31_filtro_includi_senza_dati", {"climaticZone": "atlantic"}, [("click", 281, 160), ("wait", 1200)], False, "", 1250),
         ("32_scheda_riferimento_mediterranea", {"climaticZone": "atlantic"}, [], False, "food=cardo_cardoon", 1500),
         ("33_scheda_riferimento_italia", {"climaticZone": "atlantic"}, [], False, "food=cima_di_rapa_turnip_greens", 1500),
+        # Welcome tour: first launch, then each page
+        ("70_tour_primo_avvio", {"onboardingSeen": False}, [], False, "", H),
+        *[(f"7{i}_tour_pagina_{i}", {}, [], False, f"route=onboarding&page={i - 1}", H) for i in range(2, 8)],
+        ("78_tour_benvenuto_dark", {"onboardingSeen": False, "themeMode": "dark"}, [], True, "", H),
+        ("79_tour_privacy_dark", {"themeMode": "dark"}, [], True, "route=onboarding&page=5", H),
     ]
     with sync_playwright() as p:
         browser = p.chromium.launch(executable_path=EDGE, headless=True)
