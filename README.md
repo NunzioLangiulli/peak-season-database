@@ -1,4 +1,32 @@
-# Peak Season – Seasonal Fruit & Vegetable Database
+<p align="center">
+  <img src="docs/logo.png" width="128" alt="Peak Season icon">
+</p>
+
+<h1 align="center">Peak Season Database</h1>
+
+<p align="center">
+  <b>Open, source-backed data on seasonal fruit and vegetables.</b><br>
+  152 products, 51 official sources, Italian and English, no invented data.
+</p>
+
+<p align="center">
+  <a href="https://github.com/NunzioLangiulli/peak-season-database/releases/latest"><img src="https://img.shields.io/github/v/release/NunzioLangiulli/peak-season-database?label=version&color=2E7D32" alt="Latest version"></a>
+  <img src="https://img.shields.io/badge/products-152-2E7D32" alt="152 products">
+  <img src="https://img.shields.io/badge/sources-51-2E7D32" alt="51 sources">
+  <img src="https://img.shields.io/badge/languages-Italian%20%7C%20English-2E7D32" alt="Languages: Italian and English">
+  <a href="data/LICENSE-CC-BY-4.0.txt"><img src="https://img.shields.io/badge/data-CC%20BY%204.0-2E7D32" alt="Data licence: CC BY 4.0"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/code-MIT-2E7D32" alt="Code licence: MIT"></a>
+</p>
+
+<p align="center">
+  <a href="data/database.json"><b>The data</b></a> ·
+  <a href="data/database_guide.md"><b>Database guide</b></a> ·
+  <a href="https://github.com/NunzioLangiulli/peak-season-app"><b>The app</b></a>
+</p>
+
+<p align="center">
+  <img src="docs/hero.webp" width="100%" alt="Seasonality calendar of 14 products in Northern Italy and map of the European climate zones, drawn from the database">
+</p>
 
 An open, bilingual (Italian/English) database, **built entirely on verifiable sources**, describing **152 fresh products**: when they are in season in Italy and across Europe, how to choose them, how to store them, what they contain and what their environmental footprint is.
 
@@ -7,7 +35,7 @@ It is the single source of truth for the **Peak Season** app ([peak-season-app](
 | | |
 |---|---|
 | Products | 152 – 71 vegetables, 55 fruits, 10 herbs and spices, 10 mushrooms, 6 fresh cereals/pulses |
-| Sources | 46 official and scientific sources, listed in `metadata.official_sources` |
+| Sources | 51 official and scientific sources, listed in `metadata.official_sources` |
 | Seasonality | 3 Italian macro-areas + 6 European climate zones (EUFIC/EEA, 29 countries) |
 | Languages | every user-facing text is `{ "it": …, "en": … }` |
 | Files | [`data/database.json`](data/database.json) (~10 MB), formal rules in [`data/schema.json`](data/schema.json) |
@@ -189,7 +217,7 @@ db = load_json("data/database.json")
 
 ## 8. Sources
 
-The full list of the 46 sources, with URL, topics, access method and licence notes, is in `metadata.official_sources`; the description and authority of each one are in the database's source catalogue. The main ones:
+The full list of the 51 sources, with URL, topics, access method and licence notes, is in `metadata.official_sources`; the description and authority of each one are in the database's source catalogue. The main ones:
 
 - **Nutrition:** CREA Alimenti e Nutrizione, BDA-IEO, USDA FoodData Central, LARN SINU 2014, Regulation (EC) 1924/2006 and Regulation (EU) 1169/2011
 - **Seasonality:** EUFIC, WWF Italia, Greenpeace Italia, Altroconsumo, Orto da Coltivare, Bio Suisse, Gesundheitsportal (AT), EEA
