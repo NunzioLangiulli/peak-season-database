@@ -977,6 +977,15 @@
       "target": "app"
     },
     {
+      "slot": "onboarding.climate_zone",
+      "group": "Tour di benvenuto",
+      "group_en": "Welcome tour",
+      "description": "Schermata della zona climatica dopo il tour (primo avvio)",
+      "description_en": "Climate zone screen after the tour (first launch)",
+      "icon": "material:map",
+      "target": "app"
+    },
+    {
       "slot": "settings.tour",
       "group": "Impostazioni",
       "group_en": "Settings",

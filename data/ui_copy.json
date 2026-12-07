@@ -2512,6 +2512,20 @@
     },
     {
       "screen": "onboarding",
+      "key": "onboarding.climate_title",
+      "element_description": "Climate zone screen after the welcome tour (first launch only): title",
+      "it": "La Tua Zona Climatica",
+      "en": "Your Climate Zone"
+    },
+    {
+      "screen": "onboarding",
+      "key": "onboarding.climate_body",
+      "element_description": "Climate zone screen after the welcome tour (first launch only): text above the zone list",
+      "it": "Scegli dove fai la spesa, così i calendari dei prodotti sono quelli giusti per te. Puoi cambiarla quando vuoi in Impostazioni.",
+      "en": "Choose where you shop, so the produce calendars are the right ones for you. You can change it whenever you like in Settings."
+    },
+    {
+      "screen": "onboarding",
       "key": "onboarding.welcome_title",
       "element_description": "Welcome tour: page 1 title",
       "it": "Benvenuto in Peak Season",

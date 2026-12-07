@@ -218,10 +218,13 @@ def main():
         ("32_scheda_riferimento_mediterranea", {"climaticZone": "atlantic"}, [], False, "food=cardo_cardoon", 1500),
         ("33_scheda_riferimento_italia", {"climaticZone": "atlantic"}, [], False, "food=cima_di_rapa_turnip_greens", 1500),
         # Welcome tour: first launch, then each page
-        ("70_tour_primo_avvio", {"onboardingSeen": False}, [], False, "", H),
+        ("70_tour_primo_avvio", {"onboardingSeen": False, "language": "it"}, [], False, "", H),
         *[(f"7{i}_tour_pagina_{i}", {}, [], False, f"route=onboarding&page={i - 1}", H) for i in range(2, 8)],
-        ("78_tour_benvenuto_dark", {"onboardingSeen": False, "themeMode": "dark"}, [], True, "", H),
+        ("78_tour_benvenuto_dark", {"onboardingSeen": False, "language": "it", "themeMode": "dark"}, [], True, "", H),
         ("79_tour_privacy_dark", {"themeMode": "dark"}, [], True, "route=onboarding&page=5", H),
+        # Climate zone screen after the tour (first launch only)
+        ("80_zona_climatica_primo_avvio", {"climateSetupDone": False}, [], False, "", H),
+        ("81_zona_climatica_primo_avvio_dark", {"climateSetupDone": False, "themeMode": "dark"}, [], True, "", H),
     ]
     with sync_playwright() as p:
         browser = p.chromium.launch(executable_path=EDGE, headless=True)
