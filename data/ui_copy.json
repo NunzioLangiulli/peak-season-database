@@ -685,6 +685,13 @@
     },
     {
       "screen": "filters",
+      "key": "filters.state.from_storage",
+      "element_description": "Advanced filters sheet: state (from storage: produce harvested in season and kept for a long time)",
+      "it": "Da Conservazione",
+      "en": "From Storage"
+    },
+    {
+      "screen": "filters",
       "key": "filters.state.out_of_season",
       "element_description": "Advanced filters sheet: state (out of season)",
       "it": "Fuori Stagione",
@@ -1266,6 +1273,41 @@
     },
     {
       "screen": "detail",
+      "key": "detail.sec_production_italy",
+      "element_description": "Product detail page: Where It Is Grown section title (ISTAT production shares in Italy)",
+      "it": "Dove Si Coltiva",
+      "en": "Where It Is Grown"
+    },
+    {
+      "screen": "detail",
+      "key": "detail.production_by_area",
+      "element_description": "Product detail page: Where It Is Grown in Italy, label above the macro-area shares",
+      "it": "Per Area",
+      "en": "By Area"
+    },
+    {
+      "screen": "detail",
+      "key": "detail.production_top_regions",
+      "element_description": "Product detail page: Where It Is Grown in Italy, label above the top 3 regions",
+      "it": "Regioni Dove Si Produce di Più",
+      "en": "Top Producing Regions"
+    },
+    {
+      "screen": "detail",
+      "key": "detail.production_total",
+      "element_description": "Product detail page: national production line — placeholders: {tonnes} (formatted number), {year} (ISTAT year)",
+      "it": "Produzione nazionale: {tonnes} tonnellate (ISTAT, {year})",
+      "en": "National production: {tonnes} tonnes (ISTAT, {year})"
+    },
+    {
+      "screen": "detail",
+      "key": "detail.field_phenology",
+      "element_description": "Product detail page: Field Growth Stages subheading inside the Growing Calendar (EFSA field trials)",
+      "it": "Fasi in Campo",
+      "en": "Field Growth Stages"
+    },
+    {
+      "screen": "detail",
       "key": "detail.sec_buy_store",
       "element_description": "Product detail page: sec buy store",
       "it": "Acquisto, Maturazione e Conservazione",
@@ -1543,6 +1585,27 @@
       "element_description": "Product detail page: anti waste",
       "it": "Antispreco",
       "en": "Zero Waste"
+    },
+    {
+      "screen": "detail",
+      "key": "detail.edible_parts",
+      "element_description": "Product detail page: what you eat (row title)",
+      "it": "Cosa Si Mangia",
+      "en": "What You Eat"
+    },
+    {
+      "screen": "detail",
+      "key": "detail.edible_parts_eaten",
+      "element_description": "Product detail page: what you eat, edible part label",
+      "it": "Si Mangia",
+      "en": "Eaten"
+    },
+    {
+      "screen": "detail",
+      "key": "detail.edible_parts_discarded",
+      "element_description": "Product detail page: what you eat, discarded part label",
+      "it": "Di Solito Si Scarta",
+      "en": "Usually Discarded"
     },
     {
       "screen": "detail",

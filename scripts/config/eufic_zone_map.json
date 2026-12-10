@@ -1,5 +1,5 @@
 {
-  "_doc": "Mappa Paese EUFIC -> zona climatica (regioni biogeografiche EEA: Alpine=mountain). Ogni Paese è assegnato alla regione PREVALENTE per superficie; 'also' elenca le altre regioni presenti. È un'approssimazione dichiarata: i dati EUFIC sono per Paese, non per zona.",
+  "_doc": "EUFIC country -> climate zone map (EEA biogeographical regions: Alpine=mountain). Each country is assigned to the PREVAILING region by area; 'also' lists the other regions present. It is a declared approximation: EUFIC data are per country, not per zone.",
   "reference": "EEA - Biogeographical regions in Europe: https://www.eea.europa.eu/en/datahub/datahubitem-view/11db8d14-f167-4cd5-9205-95638dfd9618",
   "zones": ["mediterranean", "continental", "atlantic", "boreal", "mountain", "pannonian"],
   "countries": {
@@ -31,6 +31,6 @@
     "Sweden":         {"zone": "boreal",        "also": ["continental", "mountain"]},
     "Switzerland":    {"zone": "mountain",      "also": ["continental"]},
     "United Kingdom": {"zone": "atlantic",      "also": []},
-    "Turkey":         {"zone": null,            "also": ["mediterranean"], "note": "regione anatolica, esclusa dall'aggregazione per zona (resta nei dati per Paese)"}
+    "Turkey":         {"zone": null,            "also": ["mediterranean"], "note": "Anatolian region, left out of the per-zone aggregation (kept in the per-country data)"}
   }
 }

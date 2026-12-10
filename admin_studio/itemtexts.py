@@ -7,11 +7,16 @@ Three kinds of field:
   scripts/apply_texts.py copies the block files into the database, so a saved edit is written to BOTH the database and the
   block file: a later apply_texts.py run keeps it. storage_instructions ("si") and, when the block has one, the chilling
   symptoms ("cn") are mirrored the same way although they are "corpus" fields.
+- "curated": the edible parts ("what you eat / usually discarded"), translated by hand from a source quote in
+            scripts/config/edible_parts_curated.json; only the it/en texts are editable (the quote and its page/NDB number are
+            checked against the source by scripts/enrich_edible_parts.py). A saved edit is written to that file, then the
+            script and the steps after it rebuild the database (EDIBLE_PIPELINE).
 - "generated": written by a script from other data (templates, footprint labels, claims, synonyms…): shown read-only with
   the script to change instead.
 Link titles (sources_by_topic) are left to the Links tab.
 """
 import json
+import re
 from pathlib import Path
 
 from common import ROOT
@@ -24,6 +29,14 @@ BLOCK = {("buying_guide", "shopping_list_preview"): "sl", ("buying_guide", "deta
          ("nutrition_and_sustainability", "health_benefits_and_curiosities"): "hb",
          ("nutrition_and_sustainability", "culinary_waste_reduction"): "wr",
          ("ripening_and_storage", "postharvest_physiology", "chilling_injury", "symptoms"): "cn"}
+CURATED = ROOT / "scripts" / "config" / "edible_parts_curated.json"
+CURATED_PART = {("nutrition_and_sustainability", "edible_parts", "edible"): "edible",
+                ("nutrition_and_sustainability", "edible_parts", "discarded"): "discarded"}
+# run after an edit of the curated file (order given by the Database chat, 2026-12-07)
+EDIBLE_PIPELINE = ["enrich_edible_parts.py", "build_source_registry.py", "build_help.py", "build_source_catalog.py",
+                   "build_app_support_metadata.py", "ux_terminology.py", "title_case_labels.py",
+                   "build_nutrition_claims_rules.py", "capitalize_display_texts.py"]
+SOURCE_NAME = {"ndb": "USDA SR28, NDB {}", "page": "USDA HB66, p. {}"}
 LIMITS = {"sl": 130, "cs": 42}                         # apply_texts.py warns above these lengths (app layout)
 SECTIONS = {"names": "Names", "buying_guide": "Buying guide", "ripening_and_storage": "Ripening & storage",
             "nutrition_and_sustainability": "Nutrition & sustainability", "seasonality": "Seasonality",
@@ -73,7 +86,12 @@ def _walk(o, path, field, out):
                 _walk(v, path + [i], field, out)
 
 
-def fields(item, block):
+def curated():
+    """{item_id: {"edible"|"discarded": {quote, page|ndb, en, it}}} from scripts/config/edible_parts_curated.json."""
+    return json.loads(CURATED.read_text(encoding="utf-8"))["items"] if CURATED.exists() else {}
+
+
+def fields(item, block, cur=None):
     out = []
     raw = []
     _walk(item, [], None, raw)
@@ -83,6 +101,16 @@ def fields(item, block):
         if bk == "cn" and not (block or {}).get("cn"):
             bk = None                                    # symptoms not written by hand for this product
         f = {"path": path, "value": v, "section": SECTIONS.get(path[0], str(path[0]).replace("_", " ").capitalize())}
+        part = CURATED_PART.get(keys)
+        if part:
+            c = (curated() if cur is None else cur).get(item["id"], {}).get(part)
+            if c:
+                f["kind"] = "curated"
+                f["value"] = {"it": c.get("it", ""), "en": c.get("en", "")}      # the hand-written text, before the scripts
+                f["quote"] = c.get("quote")
+                f["quote_source"] = next((SOURCE_NAME[k].format(c[k]) for k in SOURCE_NAME if k in c), "")
+                out.append(f)
+                continue
         if bk:
             f["block"] = bk
             if bk in LIMITS:
@@ -101,6 +129,47 @@ def fields(item, block):
     order = list(SECTIONS.values())
     out.sort(key=lambda f: order.index(f["section"]) if f["section"] in order else len(order))
     return out
+
+
+def sync_curated(changes):
+    """Write the edited it/en texts of the edible parts into scripts/config/edible_parts_curated.json, changing only those
+    two strings in the hand-formatted file; returns True if it changed. Quote, page and NDB number are never touched."""
+    cur = curated()
+    want = {}
+    for ch in changes:
+        part = CURATED_PART.get(tuple(p for p in ch["path"] if isinstance(p, str)))
+        if not part:
+            continue
+        c = cur.get(ch["id"], {}).get(part)
+        if not c:
+            raise ValueError(f"{ch['id']}: no {part} entry in {CURATED.name}")
+        for lang in ("it", "en"):
+            new = (ch["value"].get(lang) or "").strip()
+            if not new:
+                raise ValueError(f"{ch['id']} {part} ({lang}): the text cannot be empty")
+            if new != c[lang]:
+                want[(ch["id"], part, lang)] = new
+    if not want:
+        return False
+    text = CURATED.read_text(encoding="utf-8")
+    string = r'"(?:[^"\\]|\\.)*"'                       # a JSON string literal
+    for (iid, part, lang), new in want.items():
+        m = re.search(r"\n    " + re.escape(json.dumps(iid)) + r": \{", text)    # the product's entry (indent 4)
+        end = text.find('\n    "', m.end()) if m else -1
+        end = len(text) if end < 0 else end
+        p = re.compile(re.escape(json.dumps(part)) + r': \{').search(text, m.end(), end) if m else None
+        if not p:
+            raise ValueError(f"{iid} {part}: entry not found in {CURATED.name}")
+        q = re.compile(re.escape(json.dumps(lang)) + r": (" + string + ")").search(text, p.end(), end)
+        if not q or json.loads(q.group(1)) != cur[iid][part][lang]:
+            raise ValueError(f"{iid} {part} ({lang}): text not found in {CURATED.name}")
+        text = text[:q.start(1)] + json.dumps(new, ensure_ascii=False) + text[q.end(1):]
+    for (iid, part, lang), new in want.items():
+        cur[iid][part][lang] = new
+    if json.loads(text)["items"] != cur:                  # nothing else may have changed
+        raise ValueError(f"{CURATED.name}: the edit did not apply cleanly")
+    CURATED.write_text(text, encoding="utf-8", newline="\n")
+    return True
 
 
 def resolve(v, corpus):

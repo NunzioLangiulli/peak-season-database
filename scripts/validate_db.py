@@ -14,7 +14,7 @@ Checks:
   E  is_complete = true only with no missing or to-verify fields
   W  water+macro sum > 105 g/100 g (carbohydrates as starch + sugars, real weight); kcal inconsistent with the macronutrients (> 25% difference)
   W  photos on disk but not in the gallery (run sync_images.py)
-  W  ID different from normalised <nome_it>_<name_en>
+  W  ID not starting like the IT name or an IT synonym (mushrooms: after "fungo_")
 """
 import json
 import re
@@ -83,6 +83,11 @@ def main():
                 errors.append(f"[glossary] {gid}: {f} needs Italian and English text")
         if "footnote" in e and not bil_ok(e["footnote"]):
             errors.append(f"[glossary] {gid}: footnote needs Italian and English text")
+        for sl in e.get("section_links") or []:
+            if not bil_ok(sl.get("text")) or not all(sl["text"][l] in e["text"][l] for l in ("it", "en")):
+                errors.append(f"[glossary] {gid}: section_links text must appear in the IT and EN text")
+            if not isinstance(sl.get("field"), str) or not sl["field"].count("."):
+                errors.append(f"[glossary] {gid}: section_links field must be a record path")
         for s in e.get("see_also") or []:
             if s not in gloss:
                 errors.append(f"[glossary] {gid}: see_also points to a missing entry '{s}'")
@@ -171,9 +176,13 @@ def main():
                 if calc > 5 and abs(calc - n["kcal_per_100g"]) / max(calc, n["kcal_per_100g"]) > 0.25:
                     warnings.append(f"{iid}: declared kcal {n['kcal_per_100g']} vs computed from macros ~{calc:.0f}")
             # --- ID
-            # the ID is stable (used in file names): it only needs to start with the first word of the normalised IT name
-            first = slug(re.split(r"[\s(/,]", it["names"]["it"])[0])
-            if not iid.startswith(first[:5]):
+            # the ID is stable (used in file names and saved favourites): it only needs to start like the IT name or one of
+            # its IT synonyms (first word, first 3 letters, so "cima" matches "Cime"); "fungo_" / "Fungo" are skipped for mushrooms
+            # (e.g. fungo_ovolo for "Ovolo Buono") (2026-12-08)
+            names_it = [it["names"]["it"]] + list(((it["names"].get("synonyms") or {}).get("it")) or [])
+            words = [w for w in (slug(re.split(r"[\s(/,]", n.removeprefix("Fungo ").removeprefix("fungo "))[0]) for n in names_it if n) if w]
+            core = iid.removeprefix("fungo_")
+            if not any(core[:3] == w[:3] for w in words):
                 warnings.append(f"{iid}: ID not very consistent with the IT name '{it['names']['it']}'")
         except (KeyError, TypeError) as e:  # broken structure: already reported by the schema
             errors.append(f"{iid}: structure cannot be evaluated ({type(e).__name__}: {e})")

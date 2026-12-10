@@ -141,7 +141,7 @@ def load_hb66():
             i += 8
             continue
         if re.match(r"^[A-Z][A-Za-z ,'\-]+\d?$", t) and not ind:
-            parent = re.sub(r"\d+$", "", t).strip()      # riga "genitore" senza valori propri
+            parent = re.sub(r"\d+$", "", t).strip()      # "parent" row without values of its own
         i += 1
     return chap, table
 
@@ -366,7 +366,7 @@ def main():
                 used.append(f"USDA HB66 Tabella 1 ({tkey})")
                 new["resp5"] = tr["resp"][1]
                 new["eth20"] = eth_value(tr["eth"]) if tr["eth"] and not tr["eth"].lower().startswith("varies") else None
-            # --- scrittura
+            # --- writing
             def put(path, obj, key, val, draft_cmp=True):
                 if val is None:
                     return
@@ -407,7 +407,7 @@ def main():
         save_json(DATA / "database.json", db)
         print(f"block {b} saved")
 
-    # correzioni manuali verificate
+    # checked manual corrections
     ov = load_json(CONFIG / "postharvest_overrides.json")["items"]
     for it in db["items"]:
         for k, v in ov.get(it["id"], {}).items():

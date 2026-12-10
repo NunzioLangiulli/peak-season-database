@@ -1,6 +1,6 @@
 """Sheet of the app icons with the options to choose from.
 
-Output: schemi_interfaccia/proposte_icone/schema_icone.html and .png
+Output: ui_previews/icon_proposals/icon_sheet.html and .png
 Each icon is a monochrome 24x24 SVG (fill = currentColor), the
 same format as the season-phase icons already in the app.
 Usage: python scripts/make_icon_sheet.py
@@ -10,7 +10,7 @@ from pathlib import Path
 from playwright.sync_api import sync_playwright
 
 ROOT = Path(__file__).resolve().parent.parent
-OUT = ROOT / "schemi_interfaccia" / "proposte_icone"
+OUT = ROOT / "ui_previews" / "icon_proposals"
 SEASON = ROOT / "app" / "assets" / "icons" / "season"
 EDGE = r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe"
 
@@ -30,6 +30,7 @@ SECTIONS = [
             ("Di Stagione", svg_file("in_season"), False),
             ("Picco di Stagione", svg_file("peak_season"), False),
             ("Fine Stagione", svg_file("end_of_season"), False),
+            ("Da Conservazione", svg_file("from_storage"), False),
         ]),
         ("Frutta", "Mela intera (niente marchi).", [("Mela", svg_file("apple"), False)]),
         ("Icona dell'app", "Pianta del picco in grande.", [("Logo", svg_file("peak_season"), False)]),

@@ -1,5 +1,5 @@
 {
- "_doc": "Parole chiave (regex, a inizio parola) per collegare i PAT vegetali MASAF agli alimenti. include = radici del nome italiano e nomi locali; exclude = falsi positivi. Il mais dolce usa solo 'mais dolce' (i PAT di mais sono quasi tutti da farina/polenta).",
+ "_doc": "Keywords (regex, at the start of a word) to link the MASAF plant PATs to the products. include = roots of the Italian name and local names; exclude = false positives. Sweet corn uses only 'mais dolce' (the corn PATs are almost all for flour/polenta).",
  "items": {
   "aglio_garlic": {
    "include": [

@@ -13,6 +13,7 @@ Usage:  python scripts/title_case_labels.py   (last step, after build_help.py an
 import re
 
 from common import DATA, load_json, save_json
+from enrich_botany import SYNONYM_EXCLUDE
 
 MINOR = {
     "it": {"di", "del", "dello", "della", "dei", "degli", "delle", "e", "ed", "o", "od", "a", "ad", "al", "allo", "alla", "ai", "agli", "alle",
@@ -70,7 +71,10 @@ def main():
         nm = it["names"]
         nm["it"], nm["en"] = title(nm["it"], "it"), title(nm["en"], "en")
         syn = nm.get("synonyms") or {}
+        exc = SYNONYM_EXCLUDE.get(it["id"], {})
         for lang in ("it", "en"):
+            if syn.get(lang) and exc.get(lang):        # names of another product (enrich_botany.SYNONYM_EXCLUDE)
+                syn[lang] = [x for x in syn[lang] if x.lower() not in exc[lang]]
             if syn.get(lang):
                 syn[lang] = [title(x, lang) for x in syn[lang]]
         rs = it["ripening_and_storage"]

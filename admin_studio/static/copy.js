@@ -141,7 +141,8 @@ Studio.tabs.corpus = {
 
 // ---------- Product Texts: category › product › section › field
 const KIND = {block: ['block', '✎ hand-written', 'Written by hand for this product: saved in the database and in scripts/texts/'],
-  corpus: ['corpus', 'shared-capable', 'Can use a shared corpus entry'], generated: ['generated', '🔒 generated', 'Written by a script']};
+  corpus: ['corpus', 'shared-capable', 'Can use a shared corpus entry'], generated: ['generated', '🔒 generated', 'Written by a script'],
+  curated: ['block', '✎ translation', 'Translated by hand from a source quote: saved in scripts/config/edible_parts_curated.json, then scripts/enrich_edible_parts.py and the steps after it rebuild the database']};
 Copy.show = 'all';
 Copy.fieldName = f => f.path.map(x => typeof x === 'number' ? '#' + (x + 1) : x).slice(1).join(' › ').replace(/_/g, ' ');
 Copy.fieldRow = (it, f, j) => {
@@ -149,7 +150,10 @@ Copy.fieldRow = (it, f, j) => {
   r.className = 'row' + (Copy.changed.items.has(id) ? ' changed' : '') + (f.kind === 'generated' ? ' locked' : '');
   const dirty = () => Copy.mark('items', id, r), [kc, kl, kt] = KIND[f.kind];
   const head = () => '<div class="meta"><span><b>' + esc(Copy.fieldName(f)) + '</b></span><span class="kind ' + kc + '" title="' + esc(kt) + '">' + kl + '</span>' +
-    (f.block ? '<span>also in <code>scripts/texts</code> (' + esc(f.block) + ')</span>' : '') + '</div>' + (f.warn ? '<div class="warnline">⚠ ' + esc(f.warn) + '</div>' : '');
+    (f.block ? '<span>also in <code>scripts/texts</code> (' + esc(f.block) + ')</span>' : '') +
+    (f.kind === 'curated' ? '<span>saved in <code>scripts/config/edible_parts_curated.json</code></span>' : '') + '</div>' +
+    (f.quote ? '<div class="meta" style="margin:2px 0 4px">Source (read-only): <i>“' + esc(f.quote) + '”</i> · ' + esc(f.quote_source || '') + '</div>' : '') +
+    (f.warn ? '<div class="warnline">⚠ ' + esc(f.warn) + '</div>' : '');
   const limit = el => {                              // character counter for the short app texts
     if (!f.limit) return; const t = Copy.resolve(f.value), n = Math.max(t.it.length, t.en.length);
     el.innerHTML = 'Max ' + f.limit + ' characters (IT ' + t.it.length + ' · EN ' + t.en.length + ')'; el.className = 'lim' + (n > f.limit ? ' over' : '');
@@ -192,8 +196,8 @@ Studio.tabs.items = {
     const n = k => D.items.reduce((a, it) => a + it.fields.filter(f => f.kind === k).length, 0);
     bar.innerHTML = `<div class="meta" style="margin:0">Show <select id="ishow">
         <option value="all">All texts</option><option value="edit">Editable only</option><option value="block">Hand-written only</option>
-        <option value="corpus">Shared-capable only</option><option value="generated">Generated only</option></select>
-      <span class="kind block">✎ hand-written</span> ${n('block')} <span class="kind corpus">shared-capable</span> ${n('corpus')} <span class="kind generated">🔒 generated</span> ${n('generated')}
+        <option value="corpus">Shared-capable only</option><option value="curated">Edible parts translations only</option><option value="generated">Generated only</option></select>
+      <span class="kind block">✎ hand-written</span> ${n('block')} <span class="kind corpus">shared-capable</span> ${n('corpus')} <span class="kind block">✎ translation</span> ${n('curated')} <span class="kind generated">🔒 generated</span> ${n('generated')}
       · Link titles are in the Links tab.</div>`;
     m.append(bar);
     const sel = bar.querySelector('#ishow'); sel.value = Copy.show; sel.onchange = () => { Copy.show = sel.value; render(); };

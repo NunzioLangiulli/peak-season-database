@@ -8,7 +8,7 @@
 
 # Materiale di terzi o troppo pesante, che resta solo sul computer
 /data/raw/
-/fonti_locali/
+/local_sources/
 /assets/images/*.jpg
 /assets/images/*.jpeg
 /assets/images/*.png
@@ -23,7 +23,7 @@
 /data/_backup*/
 
 # Bozze grafiche dell'interfaccia
-/schemi_interfaccia/
+/ui_previews/
 
 # Python
 __pycache__/

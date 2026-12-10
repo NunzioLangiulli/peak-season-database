@@ -58,7 +58,7 @@ def main():
         nv = list(iv.get("notable_varieties") or [])
         nv += [v for v in sv.get("notable_varieties") or [] if v not in nv]
         iv["notable_varieties"] = nv or None
-        # immagini: rinomina e accoda
+        # images: rename and append
         n = len(dst["images"]["gallery"])
         for det in src["images"]["image_details"]:
             f = IMAGES / det["filename"]

@@ -1,5 +1,5 @@
 {
-  "_doc": "Classi di produzione di etilene corrette sui capitoli di USDA HB66 (2026-11-06). La tabella riassuntiva di HB66 riporta per alcuni frutti il valore a 0 °C, mentre la scala delle classi è a 20 °C: si usa il valore a 20 °C del frutto maturo, cioè quando il frutto è in casa e viene conservato. note = frase aggiunta a compatibility_notes. Applicato da apply_ethylene_curated.py, che ricalcola anche keep_away_from.",
+  "_doc": "Ethylene production classes corrected from the USDA HB66 chapters (2026-11-06). The HB66 summary table gives the 0 °C value for some fruits, while the class scale is at 20 °C: the 20 °C value of the ripe fruit is used, that is when the fruit is at home and being stored. note = sentence added to compatibility_notes. Applied by apply_ethylene_curated.py, which also recomputes keep_away_from.",
   "items": {
     "albicocca_apricot": {"class": "moderate", "page": 205,
       "quote": "Ethylene production rate increases with ripening and storage temperature from under 0.1 μL kg-1 h-1 at 0 °C to 4 to 6 μL kg-1 h-1 at 20 °C for firm-ripe apricots and higher for soft-ripe apricots.",

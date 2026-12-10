@@ -11,8 +11,8 @@ from collections import Counter
 from common import DATA, ROOT, load_json, save_json
 from enrich_nutrition import NRV, canon, claims
 
-STATES = {"primizie", "in_season", "peak_season", "end_of_season", "out_of_season", "not_applicable"}
-IN = {"primizie", "in_season", "peak_season", "end_of_season"}
+STATES = {"primizie", "in_season", "peak_season", "end_of_season", "from_storage", "out_of_season", "not_applicable"}
+IN = {"primizie", "in_season", "peak_season", "end_of_season", "from_storage"}
 CLS = ["very_low", "low", "moderate", "high", "very_high", "extremely_high"]
 IMG = ROOT / "assets" / "images"
 F = []
@@ -236,7 +236,7 @@ def check_storage(it, ids, producers):
     cn = (ec.get("compatibility_notes") or {}).get("it", "")
     if ec.get("sensitive_to_ethylene") is False and "sensibile all'etilene:" in cn:
         add(it, "texts", "compatibility_notes", "E", "text says sensitive, data say no")
-    # respirazione
+    # respiration
     rc, pe = ph.get("respiration_rate_class"), r.get("perishability")
     if rc and pe and pe.get("level") != CLS.index(rc) + 1:
         add(it, A, "perishability", "E", "perishability level differs from the respiration class")
@@ -291,7 +291,7 @@ def check_images(it):
     det = {d["filename"]: d for d in im.get("image_details") or []}
     for f in im.get("gallery") or []:
         d = det.get(f)
-        if not d or not d.get("license") or not d.get("source_url") or not d.get("author"):
+        if not d or not d.get("license") or not (d.get("source_url") or d.get("provider") == "user") or not d.get("author"):
             add(it, A, "image_details", "E", f"incomplete licence metadata for {f}")
     if im.get("primary") and im["primary"] not in (im.get("gallery") or []):
         add(it, A, "primary", "E", "main photo not in the gallery")
@@ -341,8 +341,7 @@ def check_meta(db):
               "ripening_and_storage.home_storage.location": ["ripening_and_storage.home_storage.location"],
               "class_scale": ["ripening_and_storage.postharvest_physiology.respiration_rate_class", "ripening_and_storage.ethylene_compatibility.ethylene_production_class"],
               "ripening_and_storage.storage_compatibility.group": ["ripening_and_storage.storage_compatibility.group"],
-              "agricultural_calendar_italy.agronomic_params.sun_exposure": ["agricultural_calendar_italy.agronomic_params.sun_exposure"],
-              "agricultural_calendar_italy.agronomic_params.lunar_phase_advice": ["agricultural_calendar_italy.agronomic_params.lunar_phase_advice"]}
+              "agricultural_calendar_italy.agronomic_params.sun_exposure": ["agricultural_calendar_italy.agronomic_params.sun_exposure"]}
     for vk, paths in checks.items():
         for it in db["items"]:
             for p in paths:

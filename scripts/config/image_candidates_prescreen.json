@@ -1,5 +1,5 @@
 {
- "_doc": "Scarti e spostamenti decisi a vista da Claude sui fogli di anteprima, prima della revisione dell'utente. Numeri = posizione della candidata nel tipo (prima della potatura). Applicati da prune_candidates.py.",
+ "_doc": "Rejections and moves decided by eye on the preview sheets, before the owner's review. Numbers = position of the candidate within the type (before pruning). Applied by prune_candidates.py.",
  "aglio_garlic": {
   "full_frame": [
    1

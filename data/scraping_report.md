@@ -1,6 +1,6 @@
 # Peak Season – Phase 1 report: building, organising and validating the database
 
-Generated on 2026-11-23 by `scripts/make_report.py` · database v1.2.0 · 152 products · schema `data/schema.json` (JSON Schema 2020-12).
+Generated on 2026-12-10 by `scripts/make_report.py` · database v1.3.0 · 152 products · schema `data/schema.json` (JSON Schema 2020-12).
 
 This report explains the method used to build the database, how it is organised (records, metadata, sources, glossary, bilingualism) and how it was checked. The field-by-field guide is in `data/database_guide.md`.
 
@@ -9,16 +9,16 @@ This report explains the method used to build the database, how it is organised 
 | Item | Value | Notes |
 |---|---|---|
 | Products | 152 | Vegetables 71, Fruit 55, Herbs and spices 10, Mushrooms 10, Cereals 6 |
-| Catalogued sources | 51 | each with description, authority, contents and uses (§4) |
-| Sources used per product | average 21.0 | `sources_by_topic.sources_used` |
-| Documented source conflicts | 13 | with decision and rationale (§5) |
-| Glossary entries ("?" icons) | 41 | 39 linked fields, 665 references in products |
-| Bilingual {it, en} texts | 7048 | everything the user reads exists in Italian and English (§3.4) |
-| Schema validation | 0 data errors | only image-file warnings remain (0) |
-| Systematic re-check (data) | 1 errors, 9 to review, 23 informational | all explained (§6.3) |
-| Values still to verify | 655 | almost all agricultural calendars of fruit, herbs and cereals (§7) |
-| Fields without data | 2780 | real gaps, mapped in §7 |
-| Non-applicable fields, with reason | 2088 | e.g. chilling injury for produce that is not sensitive |
+| Catalogued sources | 65 | each with description, authority, contents and uses (§4) |
+| Sources used per product | average 23.0 | `sources_by_topic.sources_used` |
+| Documented source conflicts | 15 | with decision and rationale (§5) |
+| Glossary entries ("?" icons) | 44 | 42 linked fields, 663 references in products |
+| Bilingual {it, en} texts | 7390 | everything the user reads exists in Italian and English (§3.4) |
+| Schema validation | 0 data errors | only image-file warnings remain (30) |
+| Systematic re-check (data) | 1 errors, 9 to review, 19 informational | all explained (§6.3) |
+| Values still to verify | 0 | draft values verified on 2026-12-07 or retired to draft_legacy_values.json (§7) |
+| Fields without data | 2802 | real gaps, mapped in §7 |
+| Non-applicable fields, with reason | 2394 | e.g. chilling injury for produce that is not sensitive |
 
 ## 2. How it was built
 
@@ -29,7 +29,7 @@ This report explains the method used to build the database, how it is organised 
 - **Per-value traceability**: for nutrients the source is given value by value; for postharvest data the HB66 chapter or table; for footprints the number of studies and the range.
 - **Declared approximations**: if a source lacks the exact entry the closest one is used and flagged as approximate; estimates (e.g. respiration class from Q10) are flagged as estimated and explained in the `basis` field.
 - **Not applicable ≠ missing**: a field that by definition does not apply (e.g. chilling injury for produce that does not suffer from it) is marked N/A with a reason and not counted as a gap.
-- **The initial draft as a starting point, not as a source**: its 91 products were migrated into the structure; every value differing from the sources is recorded as a discrepancy, every unverifiable value is removed from the app and preserved in `data/draft_legacy_values.json` (1092 values).
+- **The initial draft as a starting point, not as a source**: its 91 products were migrated into the structure; every value differing from the sources is recorded as a discrepancy, every unverifiable value is removed from the app and preserved in `data/draft_legacy_values.json` (1340 values).
 
 ### 2.2 Pipeline
 
@@ -86,14 +86,14 @@ Choices that require judgement (quotes from HB66 chapters, mappings between entr
 
 An explanation is written once, in the glossary, and reached from several places:
 
-- **from the field**: `metadata.field_help` links 39 field paths (e.g. `ripening_and_storage.ripening_type`) to the entries that explain them;
-- **from the value**: every value of `metadata.vocabulary` (26 groups) can point to an entry (e.g. `climaterico` → entry *climacteric*);
+- **from the field**: `metadata.field_help` links 42 field paths (e.g. `ripening_and_storage.ripening_type`) to the entries that explain them;
+- **from the value**: every value of `metadata.vocabulary` (25 groups) can point to an entry (e.g. `climaterico` → entry *climacteric*);
 - **from the product**: `item.help_refs` lists the entries relevant to that product and the fields where they are shown, computed from the content (allergens, gluten, PDO, PAT, favism for broad beans, Q10 estimates, greenhouse growing…);
 - **from one entry to another**: `see_also`; and **from the source**: `official_sources[].used_for.glossary_entries`.
 
 Every entry has `term`, `short` (one line for the tooltip) and `text` (full explanation) in IT and EN, and its sources with name and URL resolved from the catalogue. The app therefore holds no help texts of its own: it reads everything from the database.
 
-Entries: *Climacteric Produce*, *Non-climacteric Produce*, *Ethylene*, *Keep It Away from*, *Perishability*, *Chilling Injury*, *Lowest Safe Temperature*, *Freezing Point*, *Freezing Susceptibility*, *Optimal (Commercial) Conditions*, *Home Shelf Life*, *Where to Store It at Home*, *Produce to Store Together*, *Seasonality States*, *Italian Macro-areas*, *European Climate Zones*, *Estimate from Neighbouring Zone (≈)*, *Sowing, Transplanting and Harvest*, *Edible Portion*, *Available Carbohydrates*, *Inulin*, *Carbohydrates by Difference*, *NRV (Nutrient Reference Values)*, *EU Nutrition Claims*, *LARN (Italian Reference Intakes)*, *Reference Portion*, *Allergens (EU Reg. 1169/2011)*, *Gluten*, *Carotenoids*, *Polyphenols*, *Flavonoids*, *Carbon Footprint*, *Water Footprint*, *Heated Greenhouses and Seasonality*, *PDO and PGI*, *Traditional Agri-food Products (PAT)*, *Slow Food Presidia and Ark of Taste*, *Varieties*, *Scientific Name and Botanical Codes*, *Favism*, *Sources and Useful Links*.
+Entries: *Climacteric Produce*, *Non-climacteric Produce*, *Ethylene*, *Keep It Away from*, *Perishability*, *Chilling Injury*, *Lowest Safe Temperature*, *Freezing Point*, *Freezing Susceptibility*, *Optimal (Commercial) Conditions*, *Home Shelf Life*, *Where to Store It at Home*, *Produce to Store Together*, *Seasonality States*, *Italian Macro-areas*, *European Climate Zones*, *Estimate from Neighbouring Zone (≈)*, *Sowing, Transplanting and Harvest*, *Edible Portion*, *What You Eat*, *Available Carbohydrates*, *Inulin*, *Carbohydrates by Difference*, *NRV (Nutrient Reference Values)*, *EU Nutrition Claims*, *LARN (Italian Reference Intakes)*, *Reference Portion*, *Allergens (EU Reg. 1169/2011)*, *Gluten*, *Carotenoids*, *Polyphenols*, *Flavonoids*, *Carbon Footprint*, *Water Footprint*, *Heated Greenhouses and Seasonality*, *PDO and PGI*, *Traditional Agri-food Products (PAT)*, *Slow Food Presidia and Ark of Taste*, *Varieties*, *Scientific Name and Botanical Codes*, *Favism*, *Sources and Useful Links*, *Where It Is Grown*, *Field Growth Stages*.
 
 ### 3.4 Bilingualism
 
@@ -116,41 +116,54 @@ The full catalogue, with description, authority, contents and the list of every 
 | EPPO Global Database | 150 | Botany |
 | Regolamento (CE) n. 1924/2006 - indicazioni nutrizionali e sulla salute | 145 | EU Claims |
 | LARN - SINU (tabelle riassuntive, PDF locale) | 144 | LARN |
+| Wikimedia Commons API | 143 | Images |
 | World Flora Online - Plant List | 142 | Botany |
 | USDA FoodData Central - SR Legacy (2018-04) | 135 | Bioactive Compounds, Nutrition, Texts |
-| USDA ARS Agricultural Handbook 66 (2016) | 132 | Chilling Injury, Freezing_susceptibility, Plant_part_used, Postharvest, Compatib |
+| USDA ARS Agricultural Handbook 66 (2016) | 132 | Chilling Injury, Edible and Discarded Parts, Freezing_susceptibility, Plant_part |
 | SU-EATABLE LIFE - database delle impronte di carbonio e idrica (Petersson e | 128 | Environmental Footprint |
-| Pixabay API | 124 | Images |
-| Wikimedia Commons API | 123 | Images |
 | BDA-IEO - Banca Dati di Composizione degli Alimenti (Istituto Europeo di On | 120 | Nutrition, Texts |
+| Pixabay API | 120 | Images |
 | USDA FSIS FoodKeeper | 119 | Home Storage, Texts |
 | MASAF - Elenco nazionale dei Prodotti Agroalimentari Tradizionali, XXVI rev | 117 | Texts, Traditional Products |
 | EUFIC - Explore seasonal fruit and vegetables in Europe | 114 | European Seasonality, Texts |
+| Orto da Coltivare (Matteo Cereda) - tabelle di semina PDF + schede | 110 | Growing Calendar, Plant_part_used, Seasonality, Texts, Varieties |
 | My-PersonalTrainer | 109 | Plant_part_used, Varieties, Verification_texts |
-| Orto da Coltivare (Matteo Cereda) - tabelle di semina PDF + schede | 109 | Growing Calendar, Plant_part_used, Seasonality, Texts, Varieties |
 | CREA Alimenti e Nutrizione - Tabelle di composizione degli alimenti (rev. 2 | 108 | Nutrition, Texts |
 | UC Davis / Kader - Storing Fresh Fruits and Vegetables for Better Taste (UC | 106 | Home Storage |
+| USDA National Nutrient Database for Standard Reference, Release 28 (SR28, 2 | 104 | Edible and Discarded Parts |
 | USDA Database for the Flavonoid Content of Selected Foods, Release 3.3 (201 | 96 | Bioactive Compounds |
+| ISTAT - Coltivazioni: superfici e produzione, dati regionali (dataflow 101_ | 94 | Where It Is Grown |
 | Phenol-Explorer 3.6 - database del contenuto di polifenoli negli alimenti ( | 85 | Bioactive Compounds |
 | UC Davis Postharvest Research and Extension Center - Produce Fact Sheets | 80 | Postharvest, Texts |
 | EU Plant Variety Portal - Catalogo comune UE delle varieta' (agricole, orti | 75 | UPOV Code, Varieties |
 | Bio Suisse - Calendario stagionale (Svizzera, PDF locale) | 70 | Seasonality, Texts |
-| Altroconsumo - Calendario frutta e verdura | 65 | Buying_guide, Plant_part_used, Seasonality, Texts, Varieties |
-| Unsplash API | 63 | Images |
+| Altroconsumo - Calendario frutta e verdura | 65 | Buying_guide, Home Storage, Plant_part_used, Seasonality, Texts, Varieties |
 | WWF Italia - Il calendario della frutta e verdura di stagione (PDF locale) | 60 | Seasonality, Texts |
 | Greenpeace Italia - Guida alla frutta e verdura di stagione (PDF locale) | 54 | Seasonality, Texts |
-| eAmbrosia - registro UE delle indicazioni geografiche | 48 | PDO/PGI |
-| Fondazione Slow Food per la Biodiversità - Presìdi e Arca del Gusto | 34 | Seasonality, Varieties |
+| Unsplash API | 53 | Images |
+| Commissione europea, DG Agricoltura - Fruit and vegetables calendar (zone m | 50 | European Seasonality |
+| eAmbrosia - registro UE delle indicazioni geografiche | 47 | PDO/PGI |
+| Fondazione Slow Food per la Biodiversità - Presìdi e Arca del Gusto | 34 | Growing Calendar, Seasonality, Varieties |
+| Regione Siciliana - Disciplinare di produzione integrata, Tecniche agronomi | 12 | Growing Calendar |
 | GBIF Backbone Taxonomy (funghi) | 10 | Botany |
+| Verbraucherzentralen (Germania) - Saisonkalender Obst und Gemüse, 6a edizio | 8 | European Seasonality |
 | AGRIBALYSE 3.1 (ADEME, Francia) - impatti ambientali degli alimenti | 7 | Environmental Footprint |
-| Provincia di Cuneo - Schede dei funghi commestibili | 3 | Seasonality |
+| Interfel (Francia) - Les fruits et légumes frais, calendario delle stagioni | 7 | European Seasonality |
+| Provincia di Cuneo - Schede dei funghi commestibili | 5 | Plant_part_used, Seasonality |
+| Regione Emilia-Romagna - Disciplinari di produzione integrata 2024, norme t | 4 | Growing Calendar, Plant_part_used |
+| Disciplinari di produzione DOP/IGP (registro UE eAmbrosia) - epoche di racc | 4 | Growing Calendar |
+| USDA Foreign Agricultural Service (IPAD) - Calendario colturale dell'Unione | 3 | Growing Calendar |
 | Gesundheitsportal Österreichs - Saisonkalender (Ministero della salute aust | 2 | European Seasonality |
 | Legge 16 dicembre 1985, n. 752 - Normativa quadro sui tartufi (art. 6, peri | 2 | Seasonality |
+| EFSA/WUR - Curated crop phenology observations (BBCH), Zenodo 17658924, v20 | 2 | Growing Calendar |
+| JRC AGRI4CAST - Crop calendars EU28 (riso; frumento invernale tenero e duro | 2 | Growing Calendar |
+| JRC AGRI4CAST - Statistiche colturali regionali armonizzate EU27 (2025) | 2 | Where It Is Grown |
 | iNaturalist (solo foto CC0 / CC BY / CC BY-SA) | 1 | Images |
 | Istituto Superiore di Sanità - Rapporti ISTISAN 09/47 (carenza di G6PD e fa | 1 | Health Notes |
 | Regione Emilia-Romagna, BUR 2012 - Disciplinare IGP Amarene Brusche di Mode | 1 | Seasonality |
 | Biblioteca civica Bertoliana (Vicenza) - Scheda botanica del lampascione | 1 | Seasonality |
 | NaturaSì - Frutta e verdura di stagione (schede prodotto) | 1 | Seasonality |
+| USDA Foreign Agricultural Service - GAIN Report IT1730, Italian Rice Overvi | 1 | Growing Calendar |
 | ISMEA Mercati | 0 |  |
 | Servizi agricoli regionali (Veneto Agricoltura, ERSA FVG, ARSIAL) | 0 |  |
 | EUFIC - European national sources on seasonal fruit and vegetables | whole database |  |
@@ -162,6 +175,7 @@ The full catalogue, with description, authority, contents and the list of every 
 | Asian Journal of Pharmaceutical and Clinical Research (2018) - Characteriza | 0 |  |
 | Englyst, Quigley, Hudson (1994), The Analyst - Determination of dietary fib | 0 |  |
 | USDA ARS - SR Legacy documentation (FoodData Central, 2018) | 0 |  |
+| FAO Rice Conference (2004) - Ferrero e Nguyen, The sustainable development  | 0 |  |
 
 Sources assessed but not used: ISMEA and regional calendars for fruit harvest periods (no structured data by macro-area); USDA ARS Image Gallery (few relevant images); MAPA calendar (Spain), cited by EUFIC but unreachable (404 pages). My-PersonalTrainer is used only for texts and links, never for numeric values.
 
@@ -182,8 +196,10 @@ The cases are in `metadata.source_conflicts` (IT/EN). In short:
 - **Some texts written by merging several sources quoted durations or nutrients different from the structured data.** The texts drew on Italian popular sources, the data come from official databases. → *Decision:* Structured data prevail: storage labels and 'rich in / source of' lists were realigned with the data and EU claims. *Why:* The app must not say two different things about the same product.
 - **For some produce a source has no exact entry.** International databases do not cover every Italian speciality (e.g. cutting chicory, turnip tops, corn salad). → *Decision:* The closest entry is used, always marked 'approximate' and stated in the record. *Why:* A declared approximate value is more useful than a gap, provided it is transparent.
 - **A variety's common name may differ from its registered name.** Registers use the official denomination (e.g. 'Spadona' for Spadonino, 'Detroit 2' for Detroit). → *Decision:* The common name is shown and the registered name is given with the country of registration. *Why:* Readability for the user and verifiability on the register.
+- **For the rice harvest the USDA calendar for Italy gives October-November, an FAO paper for Western Europe mid-September to late October.** The two sources cover different areas (Italy versus Western Europe) and years (2026 versus 2004); sowing matches (April-May). → *Decision:* The USDA calendar, specific to Italy, is used and the other indication is given in the product note. *Why:* The source most specific to the area prevails; no months are added by merging different areas.
+- **In 4 cases out of 163 the European Commission calendar lists a product as harvested in a season when EUFIC has it out of season: raspberries in winter (Mediterranean zone); endive, green beans and kiwifruit in winter (temperate/continental zone).** The Commission gives an indicative, non-exhaustive list by season for the top producing countries, and its temperate zone does not match the EUFIC continental zone; EUFIC gives months from national calendars. → *Decision:* The EUFIC months stay; the Commission is used only as a check and the case is noted in the product record. *Why:* Monthly data is more precise than seasonal data; no month is added from a seasonal listing.
 
-Individual product-level cases remain recorded in `data_completeness.discrepancies` (1341 discrepancies between the draft and the sources) and in the `basis` and `note` fields.
+Individual product-level cases remain recorded in `data_completeness.discrepancies` (1515 discrepancies between the draft and the sources) and in the `basis` and `note` fields.
 
 ## 6. How it was validated
 
@@ -224,14 +240,14 @@ Explanation: in cavolo nero sugars > carbohydrates because of how USDA computes 
 
 ### 6.4 Template coverage and reproducibility
 
-`template_coverage.py` checks, for each of the 62 fields of the original JSON template, how many products have verified data: 16 fields are complete for all 152 products (details in `data/template_coverage.json`). Finally, the last part of the pipeline was re-run from an earlier snapshot: the result matches the delivered database (the re-run also revealed and fixed an ordering dependency in the source register).
+`template_coverage.py` checks, for each of the 62 fields of the original JSON template, how many products have verified data: 19 fields are complete for all 152 products (details in `data/template_coverage.json`). Finally, the last part of the pipeline was re-run from an earlier snapshot: the result matches the delivered database (the re-run also revealed and fixed an ordering dependency in the source register).
 
 ## 7. Recovered data and remaining gaps
 
 Data recovered in the last phase, from the proposed sources:
 
 - **Freezing point** (HB66's "highest freezing point", the highest temperature at which ice starts to form; for a range the upper, most cautious end is used): 43 products. The others have no value in their HB66 chapter.
-- **Respiration class**: 129 products; 0 estimated at 5 °C from values measured at higher temperatures using HB66 Q10 values, flagged as estimated. Still without a class: cardoon, pumpkin, chestnut, rosemary, quince (no measured value).
+- **Respiration class**: 125 products; 0 estimated at 5 °C from values measured at higher temperatures using HB66 Q10 values, flagged as estimated. Still without a class: cardoon, pumpkin, chestnut, rosemary, quince (no measured value).
 - **Carbon footprint of culinary herbs**: 7 from AGRIBALYSE 3.1 (ADEME), with declared system boundaries (up to consumption, so not directly comparable with SU-EATABLE LIFE). Water footprint not taken from AGRIBALYSE, because it measures scarcity, not volume.
 - **Italian seasonality for products missing from the calendars**: nectarine from peach (the calendars do not separate them; confirmed by the "Pesca e Nettarina di Romagna" PGI and EUFIC); black and white truffle from Law 752/1985, art. 6 (harvest periods); Caesar's mushroom from the Province of Cuneo mushroom sheet ("summer and early autumn"). Source in `seasonality.italy_source`.
 - **Scope decisions (5 November)**: chard and leaf beet merged into "Chard" (same species and same CREA record); flat peach (pesca tabacchiera) added as a peach variety (Slow Food Ark of Taste); white truffle added as an exception to the inclusion rule (no CREA/BDA record: nutrition empty and declared). After the systematic review of excluded candidates (`data/excluded_candidates_report.md`) 44 products were added (all except bergamot, caper, sorrel, strawberry tree and purslane) even with incomplete fields: they were built with the same pipeline on a test database and then merged; where official data are missing the field stays empty and declared. For 33 of them Italian seasonality comes from specific sources read by hand (`config/italy_seasonality_curated.json`): Orto da Coltivare harvest periods, Slow Food sheets, Province of Cuneo mushroom sheets, the sour cherry PGI specification; snow pea and mirabelle reuse pea and plum (same species). For 4 of them nutrition comes from a USDA entry of a related product, declared as an approximation.
@@ -240,7 +256,7 @@ Data recovered in the last phase, from the proposed sources:
 
 Not recoverable from accessible sources (documented gaps):
 
-- **Agricultural calendars of fruit, herbs and cereals by macro-area**: neither ISMEA nor regional services publish structured data for North/Centre/South; the draft values remain "to verify".
+- **Agricultural calendars of fruit, herbs and cereals by macro-area** (resolved on 2026-12-07, `apply_pending_verification.py`): months, spacing and exposure from Orto da Coltivare sheets, the Sicilian and Emilia-Romagna integrated production specifications and PDO/PGI specifications (harvest only, representative territory); rice in the North from the USDA FAS crop calendar for Italy (added on 2026-12-08). Draft values with no source were moved to `draft_legacy_values.json` and are now missing. Still missing: rice in the Centre and South; barley harvest and North/Centre sowing; oat Centre sowing and harvest; emmer North/South; buckwheat Centre/South; avocado and mango North/Centre; chestnut planting and growing parameters. The moon phase is never stored (traditional practice with no scientific basis).
 - **Local varieties (Law 194/2015)**: there is no downloadable national list, only heterogeneous regional registers.
 - **Missing Atlantic, Continental, Boreal and Pannonian zones**: they mostly concern products not grown there (citrus, persimmon, loquat, prickly pear); they stay empty.
 - **Agronomic parameters of herbs and mushrooms (CREA-OF)**: not attempted in this phase.
@@ -253,33 +269,33 @@ Gap map (fields without data):
 | `ripening_and_storage.postharvest_physiology.freezing_point_c` | 99 | aglio, agretti, alchechengi, amarena, ananas, anguria, asparago, asparago, avocado, banana … |
 | `seasonality.eufic_climatic_zones.pannonian` | 96 | agretti, alchechengi, amarena, ananas, anguria, arachide, arancia, asparago, avena, avocado … |
 | `ripening_and_storage.postharvest_physiology.freezing_susceptibility` | 94 | aglio, agretti, alchechengi, amarena, ananas, anguria, asparago, basilico, bietola, broccolo … |
-| `agricultural_calendar_italy.centro` | 93 | agretti, albicocca, alchechengi, amarena, arancia, asparago, avena, broccolo, cachi, cardoncello … |
-| `agricultural_calendar_italy.sud_isole` | 93 | agretti, albicocca, alchechengi, amarena, arancia, asparago, avena, broccolo, cachi, cardoncello … |
-| `agricultural_calendar_italy.nord` | 92 | agretti, albicocca, alchechengi, amarena, arancia, asparago, avena, broccolo, cachi, cardoncello … |
+| `agricultural_calendar_italy.centro` | 85 | agretti, albicocca, alchechengi, amarena, arancia, asparago, avena, avocado, banana, broccolo … |
+| `agricultural_calendar_italy.sud_isole` | 85 | agretti, albicocca, alchechengi, amarena, arancia, asparago, avena, avocado, banana, broccolo … |
+| `agricultural_calendar_italy.nord` | 84 | agretti, albicocca, alchechengi, amarena, arancia, asparago, avena, avocado, banana, broccolo … |
 | `seasonality.eufic_climatic_zones.mountain` | 76 | agretti, alchechengi, amarena, ananas, arachide, arancia, asparago, avena, avocado, banana … |
 | `ripening_and_storage.postharvest_physiology.estimated_shelf_life_days` | 74 | agretti, alchechengi, amarena, arachide, avena, banana, basilico, bietola, cachi, cardo … |
 | `seasonality.eufic_climatic_zones.boreal` | 72 | agretti, alchechengi, amarena, ananas, arachide, asparago, avena, banana, basilico, bietola … |
-| `agricultural_calendar_italy.cultivation_notes` | 72 | albicocca, amarena, arancia, asparago, avena, broccolo, cachi, cardoncello, carruba, castagna … |
+| `nutrition_and_sustainability.edible_parts.edible` | 69 | aglio, albicocca, alchechengi, amarena, ananas, arancia, avocado, banana, basilico, cachi … |
 | `italian_varieties_and_territories.notable_varieties` | 69 | agretti, alchechengi, amarena, ananas, arachide, asparago, avena, broccolo, cardoncello, carruba … |
-| `seasonality.eufic_climatic_zones.atlantic` | 64 | agretti, alchechengi, amarena, arachide, asparago, avena, basilico, broccolo, cachi, cardo … |
-| `agricultural_calendar_italy.agronomic_params` | 63 | agretti, alchechengi, amarena, asparago, broccolo, cardoncello, carruba, cavolo, cavolo, cedro … |
-| `seasonality.eufic_climatic_zones.continental` | 59 | agretti, alchechengi, amarena, ananas, arachide, asparago, avena, avocado, banana, basilico … |
+| `agricultural_calendar_italy.agronomic_params` | 68 | agretti, alchechengi, amarena, asparago, avena, avocado, broccolo, carruba, castagna, cavolo … |
+| `production_italy` | 58 | agretti, alchechengi, ananas, asparago, broccolo, cardo, cardoncello, cavolo, cavolo, cavolo … |
+| `seasonality.eufic_climatic_zones.atlantic` | 57 | agretti, alchechengi, amarena, arachide, asparago, avena, basilico, broccolo, cachi, cardo … |
+| `seasonality.eufic_climatic_zones.continental` | 50 | agretti, alchechengi, ananas, arachide, asparago, avena, avocado, banana, basilico, broccolo … |
 | `seasonality.eufic_climatic_zones.mediterranean` | 49 | agretti, amarena, arachide, asparago, avena, cardoncello, cece, cedro, chinotto, cicerchia … |
-| `seasonality.italy_national` | 44 | arachide, avena, basilico, cardo, cardoncello, cavolo, cavolo, cece, cicoria, cipolla … |
+| `nutrition_and_sustainability.edible_parts` | 45 | agretti, asparago, avena, broccolo, cardoncello, carruba, castagna, cavolo, cece, cedro … |
 | `botany.upov_note` | 44 | agretti, alchechengi, amarena, asparago, broccolo, cardoncello, carruba, cavolo, cedro, chinotto … |
-| `ripening_and_storage.ethylene_compatibility.sensitive_to_ethylene` | 37 | agretti, alchechengi, ananas, carruba, cavolo, chinotto, cicerchia, cocco, crescione, erba … |
+| `ripening_and_storage.ethylene_compatibility.sensitive_to_ethylene` | 42 | agretti, alchechengi, ananas, cardo, carruba, castagna, cavolo, chinotto, cicerchia, clementine … |
+| `seasonality.italy_national` | 41 | arachide, avena, basilico, cardo, cardoncello, cavolo, cavolo, cece, cicoria, cipolla … |
 | `ripening_and_storage.postharvest_physiology.chilling_injury` | 31 | agretti, albicocca, alchechengi, asparago, cardo, carruba, castagna, cavolo, cicerchia, clementine … |
+| `agricultural_calendar_italy.cultivation_notes` | 30 | amarena, asparago, broccolo, carruba, cavolo, cedro, chinotto, cicerchia, cipollotto, cocco … |
 | `ripening_and_storage.ethylene_compatibility.ethylene_production_class` | 23 | agretti, alchechengi, cardo, carruba, castagna, cavolo, chinotto, cicerchia, cima, gelso … |
+| `ripening_and_storage.postharvest_physiology.optimal_temperature_c` | 23 | agretti, alchechengi, amarena, asparago, cardo, carruba, cavolo, cedro, chinotto, cicerchia … |
 | `nutrition_and_sustainability.edible_portion_percentage` | 23 | alchechengi, broccolo, cardoncello, cavolo, cedro, chinotto, cicerchia, giuggiola, gombo, lampascioni … |
 | `nutrition_and_sustainability.macros_per_100g.starch_g` | 22 | alchechengi, broccolo, cavolo, cavolo, cavolo, cedro, chinotto, cicerchia, giuggiola, lampascioni … |
-| `ripening_and_storage.postharvest_physiology.optimal_temperature_c` | 22 | agretti, alchechengi, amarena, asparago, carruba, cavolo, cedro, chinotto, cicerchia, cocco … |
-| `ripening_and_storage.postharvest_physiology.optimal_humidity_percent` | 20 | agretti, alchechengi, amarena, carruba, cedro, chinotto, cicerchia, crescione, erba, gelso … |
+| `ripening_and_storage.ethylene_compatibility.produces_ethylene` | 21 | agretti, alchechengi, cardo, carruba, castagna, chinotto, cicerchia, gelso, giuggiola, lampascioni … |
+| `ripening_and_storage.postharvest_physiology.optimal_humidity_percent` | 21 | agretti, alchechengi, amarena, cardo, carruba, cedro, chinotto, cicerchia, crescione, erba … |
 | `nutrition_and_sustainability.protein_reference.claim_note` | 18 | amarena, carruba, cocco, giuggiola, mandorla, mirabella, mirtillo, navone, nocciola, noce … |
 | `ripening_and_storage.ethylene_compatibility.compatibility_notes` | 18 | agretti, alchechengi, carruba, chinotto, cicerchia, gelso, giuggiola, lampascioni, mela, nespola … |
-| `ripening_and_storage.ethylene_compatibility.produces_ethylene` | 18 | agretti, alchechengi, carruba, chinotto, cicerchia, gelso, giuggiola, lampascioni, mela, nespola … |
-| `nutrition_and_sustainability.environmental_footprint` | 16 | agretti, alchechengi, carruba, cavolo, cicerchia, crescione, erba, giuggiola, nespola, puntarelle … |
-| `seasonality.italy_macro_areas` | 14 | cardoncello, cavolo, daikon, fico, indivia, indivia, mela, mirtillo, ribes, sambuco … |
-| `ripening_and_storage.perishability` | 13 | agretti, alchechengi, carruba, cicerchia, cocco, erba, giuggiola, lampascioni, mela, nespola … |
 
 ## 8. Caveats for use in the app
 
@@ -295,158 +311,158 @@ Gap map (fields without data):
 
 | Product | Category | Sources | Help entries | To verify | Missing | N/A | Warnings |
 |---|---|---|---|---|---|---|---|
-| Barley | Cereals | 19 | 4 | 18 | 19 | 23 | 1 |
-| Buckwheat | Cereals | 18 | 4 | 17 | 19 | 28 | 0 |
-| Durum Wheat | Cereals | 18 | 5 | 17 | 19 | 24 | 0 |
-| Emmer Wheat (Farro) | Cereals | 17 | 6 | 17 | 19 | 27 | 0 |
-| Oat | Cereals | 16 | 3 | 18 | 20 | 22 | 0 |
-| Rice | Cereals | 19 | 5 | 18 | 20 | 23 | 0 |
-| Basil | Herbs and spices | 24 | 5 | 1 | 9 | 21 | 0 |
-| Chili Pepper | Herbs and spices | 24 | 4 | 2 | 7 | 15 | 0 |
-| Chives | Herbs and spices | 16 | 2 | 0 | 28 | 18 | 0 |
-| Mint | Herbs and spices | 23 | 4 | 17 | 20 | 22 | 0 |
-| Oregano | Herbs and spices | 18 | 2 | 20 | 18 | 37 | 0 |
-| Parsley | Herbs and spices | 25 | 4 | 0 | 6 | 20 | 0 |
-| Rosemary | Herbs and spices | 22 | 4 | 18 | 19 | 23 | 0 |
-| Saffron | Herbs and spices | 15 | 3 | 0 | 37 | 23 | 0 |
-| Sage | Herbs and spices | 21 | 4 | 19 | 21 | 24 | 0 |
-| Thyme | Herbs and spices | 22 | 4 | 18 | 20 | 22 | 0 |
-| Almond | Fruit | 17 | 5 | 0 | 31 | 16 | 0 |
-| Apple | Fruit | 29 | 5 | 18 | 11 | 5 | 0 |
-| Apricot | Fruit | 29 | 6 | 17 | 11 | 9 | 0 |
-| Avocado | Fruit | 23 | 4 | 17 | 4 | 22 | 1 |
-| Banana | Fruit | 22 | 4 | 6 | 6 | 22 | 0 |
-| Blackberry | Fruit | 26 | 4 | 17 | 11 | 8 | 0 |
-| Blackcurrant | Fruit | 19 | 2 | 0 | 25 | 17 | 0 |
-| Blueberry | Fruit | 28 | 6 | 17 | 11 | 8 | 0 |
-| Cape Gooseberry | Fruit | 12 | 1 | 0 | 42 | 13 | 0 |
-| Carob | Fruit | 13 | 2 | 0 | 50 | 9 | 0 |
-| Cherry | Fruit | 29 | 7 | 17 | 12 | 8 | 0 |
-| Chestnut | Fruit | 21 | 6 | 24 | 23 | 10 | 0 |
-| Chinotto | Fruit | 11 | 4 | 0 | 54 | 10 | 0 |
-| Citron | Fruit | 13 | 5 | 0 | 48 | 9 | 0 |
-| Clementine | Fruit | 26 | 6 | 20 | 16 | 5 | 0 |
-| Coconut | Fruit | 16 | 3 | 0 | 43 | 9 | 0 |
-| Elderberry | Fruit | 17 | 3 | 0 | 40 | 12 | 0 |
-| Fig | Fruit | 26 | 5 | 19 | 15 | 9 | 0 |
-| Gooseberry | Fruit | 16 | 2 | 0 | 38 | 13 | 0 |
-| Grapefruit | Fruit | 26 | 4 | 0 | 26 | 7 | 0 |
-| Hazelnut | Fruit | 18 | 6 | 0 | 33 | 15 | 0 |
-| Jujube | Fruit | 15 | 2 | 0 | 48 | 13 | 0 |
-| Kiwifruit | Fruit | 27 | 5 | 17 | 16 | 12 | 0 |
-| Lemon | Fruit | 29 | 6 | 17 | 14 | 4 | 0 |
-| Lime | Fruit | 20 | 3 | 0 | 29 | 7 | 0 |
-| Lingonberry | Fruit | 17 | 5 | 0 | 36 | 12 | 0 |
-| Loquat | Fruit | 21 | 5 | 0 | 31 | 17 | 0 |
-| Lychee | Fruit | 19 | 3 | 0 | 29 | 13 | 0 |
-| Mandarin | Fruit | 28 | 6 | 18 | 16 | 5 | 0 |
-| Mango | Fruit | 23 | 5 | 17 | 18 | 10 | 0 |
-| Medlar | Fruit | 9 | 1 | 0 | 56 | 13 | 0 |
-| Melon (Cantaloupe) | Fruit | 27 | 7 | 0 | 2 | 6 | 1 |
-| Mirabelle Plum | Fruit | 15 | 3 | 0 | 33 | 10 | 0 |
-| Mulberry | Fruit | 17 | 2 | 0 | 25 | 18 | 0 |
-| Nectarine | Fruit | 23 | 6 | 0 | 26 | 5 | 0 |
-| Olive | Fruit | 17 | 5 | 0 | 30 | 19 | 1 |
-| Orange | Fruit | 28 | 6 | 17 | 12 | 5 | 0 |
-| Papaya | Fruit | 21 | 4 | 0 | 9 | 31 | 0 |
-| Passion Fruit | Fruit | 19 | 3 | 0 | 9 | 31 | 1 |
-| Peach | Fruit | 29 | 7 | 18 | 12 | 5 | 0 |
-| Pear | Fruit | 29 | 5 | 17 | 11 | 6 | 0 |
-| Persimmon | Fruit | 24 | 5 | 19 | 18 | 13 | 0 |
-| Pineapple | Fruit | 21 | 3 | 0 | 8 | 31 | 0 |
-| Pistachio | Fruit | 19 | 6 | 0 | 27 | 14 | 0 |
-| Plum | Fruit | 29 | 6 | 17 | 11 | 4 | 0 |
-| Pomegranate | Fruit | 25 | 5 | 17 | 14 | 11 | 0 |
-| Prickly Pear | Fruit | 21 | 5 | 0 | 32 | 13 | 0 |
-| Quince | Fruit | 23 | 2 | 0 | 43 | 8 | 0 |
-| Raspberry | Fruit | 28 | 6 | 17 | 11 | 8 | 1 |
-| Redcurrant | Fruit | 25 | 4 | 0 | 28 | 10 | 0 |
-| Sour Cherry | Fruit | 19 | 5 | 0 | 34 | 11 | 0 |
-| Strawberry | Fruit | 28 | 5 | 17 | 11 | 8 | 0 |
-| Table Grape | Fruit | 27 | 6 | 17 | 11 | 12 | 0 |
-| Walnut | Fruit | 18 | 6 | 0 | 32 | 15 | 0 |
-| Watermelon | Fruit | 27 | 6 | 0 | 3 | 7 | 0 |
-| Black Truffle | Mushrooms | 13 | 4 | 0 | 31 | 23 | 0 |
-| Button Mushroom | Mushrooms | 20 | 4 | 12 | 14 | 17 | 0 |
-| Caesar's Mushroom | Mushrooms | 14 | 3 | 0 | 28 | 14 | 0 |
-| Chanterelle | Mushrooms | 16 | 4 | 0 | 27 | 13 | 0 |
-| King Oyster Mushroom | Mushrooms | 13 | 5 | 0 | 35 | 16 | 0 |
-| Morel | Mushrooms | 14 | 3 | 0 | 28 | 13 | 0 |
-| Oyster Mushroom | Mushrooms | 19 | 4 | 15 | 16 | 17 | 0 |
-| Porcini Mushroom | Mushrooms | 18 | 5 | 13 | 17 | 13 | 0 |
-| Shiitake | Mushrooms | 13 | 3 | 0 | 34 | 16 | 0 |
-| White Truffle | Mushrooms | 9 | 4 | 0 | 44 | 22 | 0 |
-| Artichoke | Vegetables | 29 | 7 | 0 | 3 | 11 | 0 |
-| Arugula (Rocket) | Vegetables | 21 | 5 | 0 | 6 | 15 | 0 |
-| Asparagus | Vegetables | 29 | 5 | 0 | 1 | 9 | 0 |
-| Beetroot | Vegetables | 26 | 4 | 0 | 1 | 12 | 0 |
-| Belgian Endive | Vegetables | 19 | 3 | 0 | 29 | 9 | 0 |
-| Bell Pepper | Vegetables | 29 | 7 | 0 | 2 | 6 | 0 |
-| Black Kale (Lacinato) | Vegetables | 25 | 4 | 1 | 3 | 10 | 1 |
-| Black Salsify | Vegetables | 13 | 5 | 0 | 23 | 16 | 0 |
-| Broad Bean (Fava Bean) | Vegetables | 26 | 6 | 0 | 4 | 12 | 0 |
-| Broccoli | Vegetables | 25 | 4 | 0 | 1 | 11 | 0 |
-| Brussels Sprouts | Vegetables | 23 | 3 | 0 | 0 | 11 | 0 |
-| Cabbage | Vegetables | 26 | 4 | 0 | 0 | 11 | 0 |
-| Cardoon | Vegetables | 18 | 5 | 11 | 13 | 11 | 0 |
-| Carrot | Vegetables | 29 | 7 | 0 | 0 | 11 | 0 |
-| Cauliflower | Vegetables | 28 | 6 | 0 | 1 | 10 | 0 |
-| Celeriac | Vegetables | 21 | 5 | 0 | 30 | 10 | 0 |
-| Celery | Vegetables | 28 | 7 | 0 | 0 | 11 | 0 |
-| Chard | Vegetables | 25 | 5 | 1 | 4 | 11 | 0 |
-| Chayote | Vegetables | 11 | 1 | 0 | 35 | 14 | 0 |
-| Chickpea | Vegetables | 17 | 3 | 0 | 9 | 32 | 0 |
-| Chicory | Vegetables | 18 | 3 | 0 | 8 | 12 | 0 |
-| Chinese Cabbage | Vegetables | 15 | 3 | 0 | 23 | 15 | 0 |
-| Common Bean | Vegetables | 25 | 6 | 1 | 4 | 9 | 0 |
-| Corn Salad (Lamb's Lettuce) | Vegetables | 17 | 3 | 0 | 5 | 12 | 0 |
-| Cucumber | Vegetables | 27 | 5 | 0 | 2 | 9 | 0 |
-| Curly Endive | Vegetables | 18 | 3 | 0 | 30 | 10 | 0 |
-| Daikon | Vegetables | 15 | 3 | 0 | 32 | 18 | 0 |
-| Eggplant (Aubergine) | Vegetables | 29 | 8 | 0 | 0 | 5 | 0 |
-| Escarole | Vegetables | 19 | 3 | 0 | 29 | 10 | 0 |
-| Fennel | Vegetables | 25 | 5 | 0 | 6 | 13 | 0 |
-| Garlic | Vegetables | 30 | 6 | 0 | 2 | 17 | 0 |
-| Grass Pea | Vegetables | 9 | 2 | 0 | 66 | 9 | 0 |
-| Green Bean (Snap Bean) | Vegetables | 27 | 6 | 0 | 0 | 9 | 1 |
-| Head Lettuce | Vegetables | 28 | 7 | 0 | 0 | 10 | 0 |
-| Horseradish | Vegetables | 12 | 4 | 0 | 34 | 20 | 0 |
-| Jerusalem Artichoke (Sunchoke) | Vegetables | 17 | 4 | 2 | 5 | 21 | 0 |
-| Kohlrabi | Vegetables | 20 | 4 | 0 | 2 | 14 | 0 |
-| Leaf Lettuce | Vegetables | 28 | 6 | 0 | 2 | 10 | 0 |
-| Leek | Vegetables | 24 | 5 | 0 | 3 | 12 | 0 |
-| Lentil | Vegetables | 19 | 4 | 0 | 9 | 31 | 0 |
-| Okra | Vegetables | 14 | 4 | 0 | 17 | 19 | 0 |
-| Parsnip | Vegetables | 19 | 4 | 0 | 3 | 19 | 1 |
-| Pea | Vegetables | 26 | 4 | 0 | 2 | 12 | 0 |
-| Peanut | Vegetables | 19 | 2 | 0 | 9 | 25 | 0 |
-| Potato | Vegetables | 29 | 5 | 0 | 0 | 7 | 0 |
-| Pumpkin (Winter Squash) | Vegetables | 28 | 6 | 1 | 1 | 8 | 0 |
-| Puntarelle | Vegetables | 16 | 4 | 0 | 17 | 17 | 0 |
-| Radicchio | Vegetables | 23 | 5 | 0 | 6 | 10 | 0 |
-| Radish | Vegetables | 27 | 4 | 0 | 1 | 13 | 0 |
-| Red Cabbage | Vegetables | 23 | 4 | 0 | 22 | 8 | 0 |
-| Rhubarb | Vegetables | 14 | 1 | 0 | 26 | 14 | 0 |
-| Romanesco | Vegetables | 18 | 5 | 0 | 30 | 12 | 0 |
-| Saltwort (Agretti) | Vegetables | 14 | 2 | 0 | 32 | 14 | 0 |
-| Samphire | Vegetables | 11 | 2 | 0 | 47 | 15 | 0 |
-| Savoy Cabbage | Vegetables | 24 | 4 | 0 | 1 | 11 | 0 |
-| Shallot | Vegetables | 21 | 5 | 0 | 3 | 16 | 0 |
-| Snow Pea | Vegetables | 16 | 3 | 0 | 35 | 11 | 0 |
-| Spinach | Vegetables | 28 | 4 | 0 | 1 | 12 | 0 |
-| Spring Onion | Vegetables | 20 | 5 | 0 | 26 | 13 | 0 |
-| Summer Onion | Vegetables | 26 | 6 | 0 | 0 | 10 | 0 |
-| Swede | Vegetables | 12 | 4 | 0 | 36 | 16 | 0 |
-| Sweet Corn | Vegetables | 21 | 5 | 0 | 3 | 13 | 0 |
-| Sweet Potato | Vegetables | 17 | 4 | 0 | 24 | 14 | 0 |
-| Tassel Hyacinth Bulbs | Vegetables | 6 | 2 | 0 | 68 | 11 | 0 |
-| Tomato | Vegetables | 27 | 7 | 0 | 4 | 6 | 0 |
-| Turnip | Vegetables | 21 | 5 | 0 | 2 | 14 | 0 |
-| Turnip Greens (Broccoli Rabe) | Vegetables | 23 | 4 | 1 | 9 | 16 | 0 |
-| Watercress | Vegetables | 17 | 2 | 0 | 23 | 14 | 0 |
-| Wild Asparagus | Vegetables | 15 | 4 | 0 | 33 | 12 | 0 |
-| Winter Onion | Vegetables | 26 | 7 | 0 | 1 | 9 | 1 |
-| Zucchini (Summer Squash) | Vegetables | 27 | 5 | 0 | 1 | 9 | 0 |
+| Barley | Cereals | 25 | 4 | 0 | 21 | 24 | 1 |
+| Buckwheat | Cereals | 19 | 4 | 0 | 28 | 29 | 0 |
+| Durum Wheat | Cereals | 24 | 5 | 0 | 20 | 25 | 0 |
+| Emmer Wheat (Farro) | Cereals | 18 | 6 | 0 | 29 | 28 | 0 |
+| Oat | Cereals | 19 | 3 | 0 | 28 | 23 | 0 |
+| Rice | Cereals | 24 | 5 | 0 | 29 | 24 | 0 |
+| Basil | Herbs and spices | 26 | 5 | 0 | 11 | 22 | 0 |
+| Chili Pepper | Herbs and spices | 25 | 4 | 0 | 9 | 16 | 0 |
+| Chives | Herbs and spices | 17 | 2 | 0 | 29 | 18 | 0 |
+| Mint | Herbs and spices | 23 | 4 | 0 | 22 | 23 | 0 |
+| Oregano | Herbs and spices | 19 | 2 | 0 | 11 | 38 | 0 |
+| Parsley | Herbs and spices | 29 | 4 | 0 | 4 | 21 | 0 |
+| Rosemary | Herbs and spices | 25 | 4 | 0 | 21 | 24 | 0 |
+| Saffron | Herbs and spices | 15 | 3 | 0 | 39 | 23 | 0 |
+| Sage | Herbs and spices | 22 | 4 | 0 | 24 | 25 | 0 |
+| Thyme | Herbs and spices | 24 | 4 | 0 | 22 | 23 | 0 |
+| Almond | Fruit | 19 | 5 | 0 | 31 | 16 | 0 |
+| Apple | Fruit | 32 | 6 | 0 | 10 | 7 | 0 |
+| Apricot | Fruit | 32 | 6 | 0 | 11 | 11 | 0 |
+| Avocado | Fruit | 26 | 4 | 0 | 14 | 24 | 1 |
+| Banana | Fruit | 24 | 4 | 0 | 10 | 22 | 0 |
+| Blackberry | Fruit | 27 | 4 | 0 | 12 | 10 | 0 |
+| Blackcurrant | Fruit | 21 | 2 | 0 | 26 | 17 | 0 |
+| Blueberry | Fruit | 29 | 6 | 0 | 5 | 10 | 0 |
+| Cape Gooseberry | Fruit | 13 | 1 | 0 | 44 | 13 | 0 |
+| Carob | Fruit | 14 | 2 | 0 | 51 | 9 | 0 |
+| Cherry | Fruit | 32 | 7 | 0 | 11 | 10 | 0 |
+| Chestnut | Fruit | 25 | 5 | 0 | 36 | 12 | 0 |
+| Chinotto | Fruit | 13 | 4 | 0 | 54 | 10 | 0 |
+| Citron | Fruit | 14 | 5 | 0 | 49 | 9 | 0 |
+| Clementine | Fruit | 29 | 6 | 0 | 17 | 7 | 0 |
+| Coconut | Fruit | 17 | 3 | 0 | 45 | 9 | 0 |
+| Elderberry | Fruit | 17 | 3 | 0 | 42 | 12 | 0 |
+| Fig | Fruit | 30 | 5 | 0 | 14 | 11 | 0 |
+| Gooseberry | Fruit | 18 | 2 | 0 | 39 | 13 | 0 |
+| Grapefruit | Fruit | 29 | 4 | 0 | 26 | 7 | 0 |
+| Hazelnut | Fruit | 19 | 6 | 0 | 33 | 15 | 0 |
+| Jujube | Fruit | 16 | 2 | 0 | 50 | 13 | 0 |
+| Kiwifruit | Fruit | 32 | 5 | 0 | 16 | 14 | 0 |
+| Lemon | Fruit | 33 | 6 | 0 | 14 | 6 | 0 |
+| Lime | Fruit | 22 | 3 | 0 | 30 | 7 | 0 |
+| Lingonberry | Fruit | 17 | 5 | 0 | 38 | 12 | 0 |
+| Loquat | Fruit | 23 | 5 | 0 | 32 | 17 | 0 |
+| Lychee | Fruit | 20 | 3 | 0 | 30 | 13 | 0 |
+| Mandarin | Fruit | 32 | 6 | 0 | 16 | 7 | 0 |
+| Mango | Fruit | 25 | 5 | 0 | 28 | 12 | 0 |
+| Medlar | Fruit | 10 | 1 | 0 | 57 | 13 | 0 |
+| Melon (Cantaloupe) | Fruit | 29 | 7 | 0 | 3 | 7 | 1 |
+| Mirabelle Plum | Fruit | 16 | 3 | 0 | 34 | 10 | 0 |
+| Mulberry | Fruit | 17 | 2 | 0 | 27 | 18 | 0 |
+| Nectarine | Fruit | 26 | 6 | 0 | 27 | 5 | 0 |
+| Olive | Fruit | 18 | 5 | 0 | 31 | 19 | 1 |
+| Orange | Fruit | 32 | 6 | 0 | 12 | 7 | 0 |
+| Papaya | Fruit | 22 | 4 | 0 | 11 | 31 | 0 |
+| Passion Fruit | Fruit | 19 | 3 | 0 | 10 | 31 | 1 |
+| Peach | Fruit | 35 | 7 | 0 | 12 | 7 | 0 |
+| Pear | Fruit | 32 | 5 | 0 | 11 | 8 | 0 |
+| Persimmon | Fruit | 26 | 5 | 0 | 17 | 15 | 0 |
+| Pineapple | Fruit | 22 | 3 | 0 | 10 | 31 | 0 |
+| Pistachio | Fruit | 21 | 6 | 0 | 28 | 14 | 0 |
+| Plum | Fruit | 32 | 6 | 0 | 11 | 6 | 0 |
+| Pomegranate | Fruit | 29 | 5 | 0 | 13 | 13 | 0 |
+| Prickly Pear | Fruit | 23 | 5 | 0 | 33 | 13 | 0 |
+| Quince | Fruit | 25 | 2 | 0 | 44 | 8 | 0 |
+| Raspberry | Fruit | 31 | 6 | 0 | 11 | 10 | 1 |
+| Redcurrant | Fruit | 27 | 4 | 0 | 29 | 10 | 0 |
+| Sour Cherry | Fruit | 22 | 5 | 0 | 34 | 11 | 0 |
+| Strawberry | Fruit | 31 | 5 | 0 | 5 | 9 | 0 |
+| Table Grape | Fruit | 32 | 6 | 0 | 10 | 14 | 0 |
+| Walnut | Fruit | 21 | 6 | 0 | 31 | 15 | 0 |
+| Watermelon | Fruit | 30 | 6 | 0 | 3 | 8 | 0 |
+| Black Truffle | Mushrooms | 13 | 4 | 0 | 13 | 43 | 0 |
+| Button Mushroom | Mushrooms | 21 | 4 | 0 | 5 | 37 | 0 |
+| Caesar's Mushroom | Mushrooms | 14 | 3 | 0 | 10 | 34 | 0 |
+| Chanterelle | Mushrooms | 16 | 4 | 0 | 9 | 33 | 0 |
+| King Oyster Mushroom | Mushrooms | 13 | 5 | 0 | 17 | 36 | 0 |
+| Morel | Mushrooms | 14 | 3 | 0 | 10 | 33 | 0 |
+| Oyster Mushroom | Mushrooms | 21 | 4 | 0 | 6 | 37 | 0 |
+| Porcini Mushroom | Mushrooms | 19 | 5 | 0 | 7 | 33 | 0 |
+| Shiitake | Mushrooms | 14 | 3 | 0 | 16 | 36 | 0 |
+| White Truffle | Mushrooms | 10 | 4 | 0 | 25 | 42 | 0 |
+| Artichoke | Vegetables | 32 | 7 | 0 | 3 | 12 | 0 |
+| Arugula (Rocket) | Vegetables | 22 | 5 | 0 | 8 | 16 | 0 |
+| Asparagus | Vegetables | 32 | 5 | 0 | 1 | 10 | 0 |
+| Beetroot | Vegetables | 29 | 4 | 0 | 1 | 13 | 0 |
+| Belgian Endive | Vegetables | 20 | 3 | 0 | 30 | 9 | 0 |
+| Bell Pepper | Vegetables | 32 | 7 | 0 | 3 | 7 | 0 |
+| Black Kale (Lacinato) | Vegetables | 25 | 4 | 0 | 5 | 11 | 1 |
+| Black Salsify | Vegetables | 14 | 5 | 0 | 24 | 16 | 0 |
+| Broad Bean (Fava Bean) | Vegetables | 29 | 6 | 0 | 5 | 13 | 0 |
+| Broccoli | Vegetables | 28 | 4 | 0 | 1 | 12 | 0 |
+| Brussels Sprouts | Vegetables | 26 | 3 | 0 | 1 | 12 | 0 |
+| Cabbage | Vegetables | 29 | 4 | 0 | 0 | 12 | 0 |
+| Cardoon | Vegetables | 20 | 4 | 0 | 25 | 12 | 0 |
+| Carrot | Vegetables | 32 | 7 | 0 | 0 | 12 | 0 |
+| Cauliflower | Vegetables | 31 | 6 | 0 | 1 | 11 | 0 |
+| Celeriac | Vegetables | 24 | 5 | 0 | 31 | 10 | 0 |
+| Celery | Vegetables | 32 | 7 | 0 | 0 | 12 | 0 |
+| Chard | Vegetables | 28 | 5 | 0 | 5 | 12 | 0 |
+| Chayote | Vegetables | 12 | 1 | 0 | 37 | 14 | 0 |
+| Chickpea | Vegetables | 18 | 3 | 0 | 10 | 33 | 0 |
+| Chicory | Vegetables | 20 | 3 | 0 | 9 | 13 | 0 |
+| Chinese Cabbage | Vegetables | 17 | 3 | 0 | 23 | 15 | 0 |
+| Common Bean | Vegetables | 26 | 6 | 0 | 5 | 10 | 0 |
+| Corn Salad (Lamb's Lettuce) | Vegetables | 18 | 3 | 0 | 6 | 13 | 0 |
+| Cucumber | Vegetables | 29 | 5 | 0 | 3 | 10 | 0 |
+| Curly Endive | Vegetables | 22 | 3 | 0 | 30 | 10 | 0 |
+| Daikon | Vegetables | 16 | 3 | 0 | 34 | 18 | 0 |
+| Eggplant (Aubergine) | Vegetables | 32 | 8 | 0 | 0 | 6 | 0 |
+| Escarole | Vegetables | 23 | 3 | 0 | 29 | 10 | 0 |
+| Fennel | Vegetables | 27 | 5 | 0 | 6 | 14 | 0 |
+| Garlic | Vegetables | 33 | 6 | 0 | 3 | 18 | 0 |
+| Grass Pea | Vegetables | 9 | 2 | 0 | 68 | 9 | 0 |
+| Green Bean (Snap Bean) | Vegetables | 29 | 6 | 0 | 1 | 10 | 1 |
+| Head Lettuce | Vegetables | 30 | 7 | 0 | 1 | 11 | 0 |
+| Horseradish | Vegetables | 12 | 4 | 0 | 36 | 20 | 0 |
+| Jerusalem Artichoke (Sunchoke) | Vegetables | 18 | 4 | 0 | 8 | 22 | 0 |
+| Kohlrabi | Vegetables | 21 | 4 | 0 | 3 | 15 | 0 |
+| Leaf Lettuce | Vegetables | 30 | 6 | 0 | 3 | 11 | 0 |
+| Leek | Vegetables | 28 | 5 | 0 | 2 | 13 | 0 |
+| Lentil | Vegetables | 20 | 4 | 0 | 10 | 32 | 0 |
+| Okra | Vegetables | 16 | 4 | 0 | 18 | 19 | 0 |
+| Parsnip | Vegetables | 20 | 4 | 0 | 4 | 20 | 1 |
+| Pea | Vegetables | 29 | 4 | 0 | 3 | 13 | 0 |
+| Peanut | Vegetables | 20 | 2 | 0 | 10 | 26 | 0 |
+| Potato | Vegetables | 32 | 5 | 0 | 0 | 8 | 0 |
+| Pumpkin (Winter Squash) | Vegetables | 31 | 6 | 0 | 3 | 9 | 0 |
+| Puntarelle | Vegetables | 16 | 4 | 0 | 19 | 17 | 0 |
+| Radicchio | Vegetables | 26 | 5 | 0 | 6 | 11 | 0 |
+| Radish | Vegetables | 30 | 4 | 0 | 2 | 14 | 0 |
+| Red Cabbage | Vegetables | 26 | 4 | 0 | 23 | 8 | 0 |
+| Rhubarb | Vegetables | 14 | 1 | 0 | 27 | 14 | 0 |
+| Romanesco | Vegetables | 16 | 4 | 0 | 32 | 12 | 0 |
+| Saltwort (Agretti) | Vegetables | 14 | 2 | 0 | 34 | 14 | 0 |
+| Samphire | Vegetables | 11 | 2 | 0 | 49 | 15 | 0 |
+| Savoy Cabbage | Vegetables | 25 | 4 | 0 | 2 | 12 | 0 |
+| Shallot | Vegetables | 23 | 5 | 0 | 4 | 17 | 0 |
+| Snow Pea | Vegetables | 18 | 3 | 0 | 36 | 11 | 0 |
+| Spinach | Vegetables | 30 | 4 | 0 | 2 | 13 | 0 |
+| Spring Onion | Vegetables | 22 | 5 | 0 | 28 | 13 | 0 |
+| Summer Onion | Vegetables | 28 | 6 | 0 | 0 | 11 | 0 |
+| Swede | Vegetables | 14 | 4 | 0 | 36 | 16 | 0 |
+| Sweet Corn | Vegetables | 23 | 5 | 0 | 5 | 14 | 0 |
+| Sweet Potato | Vegetables | 19 | 4 | 0 | 25 | 14 | 0 |
+| Tassel Hyacinth Bulbs | Vegetables | 6 | 2 | 0 | 70 | 11 | 0 |
+| Tomato | Vegetables | 29 | 7 | 0 | 5 | 7 | 0 |
+| Turnip | Vegetables | 23 | 5 | 0 | 3 | 15 | 0 |
+| Turnip Greens (Broccoli Rabe) | Vegetables | 24 | 4 | 0 | 10 | 17 | 0 |
+| Watercress | Vegetables | 18 | 2 | 0 | 25 | 14 | 0 |
+| Wild Asparagus | Vegetables | 16 | 4 | 0 | 34 | 12 | 0 |
+| Winter Onion | Vegetables | 28 | 7 | 0 | 1 | 10 | 1 |
+| Zucchini (Summer Squash) | Vegetables | 30 | 5 | 0 | 2 | 10 | 0 |
 
 ## 10. Reproducibility and files
 

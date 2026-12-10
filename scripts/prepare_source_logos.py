@@ -1,9 +1,9 @@
-"""Prepares the source logos supplied by hand (fonti_locali/loghi_fonti/originali/).
+"""Prepares the source logos supplied by hand (local_sources/source_logos/originals/).
 
 For each source: renders the SVG at high resolution (Playwright/Edge) or opens the
 raster, removes the uniform white background, crops just the symbol where the
 logo with lettering would be too wide for an icon, and saves
-fonti_locali/loghi_fonti/<key>.png (transparent, long side 512 px).
+local_sources/source_logos/<key>.png (transparent, long side 512 px).
 fetch_source_favicons.py then uses these files instead of the favicons.
 
 Usage: python scripts/prepare_source_logos.py
@@ -15,8 +15,8 @@ from pathlib import Path
 from PIL import Image
 
 ROOT = Path(__file__).resolve().parent.parent
-SRC = ROOT / "fonti_locali" / "loghi_fonti" / "originali"
-OUT = ROOT / "fonti_locali" / "loghi_fonti"
+SRC = ROOT / "local_sources" / "source_logos" / "originals"
+OUT = ROOT / "local_sources" / "source_logos"
 EDGE = r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe"
 
 # key: (original file, operations). Operations, in order:

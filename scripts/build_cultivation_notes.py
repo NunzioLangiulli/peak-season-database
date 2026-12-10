@@ -1,7 +1,8 @@
 ﻿"""IT/EN growing notes generated from the verified Orto da Coltivare data (PDF tables for North/Centre/South).
 
 - <zone>.cultivation_notes: no longer written (2026-11-13): the app draws the sowing, transplanting and harvest rows itself.
-- cultivation_notes (general): sowing depth, spacing, exposure and moon phase given by ODC.
+- cultivation_notes (general): sowing depth, spacing and exposure given by ODC (the moon phase is
+  never written: it is a traditional practice with no scientific basis, see apply_pending_verification.py).
 The draft's notes (unverified free text) go to draft_legacy_values.json.
 Only for products with a row in the ODC tables; the others stay to be verified.
 Usage:  python scripts/build_cultivation_notes.py
@@ -13,7 +14,6 @@ MIT = ["gen", "feb", "mar", "apr", "mag", "giu", "lug", "ago", "set", "ott", "no
 MEN = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
 SUN = {"molto_soleggiato": ("pieno sole", "full sun"), "soleggiato": ("posizione soleggiata", "sunny position"),
        "mezzombra": ("tollera la mezz'ombra", "tolerates partial shade"), "anche_mezzombra": ("anche a mezz'ombra", "also partial shade")}
-MOON = {"fase_crescente": ("luna crescente", "waxing moon"), "fase_calante": ("luna calante", "waning moon")}
 
 
 def cap(s):
@@ -74,9 +74,6 @@ def general_note(p):
     if p.get("sun_exposure") in SUN:
         it.append(SUN[p["sun_exposure"]][0])
         en.append(SUN[p["sun_exposure"]][1])
-    if p.get("lunar_phase_advice") in MOON:
-        it.append(f"ODC indica la semina con {MOON[p['lunar_phase_advice']][0]} (pratica tradizionale)")
-        en.append(f"ODC suggests sowing with a {MOON[p['lunar_phase_advice']][1]} (traditional practice)")
     if not it:
         return None
     return {"it": cap("; ".join(it)) + ".", "en": cap("; ".join(en)) + "."}

@@ -1,5 +1,5 @@
 {
- "_doc_allergens": "Reg. (UE) 1169/2011, Allegato II 'Sostanze o prodotti che provocano allergie o intolleranze' (testo consolidato 01.01.2018, letto su EUR-Lex il 2026-11-05: https://eur-lex.europa.eu/legal-content/IT/TXT/HTML/?uri=CELEX:02011R1169-20180101). Si applicano all'alimento come tale; le castagne non rientrano nella 'frutta a guscio' dell'allegato (elenco chiuso: mandorle, nocciole, noci, anacardi, pecan, noci del Brasile, pistacchi, macadamia).",
+ "_doc_allergens": "Reg. (EU) 1169/2011, Annex II 'Sostanze o prodotti che provocano allergie o intolleranze' (consolidated text of 01.01.2018, read on EUR-Lex on 2026-11-05: https://eur-lex.europa.eu/legal-content/IT/TXT/HTML/?uri=CELEX:02011R1169-20180101). They apply to the product as such; chestnuts are not among the annex's 'nuts' (closed list: almonds, hazelnuts, walnuts, cashews, pecans, Brazil nuts, pistachios, macadamia).",
  "annex_ii": {
   "1": [
    "Cereali contenenti glutine",
@@ -71,7 +71,7 @@
    "Coconut is not among the nuts listed in Annex II (closed list)."
   ]
  },
- "_doc_portions": "Porzioni standard per adulti da IEO SmartFood, 'Porzioni e frequenze' (tabella completa, https://www.smartfood.ieo.it/media/p02bkul0/smartfood-tab-porzioni-e-frequenze-completa.pdf, copia in data/raw/porzioni/), basata sulle porzioni standard LARN-SINU. group -> [grammi, nome IT, nome EN, frequenza IT, frequenza EN].",
+ "_doc_portions": "Standard adult portions from IEO SmartFood, 'Porzioni e frequenze' (full table, https://www.smartfood.ieo.it/media/p02bkul0/smartfood-tab-porzioni-e-frequenze-completa.pdf, copy in data/raw/portions/), based on the LARN-SINU standard portions. group -> [grams, IT name, EN name, IT frequency, EN frequency].",
  "groups": {
   "verdure": [
    200,

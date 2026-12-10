@@ -1,5 +1,5 @@
 {
- "_doc": "Valori trascritti a mano dai capitoli di USDA ARS Agriculture Handbook 66 (2016) che il parser automatico non aggancia (capitoli multi-prodotto, tabelle di respirazione nei capitoli) o dove la Tab. 1 del PDF contiene refusi (es. Radicchio 8/1310/2311). 'quote' = frase o dati della fonte. Respirazione: classe di Kader a 5 °C; se il capitolo non riporta 5 °C si interpola in modo esponenziale (media geometrica tra 0 e 10 °C), come indicato in 'resp_basis'. Pagine = numerazione del PDF.",
+ "_doc": "Values transcribed by hand from the USDA ARS Agriculture Handbook 66 (2016) chapters that the automatic parser does not catch (multi-product chapters, respiration tables inside chapters) or where Table 1 of the PDF has typos (e.g. Radicchio 8/1310/2311). 'quote' = sentence or data from the source. Respiration: Kader class at 5 °C; if the chapter gives no 5 °C value it is interpolated exponentially (geometric mean between 0 and 10 °C), as stated in 'resp_basis'. Pages = PDF numbering.",
  "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
  "items": {
   "rosmarino_rosemary": {
@@ -782,6 +782,16 @@
    "page": 240,
    "freezing_point_c": -0.7,
    "quote_freezing": "Freeze damage occurs at -0.7 °C"
+  },
+  "aglio_garlic": {
+   "chapter": "Garlic",
+   "page": 333,
+   "commercial_optimal_days": [
+    270,
+    270
+   ],
+   "quote": "Garlic can be kept in good condition for 1 to 2 mo at ambient temperatures of 20 to 30 °C ... Garlic can be stored for more than 9 mo at -1 to 0 °C (30 to 32 °F) with 60 to 70% RH. ... Garlic can also be held in common storage for 3 to 4 mo if temperatures are kept cool (cool night air ventilation) with good airflow and low RH.",
+   "note": "2026-12-10: the previous 30-60 days was the ambient (20-30 °C) value, not the optimal commercial one; HB66 gives 'more than 9 mo' at -1 to 0 °C (lower bound used)."
   }
  }
 }

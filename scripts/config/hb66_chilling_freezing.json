@@ -1,5 +1,5 @@
 {
- "_doc": "Trascrizione di USDA ARS Agriculture Handbook 66 (2016), capitolo 'Chilling and Freezing Injury' (C.Y. Wang): Tab. 1 'Fresh produce susceptible to chilling injury when stored at low but nonfreezing temperatures' (pdf p. 73-74, numerate 63-64) e Tab. 2 'Susceptibility of fresh fruits and vegetables to freezing injury' (pdf p. 75, numerata 65). Testo grezzo: data/raw/usda_hb66.txt righe 7011-7457. match = exact (stesso prodotto) / approx (prodotto affine, dichiarato).",
+ "_doc": "Transcription of USDA ARS Agriculture Handbook 66 (2016), chapter 'Chilling and Freezing Injury' (C.Y. Wang): Table 1 'Fresh produce susceptible to chilling injury when stored at low but nonfreezing temperatures' (pdf p. 73-74, printed 63-64) and Table 2 'Susceptibility of fresh fruits and vegetables to freezing injury' (pdf p. 75, printed 65). Raw text: data/raw/usda_hb66.txt lines 7011-7457. match = exact (same product) / approx (related product, declared).",
  "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
  "chilling": {
   "asparago_asparagus": {

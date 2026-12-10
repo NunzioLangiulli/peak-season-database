@@ -1,5 +1,5 @@
 {
- "_note": "Presentazione delle fonti nell'app (riquadro come in 'Fonti e Link Utili': logo, titolo in grassetto, editore in grigio). publisher = {it, en} ente o atto, breve; title = titolo del documento senza l'editore. logo_alias = logo di un'altra fonte dello stesso ente, usato se la fonte non ha un logo suo. Revisione 2026-11-13. logo_search = testo da cercare per trovare il logo (Admin Studio, scheda Loghi).",
+ "_note": "How the sources are shown in the app (box as in 'Fonti e Link Utili': logo, title in bold, publisher in grey). publisher = {it, en} body or act, short; title = document title without the publisher. logo_alias = logo of another source from the same body, used when the source has no logo of its own. Reviewed on 2026-11-13. logo_search = text to search for to find the logo (Admin Studio, Logos tab).",
  "sources": {
   "bda_ieo": {
    "publisher": {
@@ -303,6 +303,18 @@
    },
    "logo_search": "USDA logo png"
   },
+  "usda_sr28": {
+   "publisher": {
+    "it": "USDA",
+    "en": "USDA"
+   },
+   "title": {
+    "it": "Standard Reference, Release 28 (2016)",
+    "en": "Standard Reference, Release 28 (2016)"
+   },
+   "logo_alias": "usda_fdc",
+   "logo_search": "USDA logo png"
+  },
   "usda_foodkeeper": {
    "publisher": {
     "it": "USDA FSIS",
@@ -571,6 +583,154 @@
    },
    "logo_search": "USDA logo png",
    "logo_alias": "usda_fdc"
+  },
+  "regione_sicilia_dpi": {
+   "publisher": {
+    "it": "Regione Siciliana",
+    "en": "Sicilian Region"
+   },
+   "title": {
+    "it": "Disciplinare di Produzione Integrata",
+    "en": "Integrated Production Specification"
+   },
+   "logo_search": "Regione Siciliana logo png"
+  },
+  "regione_er_dpi": {
+   "publisher": {
+    "it": "Regione Emilia-Romagna",
+    "en": "Emilia-Romagna Region"
+   },
+   "title": {
+    "it": "Disciplinari di Produzione Integrata",
+    "en": "Integrated Production Specifications"
+   },
+   "logo_search": "Regione Emilia-Romagna logo png",
+   "logo_alias": "bur_emilia_romagna_amarene"
+  },
+  "dop_igp_specifications": {
+   "publisher": {
+    "it": "Commissione Europea",
+    "en": "European Commission"
+   },
+   "title": {
+    "it": "Disciplinari DOP e IGP",
+    "en": "PDO and PGI Specifications"
+   },
+   "logo_search": "Commissione Europea logo png",
+   "logo_alias": "eambrosia"
+  },
+  "usda_fas_ipad": {
+   "publisher": {
+    "it": "USDA FAS",
+    "en": "USDA FAS"
+   },
+   "title": {
+    "it": "Calendario Colturale dell'Unione Europea",
+    "en": "European Union Crop Calendar"
+   },
+   "logo_search": "USDA logo png",
+   "logo_alias": "usda_hb66"
+  },
+  "usda_fas_gain": {
+   "publisher": {
+    "it": "USDA FAS",
+    "en": "USDA FAS"
+   },
+   "title": {
+    "it": "Italian Rice Overview 2017",
+    "en": "Italian Rice Overview 2017"
+   },
+   "logo_search": "USDA logo png",
+   "logo_alias": "usda_hb66"
+  },
+  "fao_rice_conference": {
+   "publisher": {
+    "it": "FAO",
+    "en": "FAO"
+   },
+   "title": {
+    "it": "Conferenza FAO sul Riso (2004)",
+    "en": "FAO Rice Conference (2004)"
+   },
+   "logo_search": "FAO logo png",
+   "logo_alias": "fao_fnp77"
+  },
+  "eu_commission_fv_calendar": {
+   "publisher": {
+    "it": "Commissione Europea",
+    "en": "European Commission"
+   },
+   "title": {
+    "it": "Calendario della Frutta e della Verdura",
+    "en": "Fruit and Vegetables Calendar"
+   },
+   "logo_search": "Commissione Europea logo png"
+  },
+  "istat_coltivazioni": {
+   "publisher": {
+    "it": "ISTAT",
+    "en": "ISTAT"
+   },
+   "title": {
+    "it": "Coltivazioni: Superfici e Produzione",
+    "en": "Crops: Area and Production"
+   },
+   "logo_search": "ISTAT logo png"
+  },
+  "efsa_crop_phenology": {
+   "publisher": {
+    "it": "EFSA",
+    "en": "EFSA"
+   },
+   "title": {
+    "it": "Fasi di Sviluppo delle Colture",
+    "en": "Crop Growth Stages"
+   },
+   "logo_search": "EFSA logo png"
+  },
+  "jrc_agri4cast_crop_calendars": {
+   "publisher": {
+    "it": "Commissione Europea (JRC)",
+    "en": "European Commission (JRC)"
+   },
+   "title": {
+    "it": "Calendari Colturali",
+    "en": "Crop Calendars"
+   },
+   "logo_search": "Commissione Europea logo png"
+  },
+  "jrc_agri4cast_crop_stats": {
+   "publisher": {
+    "it": "Commissione Europea (JRC)",
+    "en": "European Commission (JRC)"
+   },
+   "title": {
+    "it": "Statistiche Colturali Regionali",
+    "en": "Regional Crop Statistics"
+   },
+   "logo_search": "Commissione Europea logo png"
+  },
+  "verbraucherzentrale_saisonkalender": {
+   "publisher": {
+    "it": "Verbraucherzentrale (Germania)",
+    "en": "Verbraucherzentrale (Germany)"
+   },
+   "title": {
+    "it": "Calendario Stagionale",
+    "en": "Seasonal Calendar"
+   },
+   "logo_search": "Verbraucherzentrale logo png"
+  },
+  "interfel_calendrier": {
+   "publisher": {
+    "it": "Interfel (Francia)",
+    "en": "Interfel (France)"
+   },
+   "title": {
+    "it": "Calendario delle Stagioni",
+    "en": "Seasons Calendar"
+   },
+   "logo_search": "Interfel logo png"
   }
  }
 }

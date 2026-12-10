@@ -58,7 +58,7 @@ def main():
         pending = set(it["data_completeness"].get("fields_pending_verification", []))
         enr, na = [f"{P}.room_temp_mode", f"{P}.freezing_recommended", f"{P}.basis"], []
 
-        # --- temperatura ambiente
+        # --- room temperature
         pantry = rng(o, "DOP_Pantry") or rng(o, "Pantry")
         tips = (o.get("Pantry_tips") or "") + " " + (o.get("DOP_Pantry_tips") or "")
         old = sl["room_temp_days"]

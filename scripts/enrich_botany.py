@@ -8,6 +8,11 @@ Usage:  python scripts/enrich_botany.py
 """
 from common import DATA, RAW, finalize_completeness, load_json, mark_enriched, save_json
 
+# EPPO common names that name another product of the database (user decision, 2026-12-08): EPPO gives "cavolo rapa" as the
+# only Italian name of Brassica rapa subsp. sylvestris, but in Italy "cavolo rapa" is kohlrabi (cavolo_rapa_kohlrabi).
+# Also applied by title_case_labels.py, so the database follows without re-running this script.
+SYNONYM_EXCLUDE = {"cima_di_rapa_turnip_greens": {"it": ["cavolo rapa"]}}
+
 
 def main():
     db = load_json(DATA / "database.json")
@@ -20,8 +25,11 @@ def main():
         names = cache.get(f"names|{code}") if code else None
         if isinstance(names, list):
             main_it, main_en = it["names"]["it"].lower(), it["names"]["en"].lower()
-            it_syn = sorted({n["fullname"] for n in names if n.get("lang_iso") == "it" and n["fullname"].lower() != main_it})[:6]
-            en_syn = sorted({n["fullname"] for n in names if n.get("lang_iso") == "en" and n["fullname"].lower() != main_en})[:6]
+            exc = SYNONYM_EXCLUDE.get(it["id"], {})
+            it_syn = sorted({n["fullname"] for n in names if n.get("lang_iso") == "it" and n["fullname"].lower() != main_it
+                             and n["fullname"].lower() not in exc.get("it", [])})[:6]
+            en_syn = sorted({n["fullname"] for n in names if n.get("lang_iso") == "en" and n["fullname"].lower() != main_en
+                             and n["fullname"].lower() not in exc.get("en", [])})[:6]
             if it_syn or en_syn:
                 it["names"]["synonyms"] = {"it": it_syn, "en": en_syn}
                 mark_enriched(it, ["names.synonyms"])

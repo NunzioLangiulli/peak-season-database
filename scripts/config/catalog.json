@@ -1,5 +1,5 @@
 {
- "_doc": "Catalogo curato manualmente (2026-11-04). Mappa ogni alimento alle voci reali delle fonti. crea/bda = codici alimento (crudo/fresco); crea_q/bda_q = 'exact' | 'approx' (approssimazione dichiarata, da segnalare); ucd = slug UC Davis produce-facts-sheets; odc_row = nome riga nelle tabelle PDF Orto da Coltivare; wwf/gp/altro/bs = nome nel calendario WWF / Greenpeace / Altroconsumo / BioSuisse; eufic = chiavi della mappa EUFIC; kw = parole chiave per trovare le schede nelle sitemap (ODC, My-PersonalTrainer). I campi sci/part/cat/it/en sono indicati solo per gli alimenti NUOVI (per quelli della bozza si usano i valori della bozza).",
+ "_doc": "Hand-curated catalogue (2026-11-04). Maps each product to the actual source entries. crea/bda = food codes (raw/fresh); crea_q/bda_q = 'exact' | 'approx' (declared approximation, to be flagged); ucd = UC Davis produce-facts-sheets slug; odc_row = row name in the Orto da Coltivare PDF tables; wwf/gp/altro/bs = name in the WWF / Greenpeace / Altroconsumo / BioSuisse calendar; eufic = EUFIC map keys; kw = keywords to find the sheets in the sitemaps (ODC, My-PersonalTrainer). The sci/part/cat/it/en fields are given only for NEW products (draft products use the draft values).",
  "items": [
   {
    "id": "aglio_garlic",
@@ -786,7 +786,7 @@
   {
    "id": "topinambur_jerusalem_artichoke",
    "crea": null,
-   "crea_note": "CREA ha solo 006596 'Topinambur, cotto, bollito' (non crudo)",
+   "crea_note": "CREA has only 006596 'Topinambur, cotto, bollito' (not raw)",
    "bda": null,
    "ucd": null,
    "odc_row": "Topinambur",
@@ -862,7 +862,7 @@
   {
    "id": "arachide_peanut",
    "crea": null,
-   "crea_note": "CREA ha solo 008500 'Arachidi, tostate'",
+   "crea_note": "CREA has only 008500 'Arachidi, tostate'",
    "bda": "501",
    "ucd": null,
    "odc_row": "Arachidi",
@@ -1517,7 +1517,7 @@
    "id": "mais_corn",
    "crea": null,
    "crea_q": null,
-   "crea_note": "CREA ha solo 'Mais, dolce, in scatola, sgocciolato' (000070), non usato: prodotto salato e trattato; nutrizione da BDA-IEO 50086 'MAIS DOLCE, crudo'",
+   "crea_note": "CREA has only 'Mais, dolce, in scatola, sgocciolato' (000070), not used: salted, processed product; nutrition from BDA-IEO 50086 'MAIS DOLCE, crudo'",
    "bda": "50086",
    "bda_q": "exact",
    "ucd": "corn-sweet",
@@ -1609,7 +1609,7 @@
    "id": "avena_oat",
    "crea": "003030",
    "crea_q": "approx",
-   "crea_note": "CREA ha 'Fiocchi d'avena', non la granella",
+   "crea_note": "CREA has 'Fiocchi d'avena', not the grain",
    "bda": "600009",
    "ucd": null,
    "odc_row": null,
@@ -3183,7 +3183,7 @@
     "WWF",
     "Altroconsumo"
    ],
-   "reason": "nessuna scheda di composizione in CREA né BDA-IEO"
+   "reason": "no composition record in CREA or BDA-IEO"
   },
   {
    "it": "Broccolo romanesco",
@@ -3191,14 +3191,14 @@
     "WWF",
     "EUFIC (romanesco, senza dati Italia)"
    ],
-   "reason": "nessuna voce CREA/BDA specifica"
+   "reason": "no specific CREA/BDA entry"
   },
   {
    "it": "Cocco",
    "sources": [
     "Altroconsumo"
    ],
-   "reason": "una sola fonte stagionale"
+   "reason": "only one seasonality source"
   },
   {
    "it": "Rabarbaro",
@@ -3207,7 +3207,7 @@
     "EUFIC",
     "ODC (pagina web)"
    ],
-   "reason": "nessuna scheda di composizione in CREA né BDA-IEO"
+   "reason": "no composition record in CREA or BDA-IEO"
   },
   {
    "it": "Pak choi / Cavolo cinese",
@@ -3216,7 +3216,7 @@
     "EUFIC",
     "UC Davis"
    ],
-   "reason": "nessuna scheda di composizione in CREA né BDA-IEO"
+   "reason": "no composition record in CREA or BDA-IEO"
   },
   {
    "it": "Patata dolce",
@@ -3225,7 +3225,7 @@
     "EUFIC",
     "UC Davis"
    ],
-   "reason": "nessuna scheda di composizione in CREA né BDA-IEO"
+   "reason": "no composition record in CREA or BDA-IEO"
   },
   {
    "it": "Puntarelle / Catalogna",
@@ -3233,7 +3233,7 @@
     "EUFIC",
     "ODC (pagina web)"
    ],
-   "reason": "nessuna voce CREA/BDA specifica (solo 'cicoria di campo')"
+   "reason": "no specific CREA/BDA entry (only 'cicoria di campo')"
   },
   {
    "it": "Finferli (gallinacci)",
@@ -3241,7 +3241,7 @@
     "EUFIC",
     "BDA-IEO"
    ],
-   "reason": "una sola fonte stagionale/conservazione"
+   "reason": "only one seasonality/storage source"
   },
   {
    "it": "Olive",
@@ -3250,7 +3250,7 @@
     "UC Davis",
     "CREA"
    ],
-   "reason": "non si consumano fresche (solo trasformate)"
+   "reason": "not eaten fresh (processed only)"
   },
   {
    "it": "Sambuco, uva spina, ribes nero, mirtillo rosso",
@@ -3258,8 +3258,8 @@
     "BioSuisse",
     "EUFIC"
    ],
-   "reason": "nessuna scheda di composizione CREA; calendario solo svizzero/europeo"
+   "reason": "no CREA composition record; Swiss/European calendar only"
   }
  ],
- "_doc_excluded": "Revisione sistematica dei candidati esclusi: config/excluded_candidates_review.json e data/excluded_candidates_report.md (make_excluded_report.py)."
+ "_doc_excluded": "Systematic review of the excluded candidates: config/excluded_candidates_review.json and data/excluded_candidates_report.md (make_excluded_report.py)."
 }

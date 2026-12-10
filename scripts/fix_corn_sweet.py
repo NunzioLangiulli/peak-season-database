@@ -18,8 +18,8 @@ from enrich_nutrition import enrich, fetch_bda
 
 ID = "mais_corn"
 BDA = "50086"
-CREA_NOTE = ("CREA ha solo 'Mais, dolce, in scatola, sgocciolato' (000070), non usato: prodotto salato e trattato; "
-             "nutrizione da BDA-IEO 50086 'MAIS DOLCE, crudo'")
+CREA_NOTE = ("CREA has only 'Mais, dolce, in scatola, sgocciolato' (000070), not used: salted, processed product; "
+             "nutrition from BDA-IEO 50086 'MAIS DOLCE, crudo'")
 
 
 def main():

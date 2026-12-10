@@ -1,5 +1,5 @@
 {
-  "_doc": "Registro delle fonti (copiato in metadata.official_sources). Numerazione = prompt Fase 1; 'agg.' = fonti aggiunte in accordo con l'utente.",
+  "_doc": "Source register (copied into metadata.official_sources). Numbering = Phase 1 prompt; 'agg.' = sources added in agreement with the owner.",
   "sources": [
     {
       "key": "bda_ieo",
@@ -9,8 +9,8 @@
       "topics": [
         "nutrition"
       ],
-      "access": "API interna POST /api/BDA/FoodComponents",
-      "license_note": "Vedi condizioni d'uso: https://bda.ieo.it/?page_id=146"
+      "access": "internal API POST /api/BDA/FoodComponents",
+      "license_note": "See the terms of use: https://bda.ieo.it/?page_id=146"
     },
     {
       "key": "crea",
@@ -21,7 +21,7 @@
         "nutrition",
         "edible_portion"
       ],
-      "access": "HTML statico",
+      "access": "static HTML",
       "license_note": null
     },
     {
@@ -35,7 +35,7 @@
         "seasonality"
       ],
       "access": "HTML",
-      "license_note": "Testi protetti: usati solo come fonte di fatti, rielaborati"
+      "license_note": "Protected texts: used only as a source of facts, rewritten"
     },
     {
       "key": "reg_1924_2006",
@@ -45,7 +45,7 @@
       "topics": [
         "nutrition_claims"
       ],
-      "access": "testo normativo",
+      "access": "legal text",
       "license_note": null
     },
     {
@@ -57,7 +57,7 @@
         "nutrition_claims",
         "percent_nrv"
       ],
-      "access": "testo normativo",
+      "access": "legal text",
       "license_note": null
     },
     {
@@ -68,7 +68,7 @@
       "topics": [
         "reference_intakes"
       ],
-      "access": "fonti_locali/Tabelle-riassuntive_SINU.pdf",
+      "access": "local_sources/Tabelle-riassuntive_SINU.pdf",
       "license_note": null
     },
     {
@@ -81,8 +81,8 @@
         "buying_guide",
         "storage"
       ],
-      "access": "HTML, una scheda per alimento",
-      "license_note": "Testi protetti: usati solo come fonte di fatti, rielaborati"
+      "access": "HTML, one page per product",
+      "license_note": "Protected texts: used only as a source of facts, rewritten"
     },
     {
       "key": "greenpeace",
@@ -93,7 +93,7 @@
         "seasonality",
         "waste_reduction"
       ],
-      "access": "fonti_locali/calendario-frutta-e-verdura-di-stagione_greenpeace.pdf",
+      "access": "local_sources/calendario-frutta-e-verdura-di-stagione_greenpeace.pdf",
       "license_note": null
     },
     {
@@ -104,7 +104,7 @@
       "topics": [
         "seasonality"
       ],
-      "access": "fonti_locali/Calendario-della-Frutta-e-Verdura-di-Stagione.pdf",
+      "access": "local_sources/Calendario-della-Frutta-e-Verdura-di-Stagione.pdf",
       "license_note": null
     },
     {
@@ -115,7 +115,7 @@
       "topics": [
         "seasonality_mountain_reference"
       ],
-      "access": "fonti_locali/BioSuisse-calendariostagionale-2026-11-01.pdf",
+      "access": "local_sources/BioSuisse-calendariostagionale-2026-11-01.pdf",
       "license_note": null
     },
     {
@@ -128,7 +128,7 @@
         "ethylene",
         "chilling_injury"
       ],
-      "access": "solo browser (Cloudflare)",
+      "access": "browser only (Cloudflare)",
       "license_note": null
     },
     {
@@ -142,7 +142,7 @@
         "storage_compatibility"
       ],
       "access": "PDF",
-      "license_note": "Pubblicazione governativa USA"
+      "license_note": "US government publication"
     },
     {
       "key": "ortodacoltivare",
@@ -153,8 +153,8 @@
         "agricultural_calendar",
         "agronomic_params"
       ],
-      "access": "fonti_locali/odc-tabella-*.pdf + HTML",
-      "license_note": "Dati rielaborati graficamente nell'app (decisione utente)"
+      "access": "local_sources/odc-tabella-*.pdf + HTML",
+      "license_note": "Data redrawn graphically in the app (owner's decision)"
     },
     {
       "key": "ismea",
@@ -165,7 +165,7 @@
         "harvest_periods",
         "varieties"
       ],
-      "access": "HTML per filiera",
+      "access": "HTML per supply chain",
       "license_note": null
     },
     {
@@ -188,7 +188,7 @@
       "topics": [
         "seasonality_europe"
       ],
-      "access": "dati: https://www.eufic.org/en/global/ajax-map",
+      "access": "data: https://www.eufic.org/en/global/ajax-map",
       "license_note": null
     },
     {
@@ -254,7 +254,7 @@
       "topics": [
         "dop_igp"
       ],
-      "access": "API pubblica POST /eambrosia-public-api/api/gi-applications/filter (scripts/fetch_eambrosia.py)",
+      "access": "public API POST /eambrosia-public-api/api/gi-applications/filter (scripts/fetch_eambrosia.py)",
       "license_note": null
     },
     {
@@ -266,7 +266,7 @@
         "images"
       ],
       "access": "API",
-      "license_note": "Solo PD, CC0, CC BY, CC BY-SA"
+      "license_note": "PD, CC0, CC BY, CC BY-SA only"
     },
     {
       "key": "usda_ars_images",
@@ -277,7 +277,7 @@
         "images"
       ],
       "access": "HTML",
-      "license_note": "Pubblico dominio"
+      "license_note": "Public domain"
     },
     {
       "key": "inaturalist",
@@ -288,7 +288,7 @@
         "images_plant_in_field"
       ],
       "access": "API v1",
-      "license_note": "Escluse licenze NC"
+      "license_note": "NC licences excluded"
     },
     {
       "key": "usda_fdc",
@@ -299,8 +299,8 @@
         "nutrition",
         "bioactive_compounds"
       ],
-      "access": "CSV ufficiale + API (fonte non italiana, usata solo dove mancano CREA/BDA o per i carotenoidi)",
-      "license_note": "Dominio pubblico USA (CC0)"
+      "access": "official CSV + API (non-Italian source, used only where CREA/BDA are missing or for carotenoids)",
+      "license_note": "US public domain (CC0)"
     },
     {
       "key": "usda_foodkeeper",
@@ -310,8 +310,8 @@
       "topics": [
         "home_storage"
       ],
-      "access": "JSON https://www.fsis.usda.gov/shared/data/EN/foodkeeper.json letto col browser",
-      "license_note": "Dominio pubblico USA"
+      "access": "JSON https://www.fsis.usda.gov/shared/data/EN/foodkeeper.json read with the browser",
+      "license_note": "US public domain"
     },
     {
       "key": "slow_food",
@@ -321,7 +321,7 @@
       "topics": [
         "varieties"
       ],
-      "access": "sitemap XML dei Presìdi e dell'Arca del Gusto",
+      "access": "XML sitemaps of the Presidia and the Ark of Taste",
       "license_note": null
     },
     {
@@ -332,7 +332,7 @@
       "topics": [
         "images"
       ],
-      "access": "API (licenza Unsplash)",
+      "access": "API (Unsplash licence)",
       "license_note": "Unsplash License"
     },
     {
@@ -354,8 +354,8 @@
       "topics": [
         "bioactive_compounds"
       ],
-      "access": "database Access Flav_R03-3.accdb esportato in CSV",
-      "license_note": "Dominio pubblico USA"
+      "access": "Access database Flav_R03-3.accdb exported to CSV",
+      "license_note": "US public domain"
     },
     {
       "key": "phenol_explorer",
@@ -365,8 +365,8 @@
       "topics": [
         "bioactive_compounds"
       ],
-      "access": "composition-data.xlsx (download ufficiale)",
-      "license_note": "Gratuito; uso commerciale solo con permesso degli autori e citazione (Rothwell et al., Database 2013)"
+      "access": "composition-data.xlsx (official download)",
+      "license_note": "Free; commercial use only with the authors' permission and citation (Rothwell et al., Database 2013)"
     },
     {
       "key": "eu_plant_variety_portal",
@@ -376,8 +376,8 @@
       "topics": [
         "varieties"
       ],
-      "access": "ricerca per denominazione dal browser (POST del modulo)",
-      "license_note": "Commissione europea, riuso consentito con citazione"
+      "access": "denomination search from the browser (form POST)",
+      "license_note": "European Commission, reuse allowed with citation"
     },
     {
       "key": "ieo_smartfood_portions",
@@ -387,7 +387,7 @@
       "topics": [
         "reference_portion"
       ],
-      "access": "PDF (copia in data/raw/porzioni/)",
+      "access": "PDF (copy in data/raw/portions/)",
       "license_note": null
     },
     {
@@ -409,7 +409,7 @@
       "topics": [
         "traditional_products"
       ],
-      "access": "tabella xlsx per Regione e categoria",
+      "access": "xlsx table by region and category",
       "license_note": null
     },
     {
@@ -420,7 +420,7 @@
       "topics": [
         "environmental_footprint"
       ],
-      "access": "CSV ufficiale (data.ademe.fr)",
+      "access": "official CSV (data.ademe.fr)",
       "license_note": "Licence Ouverte / Etalab"
     },
     {
@@ -431,7 +431,7 @@
       "topics": [
         "seasonality_europe"
       ],
-      "access": "pagina web letta dal browser",
+      "access": "web page read with the browser",
       "license_note": null
     },
     {
@@ -442,7 +442,7 @@
       "topics": [
         "home_storage"
       ],
-      "access": "PDF (copia in data/raw/ucdavis_storing/)",
+      "access": "PDF (copy in data/raw/ucdavis_storing/)",
       "license_note": null
     },
     {
@@ -464,8 +464,8 @@
       "topics": [
         "seasonality"
       ],
-      "access": "Normattiva (copia in data/raw/national_calendars/)",
-      "license_note": "Testo normativo pubblico"
+      "access": "Normattiva (copy in data/raw/national_calendars/)",
+      "license_note": "Public legal text"
     },
     {
       "key": "provincia_cuneo_funghi",
@@ -475,7 +475,7 @@
       "topics": [
         "seasonality"
       ],
-      "access": "pagina web (copia in data/raw/national_calendars/)",
+      "access": "web page (copy in data/raw/national_calendars/)",
       "license_note": null
     },
     {
@@ -486,8 +486,8 @@
       "topics": [
         "seasonality"
       ],
-      "access": "PDF (copia in data/raw/seasonality_sources/)",
-      "license_note": "Atto pubblico"
+      "access": "PDF (copy in data/raw/seasonality_sources/)",
+      "license_note": "Public act"
     },
     {
       "key": "biblioteca_bertoliana",
@@ -497,7 +497,7 @@
       "topics": [
         "seasonality"
       ],
-      "access": "PDF (copia in data/raw/seasonality_sources/)",
+      "access": "PDF (copy in data/raw/seasonality_sources/)",
       "license_note": null
     },
     {
@@ -508,7 +508,7 @@
       "topics": [
         "seasonality"
       ],
-      "access": "pagina web letta col browser (estratto in data/raw/seasonality_sources/)",
+      "access": "web page read with the browser (extract in data/raw/seasonality_sources/)",
       "license_note": null
     },
     {
@@ -519,7 +519,7 @@
       "topics": [
         "seasonality_europe"
       ],
-      "access": "servizio ArcGIS EEA, strato semplificato in data/raw/eea_biogeo/ (scripts/build_europe_map.py)",
+      "access": "EEA ArcGIS service, simplified layer in data/raw/eea_biogeo/ (scripts/build_europe_map.py)",
       "license_note": "CC BY 4.0"
     },
     {
@@ -530,7 +530,7 @@
       "topics": [
         "nutrition"
       ],
-      "access": "pagina web (report FAO)",
+      "access": "web page (FAO report)",
       "license_note": null
     },
     {
@@ -542,7 +542,7 @@
         "nutrition"
       ],
       "access": "EUR-Lex",
-      "license_note": "Atto pubblico UE"
+      "license_note": "Public EU act"
     },
     {
       "key": "ajpcr_2018_scorzonera_inulin",
@@ -552,7 +552,7 @@
       "topics": [
         "nutrition"
       ],
-      "access": "articolo scientifico (DOI)",
+      "access": "scientific article (DOI)",
       "license_note": null
     },
     {
@@ -563,7 +563,7 @@
       "topics": [
         "nutrition"
       ],
-      "access": "articolo scientifico (DOI)",
+      "access": "scientific article (DOI)",
       "license_note": null
     },
     {
@@ -574,8 +574,162 @@
       "topics": [
         "nutrition"
       ],
-      "access": "PDF ufficiale USDA",
-      "license_note": "Pubblico dominio (governo USA)"
+      "access": "official USDA PDF",
+      "license_note": "Public domain (US government)"
+    },
+    {
+      "key": "usda_sr28",
+      "number": "agg.",
+      "name": "USDA National Nutrient Database for Standard Reference, Release 28 (SR28, 2016) - descrizione delle parti scartate (Ref_desc)",
+      "url": "https://www.ars.usda.gov/ARSUserFiles/80400535/DATA/SR/sr28/dnload/sr28asc.zip",
+      "topics": [
+        "edible_parts"
+      ],
+      "access": "official ASCII file sr28asc.zip, FOOD_DES table (copy in data/raw/usda_sr28/)",
+      "license_note": "US public domain"
+    },
+    {
+      "key": "regione_sicilia_dpi",
+      "number": "agg.",
+      "name": "Regione Siciliana - Disciplinare di produzione integrata, Tecniche agronomiche (Rev. 3, dicembre 2024)",
+      "url": "https://svilupporurale.regione.sicilia.it/storage/2024/12/Rev.3-Tecniche_agronomiche-OSS-GTA-con-Sommario.pdf",
+      "topics": [
+        "agricultural_calendar"
+      ],
+      "access": "official PDF (copy in data/raw/pending_sources/), read by hand",
+      "license_note": "Regional administrative act (L. 633/1941, art. 5)"
+    },
+    {
+      "key": "regione_er_dpi",
+      "number": "agg.",
+      "name": "Regione Emilia-Romagna - Disciplinari di produzione integrata 2024, norme tecniche di coltura",
+      "url": "https://agricoltura.regione.emilia-romagna.it/produzioni-agroalimentari/agricoltura-sostenibile/agricoltura-integrata/Collezione-dpi/dpi_2024",
+      "topics": [
+        "agricultural_calendar"
+      ],
+      "access": "official PDFs per crop (copy in data/raw/pending_sources/), read by hand",
+      "license_note": "Regional administrative act (L. 633/1941, art. 5)"
+    },
+    {
+      "key": "dop_igp_specifications",
+      "number": "agg.",
+      "name": "Disciplinari di produzione DOP/IGP (registro UE eAmbrosia) - epoche di raccolta per territorio",
+      "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+      "topics": [
+        "agricultural_calendar"
+      ],
+      "access": "PDFs of the specifications from the eAmbrosia public API (copy in data/raw/pending_sources/gi/), read by hand",
+      "license_note": "Official EU acts"
+    },
+    {
+      "key": "usda_fas_ipad",
+      "number": "agg.",
+      "name": "USDA Foreign Agricultural Service (IPAD) - Calendario colturale dell'Unione europea (edizione 2026-09)",
+      "url": "https://www.fas.usda.gov/data/production/e4",
+      "topics": [
+        "agricultural_calendar"
+      ],
+      "access": "grafico PNG del calendario colturale UE, letto a mano sulla griglia mensile",
+      "license_note": "Dominio pubblico USA"
+    },
+    {
+      "key": "usda_fas_gain",
+      "number": "agg.",
+      "name": "USDA Foreign Agricultural Service - GAIN Report IT1730, Italian Rice Overview 2017",
+      "url": "https://apps.fas.usda.gov/newgainapi/api/report/downloadreportbyfilename?filename=Italian+Rice+Overview+2017_Rome_Italy_6-1-2017.pdf",
+      "topics": [
+        "agricultural_calendar"
+      ],
+      "access": "PDF del rapporto",
+      "license_note": "Dominio pubblico USA"
+    },
+    {
+      "key": "fao_rice_conference",
+      "number": "agg.",
+      "name": "FAO Rice Conference (2004) - Ferrero e Nguyen, The sustainable development of rice-based production systems in Europe",
+      "url": "https://www.fao.org/4/y5682e/y5682e0g.htm",
+      "topics": [
+        "agricultural_calendar"
+      ],
+      "access": "pagina web; usata solo come confronto (conflitto rice_harvest_italy)",
+      "license_note": null
+    },
+    {
+      "key": "eu_commission_fv_calendar",
+      "number": "agg.",
+      "name": "Commissione europea, DG Agricoltura - Fruit and vegetables calendar (zone mediterranea, temperata, oceanica)",
+      "url": "https://agriculture.ec.europa.eu/farming/crops/fruit-and-vegetables/calendar_en",
+      "topics": [
+        "seasonality_europe"
+      ],
+      "access": "pagina web letta dal browser; usata solo come controllo delle zone EUFIC",
+      "license_note": "Commissione europea, riuso consentito con citazione"
+    },
+    {
+      "key": "istat_coltivazioni",
+      "number": "agg.",
+      "name": "ISTAT - Coltivazioni: superfici e produzione, dati regionali (dataflow 101_1015_DF_DCSP_COLTIVAZIONI_1)",
+      "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,Z1000AGR,1.0/AGR_CRP/DCSP_COLTIVAZIONI",
+      "topics": [
+        "production_italy"
+      ],
+      "access": "API SDMX ISTAT, export CSV in data/raw/istat_coltivazioni",
+      "license_note": "ISTAT, Creative Commons BY 4.0"
+    },
+    {
+      "key": "efsa_crop_phenology",
+      "number": "agg.",
+      "name": "EFSA/WUR - Curated crop phenology observations (BBCH), Zenodo 17658924, v2025-06-16 senza PEP725",
+      "url": "https://zenodo.org/records/17658924",
+      "topics": [
+        "agricultural_calendar"
+      ],
+      "access": "database SQLite scaricato dall'utente in data/raw/efsa_bbch_zenodo; usate le osservazioni italiane C2D2",
+      "license_note": "C2D2: CC BY-SA 4.0"
+    },
+    {
+      "key": "jrc_agri4cast_crop_calendars",
+      "number": "agg.",
+      "name": "JRC AGRI4CAST - Crop calendars EU28 (riso; frumento invernale tenero e duro)",
+      "url": "https://agri4cast.jrc.ec.europa.eu/DataPortal/",
+      "topics": [
+        "agricultural_calendar"
+      ],
+      "access": "PDF scaricati dall'utente con EU Login in data/raw/eu_jrc_agri4cast/crop_calendars; usati solo come controllo",
+      "license_note": "Copyright EC-JRC-IES"
+    },
+    {
+      "key": "jrc_agri4cast_crop_stats",
+      "number": "agg.",
+      "name": "JRC AGRI4CAST - Statistiche colturali regionali armonizzate EU27 (2025)",
+      "url": "https://agri4cast.jrc.ec.europa.eu/DataPortal/",
+      "topics": [
+        "production_italy"
+      ],
+      "access": "CSV scaricato dall'utente con EU Login in data/raw/eu_jrc_agri4cast/crop_stats_2025; usato solo come controllo",
+      "license_note": "Commissione europea, JRC"
+    },
+    {
+      "key": "verbraucherzentrale_saisonkalender",
+      "number": "agg.",
+      "name": "Verbraucherzentralen (Germania) - Saisonkalender Obst und Gemüse, 6a edizione novembre 2022 (consulenza IGZ e Università di Bonn)",
+      "url": "https://www.verbraucherzentrale.de/wissen/lebensmittel/gesund-ernaehren/saisonkalender-obst-und-gemuese-frisch-und-saisonal-einkaufen-17229",
+      "topics": [
+        "seasonality_europe"
+      ],
+      "access": "PDF vettoriale letto casella per casella (copia in data/raw/national_calendars/germany_vz)",
+      "license_note": "© Verbraucherzentrale NRW; usati solo i mesi"
+    },
+    {
+      "key": "interfel_calendrier",
+      "number": "agg.",
+      "name": "Interfel (Francia) - Les fruits et légumes frais, calendario delle stagioni nelle schede prodotto",
+      "url": "https://www.lesfruitsetlegumesfrais.com/fruits-legumes/",
+      "topics": [
+        "seasonality_europe"
+      ],
+      "access": "schede prodotto lette dal sito (copia in data/raw/national_calendars/france_interfel)",
+      "license_note": "© Interfel; usati solo i mesi"
     }
   ]
 }

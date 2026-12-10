@@ -101,7 +101,7 @@ def main():
             if iid not in db or not t.get("hb"):
                 continue
             cl = db[iid]["nutrition_and_sustainability"]["nutrition_claims_eu"]
-            if not cl:          # nessun valore nutrizionale (es. alimenti senza scheda CREA/BDA/USDA)
+            if not cl:          # no nutrition values (e.g. products without a CREA/BDA/USDA record)
                 continue
             it_new, en_new = rebuild(t["hb"][0], cl["it"], "it"), rebuild(t["hb"][1], cl["en"], "en")
             if (it_new, en_new) != tuple(t["hb"]):

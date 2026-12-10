@@ -86,7 +86,7 @@ def states(score, hints, n_sources):
 
 
 def italy_votes(src, wwf, gp, altro, eufic_it):
-    """Restituisce (voti[12], hint[12], fonti usate)."""
+    """Returns (votes[12], hints[12], sources used)."""
     votes = [0.0] * 12; hints = [None] * 12; used = []
     if src.get("wwf_row") and src["wwf_row"] in wwf:
         used.append("WWF")
@@ -120,7 +120,7 @@ def resolve_edges(votes, hints, n):
     h2 = []
     for m in range(12):
         h = hints[m]
-        if h == "edge":   # WWF "primizie/tardive": decide dalla posizione rispetto al periodo pieno
+        if h == "edge":   # WWF "primizie/tardive": decided by the position relative to the full season
             nxt = score[(m + 1) % 12] >= 0.5
             prv = score[(m - 1) % 12] >= 0.5
             h = "early" if nxt and not prv else ("late" if prv and not nxt else None)
@@ -135,7 +135,7 @@ def eufic_country_table(keys, eufic):
         tgt = stored if "(stored)" in k else fresh
         for month, country in eufic[cat][k]:
             c, mo = country.strip(), month.strip().capitalize()
-            if mo not in MONTHS_EN:          # valori anomali nei dati EUFIC (es. refusi): ignorati
+            if mo not in MONTHS_EN:          # anomalous values in the EUFIC data (e.g. typos): ignored
                 continue
             tgt.setdefault(c, [False] * 12)[MONTHS_EN.index(mo)] = True
     return fresh, stored
@@ -219,7 +219,7 @@ def main():
                     "it": "Fonti: " + ", ".join(dict.fromkeys(used_all)) + ". Se le fonti non sono d'accordo, si usa il dato su cui concorda il maggior numero di fonti (vedi la spiegazione «Stati della stagionalità»).",
                     "en": "Sources: " + ", ".join(dict.fromkeys(used_all)) + ". If the sources disagree, the value most sources agree on is used (see the explanation “Seasonality states”)."}
                 enriched.append("seasonality.derivation_notes")
-            # ---------------- calendario agronomico ODC
+            # ---------------- ODC agronomic calendar
             if odc_row:
                 prm = odc["params_transcribed"][odc_row]
                 for a in ("nord", "centro", "sud_isole"):
@@ -255,7 +255,7 @@ def main():
                     ra = odc["areas"][a][odc_row]
                     if (ra["sun_exposure"], ra["lunar_phase"]) != (rn["sun_exposure"], rn["lunar_phase"]):
                         dc["notes"] += f" ODC {a}: esposizione {ra['sun_exposure']}, luna {ra['lunar_phase']}."
-                for f in ("fonti_locali/odc-tabella-nord.pdf", "fonti_locali/odc-tabella-centro.pdf", "fonti_locali/odc-tabella-sud.pdf"):
+                for f in ("local_sources/odc-tabella-nord.pdf", "local_sources/odc-tabella-centro.pdf", "local_sources/odc-tabella-sud.pdf"):
                     if f not in it["sources_by_topic"]["local_files_used"]:
                         it["sources_by_topic"]["local_files_used"].append(f)
                 stats["odc"] += 1

@@ -1,5 +1,5 @@
 {
- "_doc": "Classificazione visiva delle foto rimaste dopo la revisione dell'utente (2026-11-05). view_type: full_frame (il prodotto riempie l'inquadratura; sarà la principale), isolated_background (sfondo bianco o colorato), plant_in_field (pianta), botanical_plate (tavola botanica), cut_section (tagliato), other (natura morta, mercato, mano...). flags: dish = piatto o ciotola (da sostituire), wrong_item = soggetto sbagliato. variety = varietà o forma particolare ritratta.",
+ "_doc": "Visual classification of the photos left after the owner's review (2026-11-05). view_type: full_frame (the product fills the frame; it will be the main one), isolated_background (white or coloured background), plant_in_field (plant), botanical_plate (botanical plate), cut_section (cut), other (still life, market, hand...). flags: dish = plate or bowl (to be replaced), wrong_item = wrong subject. variety = particular variety or form shown.",
  "view_types": {
   "aglio_garlic_01.jpg": "isolated_background",
   "aglio_garlic_03.jpg": "isolated_background",

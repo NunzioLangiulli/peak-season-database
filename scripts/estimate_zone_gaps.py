@@ -29,7 +29,7 @@ NEIGHBOURS = {
     "mediterranean": ["italy:sud_isole", "continental"],
 }
 ITALY = {"nord": ["continental", "mountain", "pannonian"], "centro": ["mediterranean", "continental"], "sud_isole": ["mediterranean"]}
-REAL = {"eufic_map", "austria_gesundheitsportal"}          # zones with real (not derived) data
+REAL = {"eufic_map", "austria_gesundheitsportal", "verbraucherzentrale_saisonkalender", "interfel_calendrier", "eu_commission_fv_calendar"}          # zones with real (not derived) data
 EXOTIC = set(EXOTIC_IF_NO_LOCAL) | {"cocco_coconut"}
 
 

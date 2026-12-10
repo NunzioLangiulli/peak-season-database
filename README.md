@@ -185,7 +185,7 @@ Manual edits (texts, photos, icons, links) go through the **Admin Studio** ([`ad
 
 ### What is not included
 
-To respect licences and keep the repository light, the following are not published: raw data downloaded from the sources (`data/raw/`), the original source PDFs and logos (`fonti_locali/`), high-resolution photos and the initial draft. The database still contains every extracted value and the references needed to find it again.
+To respect licences and keep the repository light, the following are not published: raw data downloaded from the sources (`data/raw/`), the original source PDFs and logos (`local_sources/`), high-resolution photos and the initial draft. The database still contains every extracted value and the references needed to find it again.
 
 ## 7. Using the database
 
@@ -208,7 +208,7 @@ db = load_json("data/database.json")
 
 ### Versioning
 
-`metadata.version` is the GitHub release tag of this repository (current release: **v1.2.3**, `metadata.generated` = release date). It follows semantic versioning:
+`metadata.version` is the GitHub release tag of this repository (current release: **v1.3.0**, `metadata.generated` = release date). It follows semantic versioning:
 - **patch** (1.1.x): fixes to texts or data;
 - **minor** (1.x.0): new fields or new content;
 - **major** (x.0.0): breaking changes to the format.

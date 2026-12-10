@@ -58,7 +58,7 @@ def get_bytes(url):
     return r.content
 
 
-# ------------------------------------------------------------------ fonti
+# ------------------------------------------------------------------ sources
 def commons_info(titles):
     r = SESSION.get("https://commons.wikimedia.org/w/api.php", params={
         "action": "query", "titles": "|".join(titles), "prop": "imageinfo", "iiprop": "url|size|extmetadata|mime",
@@ -166,7 +166,7 @@ def main():
             continue
         en, sci, cat = it["names"]["en"].split("(")[0].strip(), it["botany"]["scientific_name"].split("/")[0].strip(), it["category"]
         kind = {"frutta": "fruit", "verdura": "vegetable", "erbe_spezie": "herb", "funghi": "mushroom", "cereali": "grain"}[cat]
-        plan = []   # (fonte, funzione, vista)
+        plan = []   # (source, function, view)
         if "unsplash" not in st["done"]:
             plan.append(("unsplash", lambda: unsplash(f"{en} {kind}"), "whole_raw"))
         if "pixabay" not in st["done"]:

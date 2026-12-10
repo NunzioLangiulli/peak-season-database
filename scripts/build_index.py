@@ -177,7 +177,7 @@ def main():
             return cond
 
         src = collections.OrderedDict()
-        # --- composizione
+        # --- composition
         if c.get("crea"):
             ok = chk(c["crea"] in crea, f"codice CREA {c['crea']} inesistente")
             src["crea"] = {"code": c["crea"], "name": crea.get(c["crea"]), "match": c.get("crea_q", "exact"),
@@ -202,8 +202,8 @@ def main():
         else:
             src["uc_davis"] = None
         src["usda_hb66"] = {"url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-                            "note": "voce da individuare nel PDF al Passo 1.3"}
-        # --- stagionalita / agronomia (fonti locali)
+                            "note": "entry to be found in the PDF at Step 1.3"}
+        # --- seasonality / agronomy (local sources)
         src["odc_pdf_row"] = c.get("odc_row") if c.get("odc_row") and chk(c["odc_row"] in odc_rows, f"riga ODC '{c['odc_row']}' assente") else None
         src["wwf_row"] = c.get("wwf") if c.get("wwf") and chk(c["wwf"] in wwf_rows, f"riga WWF '{c['wwf']}' assente") else None
         src["greenpeace_name"] = c.get("gp") if c.get("gp") and chk(c["gp"] in gp_names, f"voce Greenpeace '{c['gp']}' assente") else None
@@ -230,7 +230,7 @@ def main():
         ek = [k for k in c.get("eufic", []) if chk(k in eufic_keys, f"chiave EUFIC '{k}' assente")]
         src["eufic_keys"] = ek
         src["eufic_countries"] = sorted({e[1].strip() for k in ek for e in eufic[eufic_keys[k]][k]})
-        # --- botanica
+        # --- botany
         bot = {"scientific_name_draft": sci}
         bot["eppo"] = eppo_lookup(sci, c.get("eppo"))
         if category == "funghi":

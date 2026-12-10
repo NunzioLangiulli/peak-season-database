@@ -18,7 +18,7 @@
         "WWF",
         "Altroconsumo"
       ],
-      "reason": "nessuna scheda di composizione in CREA né BDA-IEO"
+      "reason": "no composition record in CREA or BDA-IEO"
     },
     {
       "it": "Broccolo romanesco",
@@ -26,14 +26,14 @@
         "WWF",
         "EUFIC (romanesco, senza dati Italia)"
       ],
-      "reason": "nessuna voce CREA/BDA specifica"
+      "reason": "no specific CREA/BDA entry"
     },
     {
       "it": "Cocco",
       "sources": [
         "Altroconsumo"
       ],
-      "reason": "una sola fonte stagionale"
+      "reason": "only one seasonality source"
     },
     {
       "it": "Rabarbaro",
@@ -42,7 +42,7 @@
         "EUFIC",
         "ODC (pagina web)"
       ],
-      "reason": "nessuna scheda di composizione in CREA né BDA-IEO"
+      "reason": "no composition record in CREA or BDA-IEO"
     },
     {
       "it": "Pak choi / Cavolo cinese",
@@ -51,7 +51,7 @@
         "EUFIC",
         "UC Davis"
       ],
-      "reason": "nessuna scheda di composizione in CREA né BDA-IEO"
+      "reason": "no composition record in CREA or BDA-IEO"
     },
     {
       "it": "Patata dolce",
@@ -60,7 +60,7 @@
         "EUFIC",
         "UC Davis"
       ],
-      "reason": "nessuna scheda di composizione in CREA né BDA-IEO"
+      "reason": "no composition record in CREA or BDA-IEO"
     },
     {
       "it": "Puntarelle / Catalogna",
@@ -68,7 +68,7 @@
         "EUFIC",
         "ODC (pagina web)"
       ],
-      "reason": "nessuna voce CREA/BDA specifica (solo 'cicoria di campo')"
+      "reason": "no specific CREA/BDA entry (only 'cicoria di campo')"
     },
     {
       "it": "Finferli (gallinacci)",
@@ -76,7 +76,7 @@
         "EUFIC",
         "BDA-IEO"
       ],
-      "reason": "una sola fonte stagionale/conservazione"
+      "reason": "only one seasonality/storage source"
     },
     {
       "it": "Olive",
@@ -85,7 +85,7 @@
         "UC Davis",
         "CREA"
       ],
-      "reason": "non si consumano fresche (solo trasformate)"
+      "reason": "not eaten fresh (processed only)"
     },
     {
       "it": "Sambuco, uva spina, ribes nero, mirtillo rosso",
@@ -93,7 +93,7 @@
         "BioSuisse",
         "EUFIC"
       ],
-      "reason": "nessuna scheda di composizione CREA; calendario solo svizzero/europeo"
+      "reason": "no CREA composition record; Swiss/European calendar only"
     }
   ],
   "items": [
@@ -165,7 +165,7 @@
         },
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": "Aglio",
         "wwf_row": "Aglio",
@@ -288,7 +288,7 @@
         },
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": "Asparagi",
         "wwf_row": "Asparago",
@@ -416,7 +416,7 @@
         },
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": "Carciofi",
         "wwf_row": "Carciofo",
@@ -531,7 +531,7 @@
         },
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": "Carote",
         "wwf_row": "Carota",
@@ -653,7 +653,7 @@
         "uc_davis": null,
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": "Barbabietole",
         "wwf_row": "Barbabietola",
@@ -778,7 +778,7 @@
         "uc_davis": null,
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": "Biete da coste",
         "wwf_row": "Bietolacosta",
@@ -889,7 +889,7 @@
         "uc_davis": null,
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": "Biete da taglio",
         "wwf_row": null,
@@ -988,7 +988,7 @@
         "uc_davis": null,
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": "Cardi",
         "wwf_row": null,
@@ -1084,7 +1084,7 @@
         },
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": "Cavoletti Bruxelles",
         "wwf_row": "Broccoletti di Bruxelles",
@@ -1201,7 +1201,7 @@
         },
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": "Cavolfiori",
         "wwf_row": "Cavolo",
@@ -1333,7 +1333,7 @@
         },
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": "Cavolo broccolo",
         "wwf_row": null,
@@ -1457,7 +1457,7 @@
         },
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": "Cavolo cappuccio",
         "wwf_row": "Cavolo Cappuccio",
@@ -1559,7 +1559,7 @@
         "uc_davis": null,
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": "Cavolo nero",
         "wwf_row": "Cavolo Nero",
@@ -1651,7 +1651,7 @@
         "uc_davis": null,
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": "Cavolo rapa",
         "wwf_row": null,
@@ -1747,7 +1747,7 @@
         "uc_davis": null,
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": "Cavolo verza",
         "wwf_row": "Cavolo Verza",
@@ -1852,7 +1852,7 @@
         "uc_davis": null,
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": "Ceci",
         "wwf_row": null,
@@ -1944,7 +1944,7 @@
         },
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": "Cetrioli",
         "wwf_row": "Cetriolo",
@@ -2072,7 +2072,7 @@
         "uc_davis": null,
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": "Cicorie da taglio",
         "wwf_row": null,
@@ -2162,7 +2162,7 @@
         "uc_davis": null,
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": "Cime di rapa",
         "wwf_row": "Cima di rapa",
@@ -2258,7 +2258,7 @@
         },
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": "Cipolle estive",
         "wwf_row": null,
@@ -2386,7 +2386,7 @@
         },
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": "Cipolle invernali",
         "wwf_row": null,
@@ -2493,7 +2493,7 @@
         "uc_davis": null,
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": "Fagioli",
         "wwf_row": null,
@@ -2607,7 +2607,7 @@
         },
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": "Fagiolini",
         "wwf_row": "Fagiolino",
@@ -2725,7 +2725,7 @@
         "uc_davis": null,
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": "Fave",
         "wwf_row": "Fava",
@@ -2833,7 +2833,7 @@
         "uc_davis": null,
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": "Finocchi",
         "wwf_row": "Finocchio",
@@ -2950,7 +2950,7 @@
         },
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": "Lattuga da cespo",
         "wwf_row": "Insalata",
@@ -3078,7 +3078,7 @@
         },
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": "Lattuga da taglio",
         "wwf_row": "Insalata",
@@ -3182,7 +3182,7 @@
         "uc_davis": null,
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": "Lenticchie",
         "wwf_row": null,
@@ -3277,7 +3277,7 @@
         },
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": "Melanzane",
         "wwf_row": "Melanzana",
@@ -3378,7 +3378,7 @@
         "uc_davis": null,
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": "Pastinaca",
         "wwf_row": null,
@@ -3489,7 +3489,7 @@
         },
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": "Patate",
         "wwf_row": "Patata",
@@ -3617,7 +3617,7 @@
         },
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": "Peperoni dolci",
         "wwf_row": "Peperone",
@@ -3746,7 +3746,7 @@
         },
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": "Piselli",
         "wwf_row": "Piselli",
@@ -3872,7 +3872,7 @@
         },
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": "Pomodori",
         "wwf_row": "Pomodoro",
@@ -3996,7 +3996,7 @@
         "uc_davis": null,
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": "Porri",
         "wwf_row": "Porro",
@@ -4127,7 +4127,7 @@
         },
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": "Radicchio",
         "wwf_row": null,
@@ -4230,7 +4230,7 @@
         "uc_davis": null,
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": "Rape",
         "wwf_row": null,
@@ -4350,7 +4350,7 @@
         },
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": "Rapanelli",
         "wwf_row": "Ravanello",
@@ -4460,7 +4460,7 @@
         "uc_davis": null,
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": "Rucola",
         "wwf_row": null,
@@ -4560,7 +4560,7 @@
         "uc_davis": null,
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": "Scalogno",
         "wwf_row": null,
@@ -4663,7 +4663,7 @@
         },
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": "Sedano",
         "wwf_row": "Sedano",
@@ -4787,7 +4787,7 @@
         },
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": "Spinaci",
         "wwf_row": "Spinacio",
@@ -4887,12 +4887,12 @@
       },
       "sources": {
         "crea": null,
-        "crea_note": "CREA ha solo 006596 'Topinambur, cotto, bollito' (non crudo)",
+        "crea_note": "CREA has only 006596 'Topinambur, cotto, bollito' (not raw)",
         "bda_ieo": null,
         "uc_davis": null,
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": "Topinambur",
         "wwf_row": "Topinambur",
@@ -4999,7 +4999,7 @@
         "uc_davis": null,
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": "Valerianella",
         "wwf_row": null,
@@ -5109,7 +5109,7 @@
         },
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": "Zucca",
         "wwf_row": "Zucca",
@@ -5244,7 +5244,7 @@
         },
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": "Zucchina",
         "wwf_row": "Zucchina",
@@ -5349,7 +5349,7 @@
       },
       "sources": {
         "crea": null,
-        "crea_note": "CREA ha solo 008500 'Arachidi, tostate'",
+        "crea_note": "CREA has only 008500 'Arachidi, tostate'",
         "bda_ieo": {
           "code": "501",
           "name": "ARACHIDI, fresche",
@@ -5367,7 +5367,7 @@
         "uc_davis": null,
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": "Arachidi",
         "wwf_row": null,
@@ -5463,7 +5463,7 @@
         },
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": "Angurie",
         "wwf_row": "Anguria",
@@ -5582,7 +5582,7 @@
         },
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": "Meloni",
         "wwf_row": "Melone",
@@ -5700,7 +5700,7 @@
         },
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": null,
         "wwf_row": "Albicocca",
@@ -5820,7 +5820,7 @@
         },
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": null,
         "wwf_row": "Arancia",
@@ -5937,7 +5937,7 @@
         },
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": null,
         "wwf_row": "Cachi",
@@ -6042,7 +6042,7 @@
         },
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": null,
         "wwf_row": "Castagna",
@@ -6140,7 +6140,7 @@
         },
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": null,
         "wwf_row": "Ciliegia",
@@ -6265,7 +6265,7 @@
         },
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": null,
         "wwf_row": "Clementine",
@@ -6366,7 +6366,7 @@
         },
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": null,
         "wwf_row": "Fico",
@@ -6476,7 +6476,7 @@
         },
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": null,
         "wwf_row": "Fragole",
@@ -6602,7 +6602,7 @@
         },
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": null,
         "wwf_row": "Kiwi",
@@ -6714,7 +6714,7 @@
         },
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": null,
         "wwf_row": "Lampone",
@@ -6835,7 +6835,7 @@
         },
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": null,
         "wwf_row": "Limone",
@@ -6945,7 +6945,7 @@
         },
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": null,
         "wwf_row": "Mandarino",
@@ -7053,7 +7053,7 @@
         },
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": null,
         "wwf_row": "Mela",
@@ -7186,7 +7186,7 @@
         },
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": null,
         "wwf_row": "Melograno",
@@ -7298,7 +7298,7 @@
         },
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": null,
         "wwf_row": "Mirtillo",
@@ -7408,7 +7408,7 @@
         },
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": null,
         "wwf_row": "Mora",
@@ -7524,7 +7524,7 @@
         },
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": null,
         "wwf_row": "Pera",
@@ -7651,7 +7651,7 @@
         },
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": null,
         "wwf_row": "Pesca",
@@ -7772,7 +7772,7 @@
         },
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": null,
         "wwf_row": "Susina",
@@ -7896,7 +7896,7 @@
         },
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": null,
         "wwf_row": "Uva",
@@ -8008,7 +8008,7 @@
         },
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": null,
         "wwf_row": null,
@@ -8107,7 +8107,7 @@
         },
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": null,
         "wwf_row": "Mango",
@@ -8208,7 +8208,7 @@
         },
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": null,
         "wwf_row": null,
@@ -8309,7 +8309,7 @@
         },
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": "Basilico",
         "wwf_row": null,
@@ -8406,7 +8406,7 @@
         },
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": "Peperoncini piccanti",
         "wwf_row": null,
@@ -8511,7 +8511,7 @@
         },
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": "Prezzemolo",
         "wwf_row": null,
@@ -8606,7 +8606,7 @@
         },
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": null,
         "wwf_row": null,
@@ -8697,7 +8697,7 @@
         },
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": null,
         "wwf_row": null,
@@ -8788,7 +8788,7 @@
         },
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": null,
         "wwf_row": null,
@@ -8874,7 +8874,7 @@
         },
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": null,
         "wwf_row": null,
@@ -8963,7 +8963,7 @@
         },
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": null,
         "wwf_row": null,
@@ -9048,7 +9048,7 @@
         "uc_davis": null,
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": null,
         "wwf_row": null,
@@ -9145,7 +9145,7 @@
         },
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": null,
         "wwf_row": null,
@@ -9241,7 +9241,7 @@
         "uc_davis": null,
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": null,
         "wwf_row": null,
@@ -9319,7 +9319,7 @@
       },
       "sources": {
         "crea": null,
-        "crea_note": "CREA ha solo 'Mais, dolce, in scatola, sgocciolato' (000070), non usato: prodotto salato e trattato; nutrizione da BDA-IEO 50086 'MAIS DOLCE, crudo'",
+        "crea_note": "CREA has only 'Mais, dolce, in scatola, sgocciolato' (000070), not used: salted, processed product; nutrition from BDA-IEO 50086 'MAIS DOLCE, crudo'",
         "bda_ieo": {
           "code": "50086",
           "name": "MAIS DOLCE, crudo",
@@ -9342,7 +9342,7 @@
         },
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": "Mais",
         "wwf_row": null,
@@ -9453,7 +9453,7 @@
         "uc_davis": null,
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": null,
         "wwf_row": null,
@@ -9543,7 +9543,7 @@
         "uc_davis": null,
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": null,
         "wwf_row": null,
@@ -9631,7 +9631,7 @@
         "uc_davis": null,
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": null,
         "wwf_row": null,
@@ -9716,7 +9716,7 @@
         "uc_davis": null,
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": null,
         "wwf_row": null,
@@ -9785,7 +9785,7 @@
           "match": "approx",
           "url": "https://www.alimentinutrizione.it/tabelle-nutrizionali/003030"
         },
-        "crea_note": "CREA ha 'Fiocchi d'avena', non la granella",
+        "crea_note": "CREA has 'Fiocchi d'avena', not the grain",
         "bda_ieo": {
           "code": "600009",
           "name": "AVENA, cruda",
@@ -9803,7 +9803,7 @@
         "uc_davis": null,
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": null,
         "wwf_row": null,
@@ -9890,7 +9890,7 @@
         "uc_davis": null,
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": null,
         "wwf_row": null,
@@ -9978,7 +9978,7 @@
         },
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": null,
         "wwf_row": "Cavolo Rosso",
@@ -10088,7 +10088,7 @@
         "uc_davis": null,
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": null,
         "wwf_row": null,
@@ -10206,7 +10206,7 @@
         },
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": null,
         "wwf_row": null,
@@ -10303,7 +10303,7 @@
         "uc_davis": null,
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": null,
         "wwf_row": null,
@@ -10408,7 +10408,7 @@
         "uc_davis": null,
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": null,
         "wwf_row": null,
@@ -10509,7 +10509,7 @@
         },
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": null,
         "wwf_row": "Nespole",
@@ -10608,7 +10608,7 @@
         },
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": null,
         "wwf_row": "Pompelmo",
@@ -10714,7 +10714,7 @@
         },
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": null,
         "wwf_row": null,
@@ -10825,7 +10825,7 @@
         },
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": null,
         "wwf_row": null,
@@ -10915,7 +10915,7 @@
         },
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": null,
         "wwf_row": null,
@@ -11027,7 +11027,7 @@
         },
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": null,
         "wwf_row": null,
@@ -11124,7 +11124,7 @@
         },
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": null,
         "wwf_row": "Litchi",
@@ -11213,7 +11213,7 @@
         },
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": null,
         "wwf_row": "Lime",
@@ -11305,7 +11305,7 @@
         },
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": null,
         "wwf_row": null,
@@ -11407,7 +11407,7 @@
         },
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": null,
         "wwf_row": null,
@@ -11508,7 +11508,7 @@
         },
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": null,
         "wwf_row": null,
@@ -11598,7 +11598,7 @@
         "uc_davis": null,
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": null,
         "wwf_row": null,
@@ -11689,7 +11689,7 @@
         "uc_davis": null,
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": null,
         "wwf_row": null,
@@ -11762,7 +11762,7 @@
         "uc_davis": null,
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": null,
         "wwf_row": null,
@@ -11855,7 +11855,7 @@
         "uc_davis": null,
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": null,
         "wwf_row": null,
@@ -11967,7 +11967,7 @@
         "uc_davis": null,
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": null,
         "wwf_row": null,
@@ -12058,7 +12058,7 @@
         "uc_davis": null,
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": null,
         "wwf_row": null,
@@ -12144,7 +12144,7 @@
         "uc_davis": null,
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": null,
         "wwf_row": null,
@@ -12236,7 +12236,7 @@
         "uc_davis": null,
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": null,
         "wwf_row": null,
@@ -12321,7 +12321,7 @@
         "uc_davis": null,
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": null,
         "wwf_row": null,
@@ -12411,7 +12411,7 @@
         },
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": null,
         "wwf_row": null,
@@ -12493,7 +12493,7 @@
         "uc_davis": null,
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": null,
         "wwf_row": null,
@@ -12578,7 +12578,7 @@
         "uc_davis": null,
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": null,
         "wwf_row": null,
@@ -12674,7 +12674,7 @@
         "uc_davis": null,
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": null,
         "wwf_row": null,
@@ -12761,7 +12761,7 @@
         "uc_davis": null,
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": null,
         "wwf_row": null,
@@ -12853,7 +12853,7 @@
         "uc_davis": null,
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": null,
         "wwf_row": null,
@@ -12931,7 +12931,7 @@
         "uc_davis": null,
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": null,
         "wwf_row": null,
@@ -13022,7 +13022,7 @@
         "uc_davis": null,
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": null,
         "wwf_row": null,
@@ -13100,7 +13100,7 @@
         "uc_davis": null,
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": null,
         "wwf_row": null,
@@ -13191,7 +13191,7 @@
         "uc_davis": null,
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": null,
         "wwf_row": null,
@@ -13285,7 +13285,7 @@
         "uc_davis": null,
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": null,
         "wwf_row": null,
@@ -13374,7 +13374,7 @@
         },
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": null,
         "wwf_row": null,
@@ -13483,7 +13483,7 @@
         },
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": null,
         "wwf_row": null,
@@ -13561,7 +13561,7 @@
         "uc_davis": null,
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": null,
         "wwf_row": null,
@@ -13659,7 +13659,7 @@
         "uc_davis": null,
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": null,
         "wwf_row": null,
@@ -13743,7 +13743,7 @@
         },
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": null,
         "wwf_row": null,
@@ -13823,7 +13823,7 @@
         "uc_davis": null,
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": null,
         "wwf_row": "Broccolo Romanesco",
@@ -13912,7 +13912,7 @@
         "uc_davis": null,
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": null,
         "wwf_row": null,
@@ -14004,7 +14004,7 @@
         "uc_davis": null,
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": null,
         "wwf_row": null,
@@ -14075,7 +14075,7 @@
         "uc_davis": null,
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": null,
         "wwf_row": null,
@@ -14158,7 +14158,7 @@
         },
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": null,
         "wwf_row": null,
@@ -14223,7 +14223,7 @@
         "uc_davis": null,
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": null,
         "wwf_row": null,
@@ -14302,7 +14302,7 @@
         "uc_davis": null,
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": null,
         "wwf_row": "Alchechengi",
@@ -14391,7 +14391,7 @@
         "uc_davis": null,
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": null,
         "wwf_row": null,
@@ -14480,7 +14480,7 @@
         "uc_davis": null,
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": null,
         "wwf_row": null,
@@ -14567,7 +14567,7 @@
         },
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": null,
         "wwf_row": null,
@@ -14641,7 +14641,7 @@
         "uc_davis": null,
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": null,
         "wwf_row": null,
@@ -14718,7 +14718,7 @@
         "uc_davis": null,
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": null,
         "wwf_row": null,
@@ -14806,7 +14806,7 @@
         "uc_davis": null,
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": null,
         "wwf_row": null,
@@ -14893,7 +14893,7 @@
         "uc_davis": null,
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": null,
         "wwf_row": null,
@@ -14962,7 +14962,7 @@
         "uc_davis": null,
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": null,
         "wwf_row": null,
@@ -15035,7 +15035,7 @@
         "uc_davis": null,
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": null,
         "wwf_row": null,
@@ -15091,7 +15091,7 @@
         "uc_davis": null,
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": null,
         "wwf_row": null,
@@ -15163,7 +15163,7 @@
         "uc_davis": null,
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": null,
         "wwf_row": null,
@@ -15231,7 +15231,7 @@
         "uc_davis": null,
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": null,
         "wwf_row": null,
@@ -15297,7 +15297,7 @@
         "uc_davis": null,
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": null,
         "wwf_row": null,
@@ -15388,7 +15388,7 @@
         },
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": null,
         "wwf_row": null,
@@ -15476,7 +15476,7 @@
         "uc_davis": null,
         "usda_hb66": {
           "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
-          "note": "voce da individuare nel PDF al Passo 1.3"
+          "note": "entry to be found in the PDF at Step 1.3"
         },
         "odc_pdf_row": null,
         "wwf_row": null,

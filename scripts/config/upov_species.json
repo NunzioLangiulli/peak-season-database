@@ -1,5 +1,5 @@
 {
- "_doc": "Codice di specie UPOV (UPOV code) usato dal Catalogo comune UE / EU Plant Variety Portal (lista 'UPOV species' del portale, letta il 2026-11-05). register: VEG = specie ortive (Dir. 2002/55/CE), AGR = specie agricole (Dir. 2002/53/CE), FRU = specie da frutto (Dir. 2008/90/CE). null = specie non regolamentata nel catalogo UE (erbe aromatiche, funghi, frutti tropicali, vite, ecc.). 'approx' = gruppo/specie piu' vicina.",
+ "_doc": "UPOV species code used by the EU Common Catalogue / EU Plant Variety Portal (the portal's 'UPOV species' list, read on 2026-11-05). register: VEG = vegetable species (Dir. 2002/55/EC), AGR = agricultural species (Dir. 2002/53/EC), FRU = fruit species (Dir. 2008/90/EC). null = species not regulated in the EU catalogue (herbs, mushrooms, tropical fruit, grapevine, etc.). 'approx' = nearest group/species.",
  "items": {
   "aglio_garlic": [
    "ALLIU_SAT",

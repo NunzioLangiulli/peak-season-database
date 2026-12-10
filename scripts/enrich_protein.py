@@ -1,6 +1,6 @@
 """Protein reference for Italy (nutrition_and_sustainability.protein_reference).
 
-National scientific reference: LARN - SINU, 4th revision 2014 (fonti_locali/Tabelle-riassuntive_SINU.pdf):
+National scientific reference: LARN - SINU, 4th revision 2014 (local_sources/Tabelle-riassuntive_SINU.pdf):
   adults 18-64 years PRI 0.90 g/kg/day -> 63 g/day men (70 kg), 54 g/day women (60 kg)
   65 years and over   PRI 1.1 g/kg/day  -> 77 g/day men, 66 g/day women
 EU labelling reference: protein RI 50 g/day (Reg. (EU) 1169/2011, Annex XIII, part B).
@@ -46,7 +46,7 @@ def main():
         finalize_completeness(it)
     db["metadata"]["protein_reference_method"] = {"it": __doc__.split("Uso:")[0].strip(),
                                                   "pri_g_day": PRI, "ri_eu_g_day": RI_EU,
-                                                  "source": "fonti_locali/Tabelle-riassuntive_SINU.pdf (LARN 2014, tabella Proteine)"}
+                                                  "source": "local_sources/Tabelle-riassuntive_SINU.pdf (LARN 2014, tabella Proteine)"}
     save_json(DATA / "database.json", db)
     print(f"protein_reference added; protein claims put into context: {n_note}")
 

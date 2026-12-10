@@ -55,7 +55,7 @@ ISO = {"Austria": "AT", "Belgium": "BE", "Bulgaria": "BG", "Croatia": "HR", "Cyp
 # owner's screenshot (2026-11-06); the Pannonian zone is not on the EUFIC map: soft terracotta and wheat ear, chosen by us
 ZONE_COLOR = {"atlantic": "#3F5BA9", "boreal": "#12754A", "continental": "#5DBB8F", "mediterranean": "#F8AE1F",
               "mountain": "#9B5B9B", "pannonian": "#B86B4B"}
-# regioni biogeografiche EEA 2016 (data/raw/eea_biogeo/, scripts/build_europe_map.py) -> zona dell'app
+# EEA 2016 biogeographical regions (data/raw/eea_biogeo/, scripts/build_europe_map.py) -> app zone
 EEA_REGIONS = {"mountain": ["Alpine"], "atlantic": ["Atlantic"], "boreal": ["Boreal"], "continental": ["Continental", "BlackSea", "Steppic"],
                "mediterranean": ["Mediterranean", "Macaronesia", "Anatolian"], "pannonian": ["Pannonian"]}
 EEA_APPROX = {"Macaronesia", "Anatolian", "BlackSea", "Steppic"}
@@ -66,17 +66,19 @@ SHORT = {"bda_ieo": "BDA-IEO", "crea": "CREA", "my_personaltrainer": "My-Persona
          "wwf": "WWF", "biosuisse": "Bio Suisse", "uc_davis": "UC Davis", "usda_hb66": "USDA HB66", "ortodacoltivare": "Orto da Coltivare",
          "ismea": "ISMEA", "regional": "Servizi Regionali", "eufic_map": "EUFIC", "eufic_national": "EUFIC", "eufic_article": "EUFIC",
          "eppo": "EPPO", "wfo": "WFO", "gbif": "GBIF", "eambrosia": "eAmbrosia", "wikimedia": "Wikimedia Commons",
-         "usda_ars_images": "USDA ARS", "inaturalist": "iNaturalist", "usda_fdc": "USDA FDC", "usda_foodkeeper": "USDA FoodKeeper",
+         "usda_ars_images": "USDA ARS", "inaturalist": "iNaturalist", "usda_fdc": "USDA FDC", "usda_sr28": "USDA SR28", "regione_sicilia_dpi": "Regione Siciliana", "regione_er_dpi": "Regione Emilia-Romagna",
+         "dop_igp_specifications": "Disciplinari DOP/IGP", "usda_fas_ipad": "USDA FAS", "usda_fas_gain": "USDA FAS",
+         "fao_rice_conference": "FAO", "eu_commission_fv_calendar": "Commissione UE", "istat_coltivazioni": "ISTAT", "efsa_crop_phenology": "EFSA", "jrc_agri4cast_crop_calendars": "JRC", "jrc_agri4cast_crop_stats": "JRC", "usda_foodkeeper": "USDA FoodKeeper",
          "slow_food": "Slow Food", "unsplash": "Unsplash", "pixabay": "Pixabay", "usda_flavonoids": "USDA Flavonoidi",
          "phenol_explorer": "Phenol-Explorer", "eu_plant_variety_portal": "EU Plant Variety Portal", "ieo_smartfood_portions": "IEO SmartFood",
-         "su_eatable_life": "SU-EATABLE LIFE", "masaf_pat": "MASAF PAT", "agribalyse": "AGRIBALYSE", "austria_gesundheitsportal": "Gesundheitsportal",
+         "su_eatable_life": "SU-EATABLE LIFE", "masaf_pat": "MASAF PAT", "agribalyse": "AGRIBALYSE", "austria_gesundheitsportal": "Gesundheitsportal", "verbraucherzentrale_saisonkalender": "Verbraucherzentrale", "interfel_calendrier": "Interfel",
          "uc_davis_storing_guide": "UC Davis (Casa)", "iss_istisan_09_47": "ISS", "legge_752_1985": "Legge 752/1985",
          "provincia_cuneo_funghi": "Provincia di Cuneo", "bur_emilia_romagna_amarene": "BUR Emilia-Romagna",
          "biblioteca_bertoliana": "Biblioteca Bertoliana", "naturasi": "NaturaSì", "eea_biogeo": "EEA"}
-STATE_ICON = {"primizie": "sprout", "in_season": "seedling", "peak_season": "plant_large", "end_of_season": "plant_drooping",
-              "out_of_season": "remove", "not_applicable": "public"}       # set "Crescita" approvato dall'utente (2026-11-06)
-CAT_ICON = {"frutta": "apple", "verdura": "grass", "erbe_spezie": "local_florist", "funghi": "forest", "cereali": "grain"}   # verdura...cereali: provvisorie
-SVG = {"sprout": "primizie.svg", "seedling": "in_season.svg", "plant_large": "peak_season.svg", "plant_drooping": "end_of_season.svg",
+STATE_ICON = {"primizie": "sprout", "in_season": "seedling", "peak_season": "plant_large", "end_of_season": "plant_drooping", "from_storage": "warehouse",
+              "out_of_season": "remove", "not_applicable": "public"}       # "Crescita" set approved by the owner (2026-11-06)
+CAT_ICON = {"frutta": "apple", "verdura": "grass", "erbe_spezie": "local_florist", "funghi": "forest", "cereali": "grain"}   # verdura...cereali: provisional
+SVG = {"sprout": "primizie.svg", "seedling": "in_season.svg", "plant_large": "peak_season.svg", "plant_drooping": "end_of_season.svg", "warehouse": "from_storage.svg",
        "apple": "apple.svg"}
 EST_ICON = {"estimate": "≈", "not_grown": "public", "unknown": "question_mark"}
 
@@ -89,8 +91,8 @@ except ImportError:
 # Database release: metadata.version is the GitHub release tag of peak-season-database (semantic versioning: patch =
 # text/data fixes, minor = new fields or content, major = breaking format changes). schema_version is the JSON format
 # and changes independently. Bump both values here when preparing a release, then publish the tag v<DB_VERSION>.
-DB_VERSION = "1.2.3"
-DB_RELEASE_DATE = "2026-12-04"
+DB_VERSION = "1.3.0"
+DB_RELEASE_DATE = "2026-12-10"
 DISPLAY = load_json(ROOT / "scripts" / "config" / "source_display.json")["sources"]   # editore, titolo, logo condiviso
 
 
@@ -120,7 +122,7 @@ def main():
     db = load_json(DATA / "database.json")
     m = db["metadata"]
     m["version"], m["generated"] = DB_VERSION, DB_RELEASE_DATE
-    for it in db["items"]:                              # famiglia mancante (mandorla)
+    for it in db["items"]:                              # missing family (almond)
         b = it["botany"]
         if not b.get("family") and (b.get("genus") == "Prunus" or b["scientific_name"].startswith("Prunus ")):
             b["family"], b["genus"] = "Rosaceae", "Prunus"
@@ -200,6 +202,21 @@ def main():
               "high; a value \"<x\" is read as x/2. produces_ethylene = class moderate or above. keep_away_from = only producers of high class "
               "or above, for ethylene-sensitive foods. The \"incompatibility in your shopping\" warning uses keep_away_from: it flags the pair "
               "A-B when B is in A's list."}
+    # growing calendar conventions (2026-12-07, apply_pending_verification.py): declared rules, not data
+    m["agricultural_calendar_rules"] = {
+        "sun_exposure_from_odc_score": {"5": "molto_soleggiato", "4": "soleggiato", "3": "soleggiato", "2": "anche_mezzombra", "1": "anche_mezzombra"},
+        "it": "Esposizione: Orto da Coltivare dà un voto da 1 a 5; l'app lo converte così: 5 = molto soleggiato, 3-4 = soleggiato, 1-2 = anche "
+              "a mezz'ombra (convenzione dell'app). Un valore unico di Orto da Coltivare vale per Nord, Centro e Sud, salvo dove la scheda o un "
+              "disciplinare distingue le zone. I disciplinari DOP/IGP danno solo il periodo di raccolta di una macro-area, preso da un territorio "
+              "rappresentativo (approssimazione dichiarata). La fase lunare non è riportata: è una pratica tradizionale senza base scientifica. "
+              "Funghi (coltivati in ambiente controllato o spontanei) e profondità di semina degli alberi da frutto (si piantano astoni, non "
+              "semi): non applicabili.",
+        "en": "Sun exposure: Orto da Coltivare gives a score from 1 to 5; the app maps it as 5 = full sun, 3-4 = sunny, 1-2 = also partial "
+              "shade (app convention). A single Orto da Coltivare value applies to North, Centre and South, unless the sheet or a "
+              "specification tells the areas apart. PDO/PGI specifications give only the harvest period of one macro-area, taken from a "
+              "representative territory (a declared approximation). The moon phase is not given: it is a traditional practice with no "
+              "scientific basis. Mushrooms (grown indoors or gathered wild) and the sowing depth of fruit trees (planted as young trees, "
+              "not seeds): not applicable."}
     fav_dir = ROOT / "app" / "assets" / "sources"
     for s in m.get("official_sources") or []:
         u = urllib.parse.urlparse(s.get("url") or "")

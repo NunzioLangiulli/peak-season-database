@@ -7,7 +7,7 @@ import collections
 
 from common import DATA, load_json, save_json
 
-POS = {"primizie", "in_season", "peak_season", "end_of_season"}
+POS = {"primizie", "in_season", "peak_season", "end_of_season", "from_storage"}
 AREAS = ("nord", "centro", "sud_isole")
 ZONES = ("mediterranean", "continental", "atlantic", "boreal", "mountain", "pannonian")
 

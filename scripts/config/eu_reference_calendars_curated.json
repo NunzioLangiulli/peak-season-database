@@ -1,0 +1,279 @@
+{
+ "_doc": "European reference calendars read by hand on 2026-12-08/10 and used only to cross-check the database (verify_eu_reference_calendars.py). European Commission fruit and vegetables calendar: produce harvested by season in three climate zones (indicative areas, list not exhaustive), matched to the EUFIC zones as a declared approximation (Temperate -> continental, Oceanic -> atlantic). USDA FAS EU crop calendar: EU averages, read on the monthly grid of the chart. No value of the database is changed from these sources: they add notes, conflicts and the zone descriptions.",
+ "sources": {
+  "eu_commission_fv_calendar": {
+   "name": "Commissione europea, DG Agricoltura - Fruit and vegetables calendar",
+   "url": "https://agriculture.ec.europa.eu/farming/crops/fruit-and-vegetables/calendar_en"
+  },
+  "usda_fas_ipad": {
+   "name": "USDA Foreign Agricultural Service (IPAD), calendario colturale dell'Unione europea (edizione 2026-09)",
+   "url": "https://www.fas.usda.gov/data/production/e4"
+  },
+  "jrc_agri4cast_crop_calendars": {
+   "name": "JRC AGRI4CAST, Crop calendars EU28 (rice; winter wheat soft and durum), Copyright EC-JRC-IES",
+   "url": "https://agri4cast.jrc.ec.europa.eu/DataPortal/",
+   "local": "data/raw/eu_jrc_agri4cast/crop_calendars/CropCalendar/"
+  },
+  "efsa_crop_phenology": {
+   "name": "EFSA/WUR - Curated crop phenology observations (BBCH), Zenodo record 17658924, version 2025-06-16 without PEP725 (Italian observations from the CropLife Europe C2D2 dataset, CC BY-SA 4.0)",
+   "url": "https://zenodo.org/records/17658924",
+   "local": "data/raw/efsa_bbch_zenodo/EFSA_CURATED_DATA_v20250616-without-PEP725.db"
+  }
+ },
+ "seasons": {
+  "spring": [
+   3,
+   4,
+   5
+  ],
+  "summer": [
+   6,
+   7,
+   8
+  ],
+  "autumn": [
+   9,
+   10,
+   11
+  ],
+  "winter": [
+   12,
+   1,
+   2
+  ]
+ },
+ "ec_zones": {
+  "mediterranean": {
+   "ec_name": "Mediterranean Climate",
+   "where": [
+    "Spagna, Italia, Grecia, Francia meridionale, Portogallo orientale, Malta, Cipro, Croazia meridionale.",
+    "Spain, Italy, Greece, Southern France, Eastern Portugal, Malta, Cyprus, Southern Croatia."
+   ],
+   "climate": [
+    "Estati calde e secche, inverni miti; piogge in inverno; molto sole.",
+    "Hot, dry summers and mild winters; wet winter; lots of sunshine."
+   ],
+   "fruit": {
+    "spring": "Strawberries, oranges, cherries, apricots, lemons, grapefruits, pears, apples",
+    "summer": "Apricots, nectarines, peaches, plums, watermelons, melons, figs",
+    "autumn": "Kakis, apples, pears, pomegranates, table grapes, kiwis",
+    "winter": "Raspberries, strawberries, kiwis, lemons, mandarins, oranges, apples, pears, grapefruits"
+   },
+   "veg": {
+    "spring": "Chards, artichokes, broccoli, asparagus, spinach, peas, broad beans, green onions, green garlic, leeks",
+    "summer": "Tomatoes, aubergines, courgettes, cucumbers, peppers, radishes, carrots, chards, leeks, lettuces",
+    "autumn": "Endives, cauliflowers, green beans, chards, pumpkins, beetroots, lettuces, cabbages",
+    "winter": "Chards, artichokes, celeries, broccoli, cauliflowers, squash, pumpkins, escaroles, spinach, lettuces"
+   }
+  },
+  "continental": {
+   "ec_name": "Temperate climate",
+   "where": [
+    "Francia, Germania, Austria, Ungheria, Polonia, Cechia, Slovacchia, Slovenia, Bulgaria, Romania, Lussemburgo.",
+    "France, Germany, Austria, Hungary, Poland, Czechia, Slovakia, Slovenia, Bulgaria, Romania, Luxembourg."
+   ],
+   "climate": [
+    "Temperature moderate con stagioni distinte; piogge moderate; nuvoloso d'inverno, soleggiato d'estate.",
+    "Moderate temperatures with distinct seasons; moderate precipitation; cloudy in winter, sunny in summer."
+   ],
+   "fruit": {
+    "spring": "Kiwis, apples, pears, grapefruits, strawberries",
+    "summer": "Apricots, nectarines, peaches, plums, watermelons, melons, cherries, figs",
+    "autumn": "Raspberries, apples, pears, table grapes",
+    "winter": "Kakis, mandarins, oranges, apples, pears, grapefruits, kiwis"
+   },
+   "veg": {
+    "spring": "Carrots, celeries, spinach, lettuces, asparagus, broad beans, leeks, endives",
+    "summer": "Tomatoes, artichokes, aubergines, chards, broccoli, cucumber, courgettes, squash, green beans, lettuces, bell peppers, sweetcorn",
+    "autumn": "Endives, cauliflowers, green beans, chards, beetroots, broccoli, squash, pumpkins, carrots, cabbages",
+    "winter": "Endives, cauliflowers, green beans, chards, beetroots, broccoli, squash, pumpkins, carrots, leeks"
+   },
+   "match_label": [
+    "Corrispondenza Approssimata con Zona Temperata",
+    "Approximate Match with Temperate Zone"
+   ]
+  },
+  "atlantic": {
+   "ec_name": "Oceanic Climate",
+   "where": [
+    "Paesi Bassi, Belgio, Irlanda, Danimarca, Francia occidentale, Finlandia meridionale, Svezia meridionale, Lettonia, Estonia, Lituania.",
+    "Netherlands, Belgium, Ireland, Denmark, Western France, Southern Finland, Southern Sweden, Latvia, Estonia, Lithuania."
+   ],
+   "climate": [
+    "Temperature miti tutto l'anno; piogge abbondanti; cielo spesso nuvoloso.",
+    "Mild temperatures year-round; high precipitation; frequent clouds."
+   ],
+   "fruit": {
+    "spring": "Strawberries, apples, pears",
+    "summer": "Gooseberries, cherries",
+    "autumn": "Apples, pears",
+    "winter": "Apples"
+   },
+   "veg": {
+    "spring": "Beetroots, spinach, leeks, asparagus, carrots, radishes, celeriac, green onions, lettuces",
+    "summer": "Tomatoes, aubergines, cucumbers, courgettes, radishes, asparagus, peas, sweetcorn",
+    "autumn": "Beetroots, carrots, pumpkins, kales, broccolis, cauliflowers",
+    "winter": "Kales, carrots, leeks, cabbages"
+   },
+   "match_label": [
+    "Corrispondenza Approssimata con Zona Oceanica",
+    "Approximate Match with Oceanic Zone"
+   ]
+  }
+ },
+ "ec_names_to_ids": {
+  "strawberries": "fragola_strawberry",
+  "oranges": "arancia_orange",
+  "cherries": "ciliegia_cherry",
+  "apricots": "albicocca_apricot",
+  "lemons": "limone_lemon",
+  "grapefruits": "pompelmo_grapefruit",
+  "pears": "pera_pear",
+  "apples": "mela_apple",
+  "nectarines": "pesca_noce_nectarine",
+  "peaches": "pesca_peach",
+  "plums": "susina_plum",
+  "watermelons": "anguria_watermelon",
+  "melons": "melone_melon",
+  "figs": "fico_fig",
+  "kakis": "cachi_persimmon",
+  "pomegranates": "melograno_pomegranate",
+  "table grapes": "uva_table_grape",
+  "kiwis": "kiwi_kiwifruit",
+  "raspberries": "lampone_raspberry",
+  "mandarins": "mandarino_mandarin",
+  "gooseberries": "uva_spina_gooseberry",
+  "chards": "bietola_da_coste_swiss_chard",
+  "artichokes": "carciofo_artichoke",
+  "broccoli": "broccolo_broccoli",
+  "broccolis": "broccolo_broccoli",
+  "asparagus": "asparago_asparagus",
+  "spinach": "spinacio_spinach",
+  "peas": "pisello_pea",
+  "broad beans": "fava_broad_bean",
+  "green onions": "cipollotto_spring_onion",
+  "green garlic": "aglio_garlic",
+  "leeks": "porro_leek",
+  "tomatoes": "pomodoro_tomato",
+  "aubergines": "melanzana_eggplant",
+  "courgettes": "zucchina_zucchini",
+  "cucumbers": "cetriolo_cucumber",
+  "cucumber": "cetriolo_cucumber",
+  "peppers": "peperone_bell_pepper",
+  "bell peppers": "peperone_bell_pepper",
+  "radishes": "ravanello_radish",
+  "carrots": "carota_carrot",
+  "lettuces": "lattuga_da_cespo_head_lettuce",
+  "endives": "indivia_riccia_curly_endive",
+  "cauliflowers": "cavolfiore_cauliflower",
+  "green beans": "fagiolino_green_bean",
+  "pumpkins": "zucca_pumpkin",
+  "squash": "zucca_pumpkin",
+  "beetroots": "barbabietola_beetroot",
+  "cabbages": "cavolo_cappuccio_cabbage",
+  "celeries": "sedano_celery",
+  "escaroles": "scarola_escarole",
+  "celeriac": "sedano_rapa_celeriac",
+  "kales": "cavolo_nero_black_kale",
+  "sweetcorn": "mais_corn"
+ },
+ "usda_eu_calendar": {
+  "image_urls": [
+   "https://www.fas.usda.gov/sites/default/files/ipad/crop-calendars/2026-09/E4/europe_e4_1_calendar.png",
+   "https://www.fas.usda.gov/sites/default/files/ipad/crop-calendars/2026-09/E4/europe_e4_2_calendar.png"
+  ],
+  "checks": {
+   "grano_duro_durum_wheat": {
+    "usda_crop": "Wheat (Winter)",
+    "plant": [
+     9,
+     10,
+     11,
+     12
+    ],
+    "harvest": [
+     6,
+     7,
+     8
+    ]
+   },
+   "orzo_barley": {
+    "usda_crop": "Barley (Winter)",
+    "plant": [
+     9,
+     10
+    ],
+    "harvest": [
+     6,
+     7
+    ]
+   }
+  }
+ },
+ "jrc_calendar_italy": {
+  "_doc": "Italy row of the JRC PDFs, read on 2026-12-10 from the text positions (PyMuPDF): decades mapped to months (1 = planting, 3 = ripening/harvest). National value, used only as a check.",
+  "checks": {
+   "riso_rice": {
+    "pdf": "Rice.pdf",
+    "plant": [
+     4,
+     5
+    ],
+    "harvest": [
+     10,
+     11
+    ],
+    "decades": "planting April1-May1, harvest Oct1-Nov1"
+   },
+   "grano_duro_durum_wheat": {
+    "pdf": "Weat_Soft+Durum.pdf",
+    "plant": [
+     9,
+     10,
+     11
+    ],
+    "harvest": [
+     6,
+     7
+    ],
+    "decades": "planting Sept2-Nov2, harvest June1-July1 (soft and durum wheat together)"
+   }
+  }
+ },
+ "efsa_observations": {
+  "_doc": "Observed field dates in Italy (BBCH 00 = sowing, 99 = harvested product), assigned to a macro-area with the GISCO NUTS 2021 regions (data/raw/gisco_nuts). Rule: at least min_obs observations in the macro-area; a month counts when it holds at least min_share_pct of them. Empty cells of the database are filled (fill_null_cells); filled cells are only compared. filled_cells lists the cells that were empty on 2026-12-10 and now come from these observations (kept up to date on re-runs).",
+  "min_obs": 10,
+  "min_share_pct": 20,
+  "crops": {
+   "orzo_barley": {
+    "efsa_crop": "BARW",
+    "label": [
+     "orzo invernale",
+     "winter barley"
+    ],
+    "fill_null_cells": true
+   },
+   "patata_potato": {
+    "efsa_crop": "POT",
+    "label": [
+     "patata",
+     "potato"
+    ],
+    "fill_null_cells": false
+   }
+  },
+  "filled_cells": [
+   "orzo_barley.nord.00",
+   "orzo_barley.nord.99",
+   "orzo_barley.centro.00",
+   "orzo_barley.centro.99",
+   "orzo_barley.sud_isole.99"
+  ]
+ },
+ "season_fill": {
+  "_doc": "User rule of 2026-12-10: when EUFIC has no data for a zone and the European Commission lists the product there, the Commission is used; a source that gives only the season is turned into the typical months of that season (seasons above). filled_zones keeps the zones filled this way, so re-runs keep them.",
+  "filled_zones": [
+   "cachi_persimmon.continental"
+  ]
+ }
+}

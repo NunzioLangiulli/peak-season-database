@@ -1,0 +1,48 @@
+{
+ "_doc": "EUFIC climate zones left empty after enrich_zone_gaps.py, filled from official or sector national seasonal calendars (user decision of 2026-12-10: pilot on Germany, France and United Kingdom, only the 15 cells checked in the pilot). Only empty cells are written; EUFIC data are never overwritten. Months marked as in season are those of fresh local produce: Germany = open field only (storage, protected and heated greenhouse months excluded); France = 'Cœur de saison' and 'De saison'. Raw copies in data/raw/national_calendars/ (local only).",
+ "sources": {
+  "verbraucherzentrale_saisonkalender": {
+   "country": "Germany",
+   "zone": "continental",
+   "url": "https://www.verbraucherzentrale.de/wissen/lebensmittel/gesund-ernaehren/saisonkalender-obst-und-gemuese-frisch-und-saisonal-einkaufen-17229",
+   "pdf": "https://www.verbraucherzentrale.de/sites/default/files/2023-01/vz-saisonkalender.pdf",
+   "raw": "data/raw/national_calendars/germany_vz/vz_parsed_raw.json",
+   "edition": "6. aktualisierte Auflage, November 2022",
+   "rule": "field_months",
+   "note": {"it": "Calendario stagionale delle Verbraucherzentralen tedesche (centrali dei consumatori, revisione scientifica IGZ e Università di Bonn): mesi di raccolta in pieno campo in Germania", "en": "Seasonal calendar of the German Verbraucherzentralen (consumer centres, scientific advice by IGZ and the University of Bonn): open-field harvest months in Germany"}
+  },
+  "interfel_calendrier": {
+   "country": "France",
+   "zone": "atlantic",
+   "url": "https://www.lesfruitsetlegumesfrais.com/fruits-legumes/",
+   "raw": "data/raw/national_calendars/france_interfel/interfel_calendars.json",
+   "rule": "coeur_or_de_saison",
+   "note": {"it": "Calendario delle stagioni di Interfel (interprofessione francese di frutta e verdura fresca, riconosciuta dallo Stato): mesi di cuore della stagione e di stagione in Francia", "en": "Interfel seasons calendar (French fresh fruit and vegetable interprofession, recognised by the State): heart-of-season and in-season months in France"}
+  }
+ },
+ "fills": {
+  "verbraucherzentrale_saisonkalender": {
+   "origano_oregano": "Majoran, Oregano, Rosmarin, Salbei, Thymian",
+   "rosmarino_rosemary": "Majoran, Oregano, Rosmarin, Salbei, Thymian",
+   "salvia_sage": "Majoran, Oregano, Rosmarin, Salbei, Thymian",
+   "timo_thyme": "Majoran, Oregano, Rosmarin, Salbei, Thymian",
+   "prezzemolo_parsley": "Petersilie",
+   "erba_cipollina_chives": "Schnittlauch",
+   "amarena_sour_cherry": "Kirschen, sauer",
+   "mirabella_mirabelle_plum": "Mirabellen/Renekloden"
+  },
+  "interfel_calendrier": {
+   "castagna_chestnut": "fruits-a-coque__chataigne",
+   "fico_fig": "fruits-sauvages__figue",
+   "mandarino_mandarin": "agrume__clementine-mandarine",
+   "pesca_peach": "fruits-a-noyaux__peche-nectarine",
+   "uva_table_grape": "fruits-de-plantes-grimpantes__raisin",
+   "prezzemolo_parsley": "aromatiques-fraiches__persil",
+   "noce_walnut": "fruits-a-coque__noix"
+  }
+ },
+ "excluded": {
+  "limone_lemon": "Interfel: calendario di consumo, il limone in Francia è quasi tutto importato",
+  "cachi_persimmon": "Interfel: origine non indicata, prodotto in gran parte importato"
+ }
+}

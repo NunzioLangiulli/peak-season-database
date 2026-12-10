@@ -51,7 +51,7 @@ def build(db):
         s["eufic_climatic_zones"][z] = states(sc, [None] * 12, 2 if len(cs) >= 2 else 1) if cs else None
     s["eufic_zone_sources"] = {z: {"source": "eufic_map", "url": "https://www.eufic.org/en/explore-seasonal-fruit-and-vegetables-in-europe"}
                                for z, v in s["eufic_climatic_zones"].items() if v}
-    # nutrizione: nessuna fonte
+    # nutrition: no source
     n = it["nutrition_and_sustainability"]
     n["data_basis"] = {"it": NUTR_NOTE[0], "en": NUTR_NOTE[1]}
     for k in ("edible_portion_percentage", "water_percentage", "kcal_per_100g", "kj_per_100g"):

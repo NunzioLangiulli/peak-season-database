@@ -17,7 +17,7 @@ import json
 import re
 import sys
 
-from common import FONTI, RAW, http_get, save_json
+from common import LOCAL_SOURCES, RAW, http_get, save_json
 
 FORCE = "--force" in sys.argv
 
@@ -65,7 +65,7 @@ def greenpeace():
     from pypdf import PdfReader
     months = ["GENNAIO", "FEBBRAIO", "MARZO", "APRILE", "MAGGIO", "GIUGNO", "LUGLIO", "AGOSTO",
               "SETTEMBRE", "OTTOBRE", "NOVEMBRE", "DICEMBRE"]
-    r = PdfReader(str(FONTI / "calendario-frutta-e-verdura-di-stagione_greenpeace.pdf"))
+    r = PdfReader(str(LOCAL_SOURCES / "calendario-frutta-e-verdura-di-stagione_greenpeace.pdf"))
     gp = collections.defaultdict(set)
     for pg in r.pages:
         page = pg.extract_text() or ""

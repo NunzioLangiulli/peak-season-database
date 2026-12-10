@@ -1,0 +1,1543 @@
+{
+ "_doc": "Verification of the draft values still 'to be verified' (2026-12-07), from sources read by hand. Applied by apply_pending_verification.py. calendar: months 1-12; national = applies to all three macro-areas; by_area = replaces the national value for the given key only, in that macro-area; a missing key stays empty (gap). seed = sowing in a seedbed, direct = sowing in the field, transplant = transplanting or planting out, harvest = harvest. agronomic: distances in cm (rows x plants, as in the Orto da Coltivare box); for ranges the numeric field holds the lowest value and the note gives the range; sun = Orto da Coltivare 1-5 score. Each value has its source (sources) and quotation (quotes, only in the Italian internal notes). Copies of the sources in data/raw/pages/ortodacoltivare.it/ (sheets of 2026-11-04) and data/raw/pending_sources/.",
+ "rules": {
+  "sun_score": [
+   "Esposizione di Orto da Coltivare (punteggio 1-5): 5 = pieno sole, 3-4 = posizione soleggiata, 1-2 = anche mezz'ombra (convenzione dell'app).",
+   "Orto da Coltivare sun score (1-5): 5 = full sun, 3-4 = sunny position, 1-2 = also partial shade (app convention)."
+  ],
+  "seasons": [
+   "Stagioni rese in mesi: inverno = dicembre-febbraio, primavera = marzo-maggio, estate = giugno-agosto, autunno = settembre-novembre; 'fine' = ultimo mese, 'inizio' = primo mese.",
+   "Seasons rendered as months: winter = December-February, spring = March-May, summer = June-August, autumn = September-November; 'late' = last month, 'early' = first month."
+  ],
+  "same_area_union": [
+   "Se due fonti ufficiali della stessa macro-area danno periodi diversi, si usa l'unione dei mesi.",
+   "When two official sources for the same macro-area give different periods, the months are merged."
+  ],
+  "lunar_phase": [
+   "Fase lunare non riportata: è una pratica tradizionale senza base scientifica (decisione del 2026-12-07).",
+   "Moon phase not given: a traditional practice with no scientific basis (decision of 2026-12-07)."
+  ]
+ },
+ "sources": {
+  "ortodacoltivare": {
+   "name": "Orto da Coltivare",
+   "topic": "agricultural_calendar"
+  },
+  "regione_sicilia_dpi": {
+   "name": "Regione Siciliana, Disciplinare di produzione integrata - Tecniche agronomiche (Rev. 3, dicembre 2024)",
+   "url": "https://svilupporurale.regione.sicilia.it/storage/2024/12/Rev.3-Tecniche_agronomiche-OSS-GTA-con-Sommario.pdf",
+   "local": "data/raw/pending_sources/sicilia_nta_rev3.pdf",
+   "topic": "agricultural_calendar"
+  },
+  "regione_er_dpi": {
+   "name": "Regione Emilia-Romagna, Disciplinari di produzione integrata 2024 - Norme tecniche di coltura",
+   "url": "https://agricoltura.regione.emilia-romagna.it/produzioni-agroalimentari/agricoltura-sostenibile/agricoltura-integrata/Collezione-dpi/dpi_2024",
+   "topic": "agricultural_calendar"
+  },
+  "dop_igp_specifications": {
+   "name": "Disciplinari di produzione DOP/IGP (registro UE eAmbrosia)",
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "topic": "agricultural_calendar"
+  },
+  "slow_food": {
+   "name": "Fondazione Slow Food per la Biodiversità",
+   "topic": "agricultural_calendar"
+  },
+  "provincia_cuneo_funghi": {
+   "name": "Provincia di Cuneo, schede dei funghi commestibili",
+   "topic": "seasonality"
+  },
+  "altroconsumo": {
+   "name": "Altroconsumo, calendario della frutta e verdura",
+   "topic": "home_storage"
+  },
+  "usda_hb66": {
+   "name": "USDA Agriculture Handbook 66",
+   "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf",
+   "topic": "postharvest"
+  },
+  "wfo": {
+   "name": "World Flora Online",
+   "topic": "botany"
+  },
+  "usda_fas_ipad": {
+   "name": "USDA Foreign Agricultural Service (IPAD), calendario colturale dell'Unione europea (edizione 2026-09)",
+   "url": "https://www.fas.usda.gov/data/production/e4",
+   "topic": "agricultural_calendar"
+  },
+  "usda_fas_gain": {
+   "name": "USDA Foreign Agricultural Service, GAIN Report IT1730 'Italian Rice Overview 2017'",
+   "url": "https://apps.fas.usda.gov/newgainapi/api/report/downloadreportbyfilename?filename=Italian+Rice+Overview+2017_Rome_Italy_6-1-2017.pdf",
+   "topic": "agricultural_calendar"
+  }
+ },
+ "calendar": {
+  "albicocca_apricot": {
+   "national": {
+    "transplant": [
+     10,
+     11,
+     12,
+     1,
+     2,
+     3
+    ],
+    "harvest": [
+     5,
+     6,
+     7
+    ]
+   },
+   "agronomic": {
+    "rows": 500,
+    "plants": 400,
+    "sun": 3
+   },
+   "refs": [
+    [
+     "ortodacoltivare",
+     "https://www.ortodacoltivare.it/frutti/albicocco/",
+     "Distanza di trapianto 500x400 cm; Esposizione solare 3/5; Trapianto in orto da Ottobre a Marzo; Raccolta da Maggio a Luglio."
+    ]
+   ]
+  },
+  "arancia_orange": {
+   "national": {
+    "transplant": [
+     3,
+     4,
+     5,
+     6,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "harvest": [
+     11,
+     12,
+     1,
+     2,
+     3
+    ]
+   },
+   "by_area": {
+    "sud_isole": {
+     "harvest": [
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+     ]
+    }
+   },
+   "agronomic": {
+    "rows": 500,
+    "plants": 500,
+    "sun": 5
+   },
+   "refs": [
+    [
+     "ortodacoltivare",
+     "https://www.ortodacoltivare.it/frutti/arancio/",
+     "Distanza di trapianto 5x5 m; Esposizione solare 5/5; Trapianto in orto da Marzo a Giugno, da Agosto a Dicembre; Raccolta da Novembre a Marzo."
+    ],
+    [
+     "dop_igp_specifications",
+     "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/details/EUGI00000013138",
+     "Disciplinare IGP Arancia Rossa di Sicilia (Sud e Isole): Moro 'si raccoglie dalla seconda quindicina di novembre in poi'; Tarocco 'raggiunge la maturazione dalla metà di dicembre nelle aree di coltivazione più precoci sino ad aprile per quelle più tardive'."
+    ]
+   ]
+  },
+  "cachi_persimmon": {
+   "national": {
+    "transplant": [
+     10,
+     11,
+     12,
+     1,
+     2,
+     3
+    ],
+    "harvest": [
+     10,
+     11,
+     12
+    ]
+   },
+   "agronomic": {
+    "rows": 600,
+    "plants": 500,
+    "rows_max": 700,
+    "plants_max": 600,
+    "sun": 5
+   },
+   "refs": [
+    [
+     "ortodacoltivare",
+     "https://www.ortodacoltivare.it/frutti/kaki/",
+     "Distanza di trapianto 600-700x500-600 cm; Esposizione solare 5/5; Trapianto in orto da Ottobre a Marzo; Raccolta da Ottobre a Dicembre."
+    ]
+   ]
+  },
+  "ciliegia_cherry": {
+   "national": {
+    "transplant": [
+     10,
+     11,
+     12,
+     1,
+     2,
+     3
+    ],
+    "harvest": [
+     5,
+     6,
+     7
+    ]
+   },
+   "agronomic": {
+    "rows": 500,
+    "plants": 400,
+    "sun": 4
+   },
+   "refs": [
+    [
+     "ortodacoltivare",
+     "https://www.ortodacoltivare.it/frutti/ciliegio/",
+     "Distanza di trapianto 5x4 m; Esposizione solare 4/5; Trapianto in orto da Ottobre a Marzo; Raccolta da Maggio a Luglio."
+    ]
+   ]
+  },
+  "clementine_clementine": {
+   "national": {
+    "transplant": [
+     4,
+     5
+    ],
+    "harvest": [
+     10,
+     11,
+     12,
+     1,
+     2
+    ]
+   },
+   "by_area": {
+    "sud_isole": {
+     "harvest": [
+      10,
+      11,
+      12,
+      1,
+      2
+     ]
+    }
+   },
+   "agronomic": {
+    "rows": 350,
+    "plants": 300,
+    "sun": 5
+   },
+   "approx": [
+    "Scheda di Orto da Coltivare del mandarino, che tratta anche le clementine.",
+    "Orto da Coltivare sheet for the mandarin, which also covers clementines."
+   ],
+   "refs": [
+    [
+     "ortodacoltivare",
+     "https://www.ortodacoltivare.it/frutti/mandarini/",
+     "Scopriamo le caratteristiche e la tecnica di coltivazione dell'albero dei mandarini o delle clementine. Distanza di trapianto 350x300 cm; Esposizione solare 5/5; Trapianto in orto da Aprile a Maggio; Raccolta da Ottobre a Febbraio."
+    ],
+    [
+     "regione_sicilia_dpi",
+     "https://svilupporurale.regione.sicilia.it/storage/2024/12/Rev.3-Tecniche_agronomiche-OSS-GTA-con-Sommario.pdf#page=77",
+     "Clementino: 'Il periodo di raccolta va da fine ottobre a fine febbraio.'"
+    ]
+   ]
+  },
+  "fico_fig": {
+   "national": {
+    "transplant": [
+     2,
+     3,
+     9,
+     10,
+     11,
+     12
+    ],
+    "harvest": [
+     8,
+     9,
+     10
+    ]
+   },
+   "agronomic": {
+    "rows": 600,
+    "plants": 600,
+    "sun": 5
+   },
+   "refs": [
+    [
+     "ortodacoltivare",
+     "https://www.ortodacoltivare.it/frutti/fico/",
+     "Distanza di trapianto 600x600 cm; Esposizione solare 5/5; Trapianto in orto da Febbraio a Marzo, da Settembre a Dicembre; Raccolta da Agosto a Ottobre."
+    ]
+   ]
+  },
+  "fragola_strawberry": {
+   "national": {
+    "seed": [
+     2,
+     3
+    ],
+    "direct": [
+     4
+    ],
+    "transplant": [
+     9,
+     10,
+     11,
+     12,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "harvest": [
+     4,
+     5,
+     6,
+     7
+    ]
+   },
+   "agronomic": {
+    "rows": 50,
+    "plants": 30,
+    "sun": 2
+   },
+   "refs": [
+    [
+     "ortodacoltivare",
+     "https://www.ortodacoltivare.it/frutti/fragole/",
+     "Distanza di trapianto 50x30 cm; Esposizione solare 2/5; Semina in orto Aprile; Semina in semenzaio da Febbraio a Marzo; Trapianto in orto da Settembre a Maggio; Raccolta da Aprile a Luglio."
+    ]
+   ]
+  },
+  "kiwi_kiwifruit": {
+   "national": {
+    "transplant": [
+     3,
+     4,
+     5,
+     9,
+     10,
+     11
+    ],
+    "harvest": [
+     10,
+     11,
+     12
+    ]
+   },
+   "by_area": {
+    "centro": {
+     "harvest": [
+      10,
+      11
+     ]
+    },
+    "sud_isole": {
+     "harvest": [
+      9,
+      10
+     ]
+    }
+   },
+   "agronomic": {
+    "rows": 500,
+    "plants": 400,
+    "sun": 3
+   },
+   "refs": [
+    [
+     "ortodacoltivare",
+     "https://www.ortodacoltivare.it/frutti/kiwi/",
+     "Distanza di trapianto 500x400 cm; Esposizione solare 3/5; Trapianto in orto da Marzo a Maggio, da Settembre a Novembre; Raccolta da Ottobre a Dicembre."
+    ],
+    [
+     "dop_igp_specifications",
+     "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/details/EUGI00000013457",
+     "Disciplinare IGP Kiwi Latina (Centro): 'La raccolta del frutto, senza il peduncolo, avviene tra la fine di ottobre e l'inizio di novembre.'"
+    ],
+    [
+     "regione_sicilia_dpi",
+     "https://svilupporurale.regione.sicilia.it/storage/2024/12/Rev.3-Tecniche_agronomiche-OSS-GTA-con-Sommario.pdf#page=117",
+     "Actinidia: 'La raccolta dell'actinidia si effettua al raggiungimento di valori minimi degli indici di maturazione [...] (settembre-ottobre).'"
+    ]
+   ]
+  },
+  "lampone_raspberry": {
+   "national": {
+    "transplant": [
+     11,
+     12,
+     1,
+     2,
+     3
+    ],
+    "harvest": [
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   "agronomic": {
+    "rows": 300,
+    "plants": 80,
+    "sun": 3
+   },
+   "refs": [
+    [
+     "ortodacoltivare",
+     "https://www.ortodacoltivare.it/frutti/lamponi/",
+     "Distanza di trapianto 300x80 cm; Esposizione solare 3/5; Trapianto in orto da Novembre a Marzo; Raccolta da Giugno a Ottobre."
+    ]
+   ]
+  },
+  "limone_lemon": {
+   "national": {
+    "transplant": [
+     3,
+     4,
+     5
+    ],
+    "harvest": [
+     12,
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   },
+   "by_area": {
+    "sud_isole": {
+     "transplant": [
+      3,
+      4,
+      10,
+      11
+     ]
+    }
+   },
+   "agronomic": {
+    "rows": 500,
+    "plants": 500,
+    "sun": 4
+   },
+   "refs": [
+    [
+     "ortodacoltivare",
+     "https://www.ortodacoltivare.it/frutti/limone/",
+     "Distanza di trapianto 500x500 cm; Esposizione solare 4/5; Trapianto in orto da Marzo a Maggio; Raccolta da Dicembre a Maggio."
+    ],
+    [
+     "regione_sicilia_dpi",
+     "https://svilupporurale.regione.sicilia.it/storage/2024/12/Rev.3-Tecniche_agronomiche-OSS-GTA-con-Sommario.pdf#page=79",
+     "Limone: 'È preferibile che la messa a dimora delle piante avvenga o in prossimità del riposo invernale (ottobre-novembre) o alla ripresa vegetativa (marzo-aprile).'"
+    ]
+   ]
+  },
+  "mandarino_mandarin": {
+   "national": {
+    "transplant": [
+     4,
+     5
+    ],
+    "harvest": [
+     10,
+     11,
+     12,
+     1,
+     2
+    ]
+   },
+   "agronomic": {
+    "rows": 350,
+    "plants": 300,
+    "sun": 5
+   },
+   "refs": [
+    [
+     "ortodacoltivare",
+     "https://www.ortodacoltivare.it/frutti/mandarini/",
+     "Distanza di trapianto 350x300 cm; Esposizione solare 5/5; Trapianto in orto da Aprile a Maggio; Raccolta da Ottobre a Febbraio."
+    ]
+   ]
+  },
+  "mela_apple": {
+   "national": {
+    "transplant": [
+     10,
+     11,
+     12,
+     1,
+     2,
+     3
+    ],
+    "harvest": [
+     9,
+     10
+    ]
+   },
+   "agronomic": {
+    "rows": 400,
+    "plants": 400,
+    "sun": 4
+   },
+   "refs": [
+    [
+     "ortodacoltivare",
+     "https://www.ortodacoltivare.it/frutti/melo/",
+     "Distanza di trapianto 4x4 m; Esposizione solare 4/5; Trapianto in orto da Ottobre a Marzo; Raccolta da Settembre a Ottobre."
+    ]
+   ]
+  },
+  "melograno_pomegranate": {
+   "national": {
+    "transplant": [
+     3,
+     10,
+     11,
+     12
+    ],
+    "harvest": [
+     9,
+     10,
+     11
+    ]
+   },
+   "by_area": {
+    "sud_isole": {
+     "harvest": [
+      9,
+      10,
+      11
+     ]
+    }
+   },
+   "agronomic": {
+    "rows": 600,
+    "plants": 350,
+    "sun": 5
+   },
+   "refs": [
+    [
+     "ortodacoltivare",
+     "https://www.ortodacoltivare.it/frutti/melograno/",
+     "Distanza di trapianto 600x350 cm; Esposizione solare 5/5; Trapianto in orto Marzo, da Ottobre a Dicembre; Raccolta da Settembre a Novembre."
+    ],
+    [
+     "regione_sicilia_dpi",
+     "https://svilupporurale.regione.sicilia.it/storage/2024/12/Rev.3-Tecniche_agronomiche-OSS-GTA-con-Sommario.pdf#page=159",
+     "Melograno: 'questo avviene in genere nel periodo autunnale fra settembre e novembre.'"
+    ]
+   ]
+  },
+  "mirtillo_blueberry": {
+   "national": {
+    "seed": [
+     3,
+     4,
+     5
+    ],
+    "direct": [
+     9,
+     10,
+     11,
+     12,
+     1,
+     2,
+     3,
+     4
+    ],
+    "transplant": [
+     9,
+     10,
+     11,
+     12,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "harvest": [
+     5,
+     6,
+     7,
+     8
+    ]
+   },
+   "agronomic": {
+    "rows": 250,
+    "plants": 100,
+    "sun": 3
+   },
+   "refs": [
+    [
+     "ortodacoltivare",
+     "https://www.ortodacoltivare.it/frutti/mirtilli/",
+     "Distanza di trapianto 250x100 cm; Esposizione solare 3/5; Semina in orto da Settembre a Aprile; Semina in semenzaio da Marzo a Maggio; Trapianto in orto da Settembre a Maggio; Raccolta da Maggio a Agosto."
+    ]
+   ]
+  },
+  "mora_blackberry": {
+   "national": {
+    "transplant": [
+     3,
+     4
+    ],
+    "harvest": [
+     7,
+     8
+    ]
+   },
+   "agronomic": {
+    "rows": 200,
+    "plants": 100,
+    "sun": 5
+   },
+   "refs": [
+    [
+     "ortodacoltivare",
+     "https://www.ortodacoltivare.it/frutti/more/",
+     "Distanza di trapianto 200x100 cm; Esposizione solare 5/5; Trapianto in orto da Marzo a Aprile; Raccolta da Luglio a Agosto."
+    ]
+   ]
+  },
+  "pera_pear": {
+   "national": {
+    "transplant": [
+     10,
+     11,
+     12,
+     1,
+     2,
+     3
+    ],
+    "harvest": [
+     8,
+     9,
+     10
+    ]
+   },
+   "agronomic": {
+    "rows": 400,
+    "plants": 400,
+    "sun": 3
+   },
+   "refs": [
+    [
+     "ortodacoltivare",
+     "https://www.ortodacoltivare.it/frutti/pero/",
+     "Distanza di trapianto 400x400 cm; Esposizione solare 3/5; Trapianto in orto da Ottobre a Marzo; Raccolta da Agosto a Ottobre."
+    ]
+   ]
+  },
+  "pesca_peach": {
+   "national": {
+    "transplant": [
+     2,
+     3,
+     10,
+     11
+    ],
+    "harvest": [
+     7,
+     8,
+     9
+    ]
+   },
+   "by_area": {
+    "sud_isole": {
+     "harvest": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    }
+   },
+   "agronomic": {
+    "rows": 700,
+    "plants": 500,
+    "sun": 5
+   },
+   "refs": [
+    [
+     "ortodacoltivare",
+     "https://www.ortodacoltivare.it/frutti/pesco/",
+     "Distanza di trapianto 700x500 cm; Esposizione solare 5/5; Trapianto in orto da Febbraio a Marzo, da Ottobre a Novembre; Raccolta da Luglio a Settembre."
+    ],
+    [
+     "regione_sicilia_dpi",
+     "https://svilupporurale.regione.sicilia.it/storage/2024/12/Rev.3-Tecniche_agronomiche-OSS-GTA-con-Sommario.pdf#page=175",
+     "Pesco: 'Il territorio siciliano [...] consente un calendario di raccolta che và dalla prima decade di maggio alla terza decade di ottobre.'"
+    ]
+   ]
+  },
+  "susina_plum": {
+   "national": {
+    "transplant": [
+     10,
+     11,
+     12,
+     1,
+     2
+    ],
+    "harvest": [
+     6,
+     7,
+     8,
+     9
+    ]
+   },
+   "agronomic": {
+    "rows": 500,
+    "plants": 400,
+    "sun": 5
+   },
+   "refs": [
+    [
+     "ortodacoltivare",
+     "https://www.ortodacoltivare.it/frutti/susino/",
+     "Distanza di trapianto 500x400 cm; Esposizione solare 5/5; Trapianto in orto da Ottobre a Febbraio; Raccolta da Giugno a Settembre."
+    ]
+   ]
+  },
+  "uva_table_grape": {
+   "national": {
+    "transplant": [
+     12,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "harvest": [
+     9,
+     10
+    ]
+   },
+   "by_area": {
+    "sud_isole": {
+     "transplant": [
+      12,
+      1,
+      2
+     ],
+     "harvest": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    }
+   },
+   "agronomic": {
+    "rows": 200,
+    "plants": 150,
+    "sun": 4
+   },
+   "refs": [
+    [
+     "ortodacoltivare",
+     "https://www.ortodacoltivare.it/frutti/vite/",
+     "Distanza di trapianto 200x150 cm; Esposizione solare 4/5; Trapianto in orto da Dicembre a Maggio; Raccolta da Settembre a Ottobre."
+    ],
+    [
+     "regione_sicilia_dpi",
+     "https://svilupporurale.regione.sicilia.it/storage/2024/12/Rev.3-Tecniche_agronomiche-OSS-GTA-con-Sommario.pdf#page=101",
+     "Vite da tavola: 'L'elevata forbice di epoca di maturazione (maggio-dicembre) [...]'; 'La messa a dimora dovrà avvenire tra dicembre e febbraio (le piante sono in riposo vegetativo)'."
+    ]
+   ]
+  },
+  "castagna_chestnut": {
+   "by_area": {
+    "nord": {
+     "harvest": [
+      9,
+      10,
+      11
+     ]
+    },
+    "centro": {
+     "harvest": [
+      9,
+      10,
+      11
+     ]
+    },
+    "sud_isole": {
+     "harvest": [
+      8,
+      9,
+      10,
+      11
+     ]
+    }
+   },
+   "refs": [
+    [
+     "dop_igp_specifications",
+     "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/details/EUGI00000013709",
+     "Disciplinare IGP Castagna Cuneo (Nord): 'Il periodo di raccolta ha inizio ai primi di settembre per concludersi in novembre.'"
+    ],
+    [
+     "dop_igp_specifications",
+     "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/details/EUGI00000013758",
+     "Disciplinare DOP Castagna di Vallerano (Centro): 'La raccolta dei frutti deve avvenire tra il 20 settembre e il 10 novembre di ogni anno.'"
+    ],
+    [
+     "dop_igp_specifications",
+     "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/details/EUGI00000013130",
+     "Disciplinare IGP Castagna di Montella (Sud): 'La maturazione ricade nell'arco del mese di ottobre e sino alla prima decade di novembre; i frutti vengono raccattati al suolo.'"
+    ],
+    [
+     "regione_sicilia_dpi",
+     "https://svilupporurale.regione.sicilia.it/storage/2024/12/Rev.3-Tecniche_agronomiche-OSS-GTA-con-Sommario.pdf#page=186",
+     "Castagno da frutto: 'La maturazione è scalare [...]; comincia dalla fine agosto con gli ibridi euro-giapponesi e prosegue con le varietà di marrone locale fino alla seconda decade di ottobre.'"
+    ]
+   ],
+   "note": [
+    "Raccolta per macro-area dai disciplinari DOP/IGP (Castagna Cuneo al Nord, Castagna di Vallerano al Centro, Castagna di Montella al Sud) e dal disciplinare della Sicilia; al Sud si usa l'unione dei due periodi. Ogni territorio rappresenta la sua macro-area (approssimazione).",
+    "Harvest per macro-area from the PDO/PGI specifications (Castagna Cuneo in the North, Castagna di Vallerano in the Centre, Castagna di Montella in the South) and the Sicilian integrated production rules; in the South the two periods are merged. Each territory stands for its macro-area (approximation)."
+   ]
+  },
+  "avocado_avocado": {
+   "by_area": {
+    "sud_isole": {
+     "harvest": [
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    }
+   },
+   "agronomic": {
+    "rows": 700,
+    "plants": 600,
+    "rows_max": 1000,
+    "plants_max": 800
+   },
+   "refs": [
+    [
+     "regione_sicilia_dpi",
+     "https://svilupporurale.regione.sicilia.it/storage/2024/12/Rev.3-Tecniche_agronomiche-OSS-GTA-con-Sommario.pdf#page=127",
+     "Avocado: 'Il sesto di impianto da utilizzare per una gestione ottimale del frutteto è di metri 7-10 tra le file e di metri 6-8 sulla fila.' 'Il momento ideale per la raccolta [...] avviene in genere tra la fine dell'inverno e l'inizio dell'estate.'"
+    ]
+   ],
+   "note": [
+    "Raccolta solo per il Sud e le Isole, dal disciplinare della Sicilia: 'tra la fine dell'inverno e l'inizio dell'estate', reso come febbraio-giugno. Nessuna fonte per Nord e Centro.",
+    "Harvest for the South and Islands only, from the Sicilian integrated production rules: 'between late winter and early summer', rendered as February-June. No source for the North and Centre."
+   ]
+  },
+  "mango_mango": {
+   "by_area": {
+    "sud_isole": {
+     "harvest": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    }
+   },
+   "agronomic": {
+    "rows": 400,
+    "plants": 500,
+    "rows_max": 500,
+    "plants_max": 600
+   },
+   "refs": [
+    [
+     "regione_sicilia_dpi",
+     "https://svilupporurale.regione.sicilia.it/storage/2024/12/Rev.3-Tecniche_agronomiche-OSS-GTA-con-Sommario.pdf#page=146",
+     "Mango: 'Il sesto di impianto da utilizzare per una gestione ottimale del frutteto è di metri 4-5 tra le file e di metri 5-6 sulla fila.' La raccolta 'avviene in genere tra l'inizio dell'estate e la fine dell'autunno.'"
+    ]
+   ],
+   "note": [
+    "Raccolta solo per il Sud e le Isole, dal disciplinare della Sicilia: 'tra l'inizio dell'estate e la fine dell'autunno', reso come giugno-novembre. Nessuna fonte per Nord e Centro.",
+    "Harvest for the South and Islands only, from the Sicilian integrated production rules: 'between early summer and late autumn', rendered as June-November. No source for the North and Centre."
+   ]
+  },
+  "banana_banana": {
+   "keep_months": true
+  },
+  "menta_mint": {
+   "national": {
+    "transplant": [
+     3,
+     4,
+     5,
+     6,
+     9,
+     10
+    ],
+    "harvest": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ]
+   },
+   "agronomic": {
+    "rows": 40,
+    "plants": 40,
+    "sun": 2
+   },
+   "refs": [
+    [
+     "ortodacoltivare",
+     "https://www.ortodacoltivare.it/erbe/menta/",
+     "Distanza di trapianto 40x40 cm; Esposizione solare 2/5; Trapianto in orto da Marzo a Giugno, da Settembre a Ottobre; Raccolta da Aprile a Novembre."
+    ]
+   ]
+  },
+  "origano_oregano": {
+   "national": {
+    "seed": [
+     2,
+     3
+    ],
+    "direct": [
+     3,
+     4,
+     5
+    ],
+    "transplant": [
+     3,
+     4,
+     5,
+     6,
+     9,
+     10
+    ],
+    "harvest": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ]
+   },
+   "agronomic": {
+    "rows": 40,
+    "plants": 40,
+    "sun": 5
+   },
+   "refs": [
+    [
+     "ortodacoltivare",
+     "https://www.ortodacoltivare.it/erbe/origano/",
+     "Distanza di trapianto 40x40 cm; Esposizione solare 5/5; Semina in semenzaio da Febbraio a Marzo; Semina in orto da Marzo a Maggio; Trapianto in orto da Marzo a Giugno, da Settembre a Ottobre; Raccolta da Aprile a Novembre."
+    ]
+   ]
+  },
+  "rosmarino_rosemary": {
+   "national": {
+    "transplant": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     9,
+     10,
+     11
+    ],
+    "harvest": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ]
+   },
+   "agronomic": {
+    "rows": 50,
+    "plants": 50,
+    "sun": 4
+   },
+   "refs": [
+    [
+     "ortodacoltivare",
+     "https://www.ortodacoltivare.it/erbe/rosmarino/",
+     "Distanza di trapianto 50x50 cm; Esposizione solare 4/5; Trapianto in orto da Febbraio a Giugno, da Settembre a Novembre; Raccolta da Gennaio a Dicembre."
+    ]
+   ]
+  },
+  "salvia_sage": {
+   "national": {
+    "transplant": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     9,
+     10,
+     11,
+     12
+    ],
+    "harvest": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ]
+   },
+   "agronomic": {
+    "rows": 50,
+    "plants": 50,
+    "sun": 4
+   },
+   "refs": [
+    [
+     "ortodacoltivare",
+     "https://www.ortodacoltivare.it/erbe/coltiva-la-salvia/",
+     "Distanza di trapianto 50x50 cm; Esposizione solare 4/5; Trapianto in orto da Febbraio a Giugno, da Settembre a Dicembre; Raccolta da Gennaio a Dicembre."
+    ]
+   ]
+  },
+  "timo_thyme": {
+   "national": {
+    "transplant": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     9,
+     10,
+     11
+    ],
+    "harvest": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ]
+   },
+   "agronomic": {
+    "rows": 80,
+    "plants": 30,
+    "sun": 4
+   },
+   "refs": [
+    [
+     "ortodacoltivare",
+     "https://www.ortodacoltivare.it/erbe/timo/",
+     "Distanza di trapianto 80x30 cm; Esposizione solare 4/5; Trapianto in orto da Febbraio a Giugno, da Settembre a Novembre; Raccolta da Gennaio a Dicembre."
+    ]
+   ]
+  },
+  "grano_duro_durum_wheat": {
+   "national": {
+    "direct": [
+     10,
+     11,
+     12
+    ],
+    "harvest": [
+     7
+    ]
+   },
+   "by_area": {
+    "sud_isole": {
+     "direct": [
+      11,
+      12
+     ]
+    }
+   },
+   "agronomic": {
+    "rows": 15,
+    "plants": 10,
+    "sun": 4
+   },
+   "approx": [
+    "Scheda di Orto da Coltivare sul grano, che tratta insieme grano tenero e duro.",
+    "Orto da Coltivare sheet on wheat, which covers common and durum wheat together."
+   ],
+   "refs": [
+    [
+     "ortodacoltivare",
+     "https://www.ortodacoltivare.it/ortaggi/grano/",
+     "Distanza di trapianto 15x10 cm; Esposizione solare 4/5; Semina in orto da Ottobre a Dicembre; Raccolta Luglio."
+    ],
+    [
+     "regione_er_dpi",
+     "https://agricoltura.regione.emilia-romagna.it/produzioni-agroalimentari/agricoltura-sostenibile/agricoltura-integrata/Collezione-dpi/dpi_2024/documenti/erbacee/norme-tecniche-frumento-tenero-e-duro-2024.pdf/@@download/file",
+     "Frumento tenero e duro (Nord): 'Si consiglia di effettuare le semine a partire dalla seconda quindicina d'ottobre'."
+    ],
+    [
+     "regione_sicilia_dpi",
+     "https://svilupporurale.regione.sicilia.it/storage/2024/12/Rev.3-Tecniche_agronomiche-OSS-GTA-con-Sommario.pdf#page=229",
+     "Frumento duro: 'L'epoca di semina è compresa tra novembre e dicembre, in relazione alle caratteristiche pedoclimatiche del territorio.'"
+    ]
+   ]
+  },
+  "avena_oat": {
+   "by_area": {
+    "nord": {
+     "direct": [
+      10,
+      11
+     ]
+    },
+    "sud_isole": {
+     "direct": [
+      11,
+      12
+     ]
+    }
+   },
+   "refs": [
+    [
+     "regione_er_dpi",
+     "https://agricoltura.regione.emilia-romagna.it/produzioni-agroalimentari/agricoltura-sostenibile/agricoltura-integrata/Collezione-dpi/dpi_2024/documenti/erbacee/norme-tecniche-avena-2024.pdf/@@download/file",
+     "Avena (Nord): 'La semina autunnale è leggermente anticipata rispetto a quella del frumento e va dalla seconda metà di ottobre alla metà di novembre. La semina primaverile può essere fatta in epoca molto precoce'."
+    ],
+    [
+     "regione_sicilia_dpi",
+     "https://svilupporurale.regione.sicilia.it/storage/2024/12/Rev.3-Tecniche_agronomiche-OSS-GTA-con-Sommario.pdf#page=210",
+     "Avena: 'L'epoca di semina è compresa tra novembre e dicembre, in relazione alle caratteristiche pedoclimatiche del territorio.'"
+    ]
+   ],
+   "note": [
+    "Semina autunnale dai disciplinari di produzione integrata dell'Emilia-Romagna (Nord) e della Sicilia (Sud). Nessuna fonte per il Centro e per i mesi di raccolta.",
+    "Autumn sowing from the integrated production rules of Emilia-Romagna (North) and Sicily (South). No source for the Centre or for harvest months."
+   ]
+  },
+  "orzo_barley": {
+   "by_area": {
+    "sud_isole": {
+     "direct": [
+      11,
+      12
+     ]
+    }
+   },
+   "agronomic": {
+    "depth": 3,
+    "depth_max": 4
+   },
+   "refs": [
+    [
+     "regione_sicilia_dpi",
+     "https://svilupporurale.regione.sicilia.it/storage/2024/12/Rev.3-Tecniche_agronomiche-OSS-GTA-con-Sommario.pdf#page=251",
+     "Orzo: 'L'epoca di semina è compresa tra novembre e dicembre [...]'; 'si procede normalmente a fila continua, con una distanza tra le fila di 18-20 cm e ad una profondità di 3-4 cm.'"
+    ]
+   ],
+   "note": [
+    "Semina dal disciplinare di produzione integrata della Sicilia (Sud e Isole); file distanti 18-20 cm, profondità 3-4 cm. Nessuna fonte per Nord e Centro né per la raccolta.",
+    "Sowing from the Sicilian integrated production rules (South and Islands); rows 18-20 cm apart, depth 3-4 cm. No source for the North and Centre or for harvest."
+   ]
+  },
+  "farro_emmer": {
+   "by_area": {
+    "centro": {
+     "direct": [
+      2,
+      3,
+      4,
+      5
+     ],
+     "harvest": [
+      7,
+      8,
+      9
+     ]
+    }
+   },
+   "refs": [
+    [
+     "dop_igp_specifications",
+     "https://www.regione.umbria.it/documents/18/9104684/disciplinare+Farro+di+Monteleone.pdf/41ac4177-89ed-47e7-a71d-80a3d7d31807",
+     "Disciplinare DOP Farro di Monteleone di Spoleto (Centro): 'viene seminato a primavera, dal 1 febbraio fino al 10 maggio'; 'La raccolta avviene nei mesi di luglio, agosto, settembre.'"
+    ],
+    [
+     "dop_igp_specifications",
+     "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/details/EUGI00000013405",
+     "Disciplinare IGP Farro della Garfagnana (Centro): 'spiccata autunnalità, ovvero un ciclo che per compiersi adeguatamente deve partire da una semina autunnale fino alla raccolta nell'estate successiva'."
+    ]
+   ],
+   "note": [
+    "Calendario del Centro dal disciplinare DOP Farro di Monteleone di Spoleto (Umbria, sopra i 700 m), con semina primaverile; il farro IGP della Garfagnana (Toscana) si semina invece in autunno e si raccoglie l'estate successiva. Nessuna fonte per Nord e Sud.",
+    "Centre calendar from the Farro di Monteleone di Spoleto PDO specification (Umbria, above 700 m), spring-sown; Garfagnana PGI emmer (Tuscany) is instead sown in autumn and harvested the following summer. No source for the North and South."
+   ]
+  },
+  "grano_saraceno_buckwheat": {
+   "by_area": {
+    "nord": {
+     "direct": [
+      6,
+      7
+     ],
+     "harvest": [
+      9,
+      10
+     ]
+    }
+   },
+   "refs": [
+    [
+     "slow_food",
+     "https://www.fondazioneslowfood.com/it/presidi-slow-food/grano-saraceno-di-terragnolo/",
+     "Presidio Grano saraceno di Terragnolo (Trentino): 'Tradizionalmente si semina dopo i Santi Pietro e Paolo, cioè dalla fine di giugno, fino alla fine di luglio.' 'il grano si raccoglie a mano a partire dalla fine di settembre'."
+    ],
+    [
+     "slow_food",
+     "https://www.fondazioneslowfood.com/it/arca-del-gusto-slow-food/grano-saraceno-della-valtellina/",
+     "Arca del Gusto, Grano saraceno della Valtellina: 'la raccolta si svolge a partire dalla seconda metà di ottobre o poco più tardi.'"
+    ]
+   ],
+   "note": [
+    "Calendario del Nord dalle schede Slow Food del grano saraceno di Terragnolo (Trentino) e della Valtellina (Lombardia). Nessuna fonte per Centro e Sud.",
+    "North calendar from the Slow Food sheets on Terragnolo (Trentino) and Valtellina (Lombardy) buckwheat. No source for the Centre and South."
+   ]
+  },
+  "riso_rice": {
+   "by_area": {
+    "nord": {
+     "direct": [
+      4,
+      5
+     ],
+     "harvest": [
+      10,
+      11
+     ]
+    }
+   },
+   "refs": [
+    [
+     "usda_fas_ipad",
+     "https://www.fas.usda.gov/sites/default/files/ipad/crop-calendars/2026-09/E4/europe_e4_1_calendar.png",
+     "Grafico 'European Union' crop calendar, riga 'Rice (Italy)': Plant aprile-maggio, Harvest ottobre-novembre (barre lette sulla griglia mensile del grafico)."
+    ],
+    [
+     "usda_fas_gain",
+     "https://apps.fas.usda.gov/newgainapi/api/report/downloadreportbyfilename?filename=Italian+Rice+Overview+2017_Rome_Italy_6-1-2017.pdf#page=2",
+     "'Rice cultivation is mostly located in Northern Italy (Piemonte, Lombardia, and Veneto regions)'."
+    ]
+   ],
+   "note": [
+    "Semina e raccolta dal calendario colturale USDA per il riso in Italia, attribuito al Nord perché la coltivazione è concentrata in Piemonte, Lombardia e Veneto (USDA GAIN 2017). Una fonte FAO per l'Europa occidentale indica la raccolta da metà settembre a fine ottobre. Nessuna fonte per Centro e Sud.",
+    "Sowing and harvest from the USDA crop calendar for rice in Italy, assigned to the North because the crop is concentrated in Piedmont, Lombardy and Veneto (USDA GAIN 2017). An FAO source for Western Europe gives harvest from mid-September to late October. No source for the Centre and South."
+   ]
+  }
+ },
+ "trees_no_sowing_depth": [
+  "albicocca_apricot",
+  "arancia_orange",
+  "avocado_avocado",
+  "cachi_persimmon",
+  "castagna_chestnut",
+  "ciliegia_cherry",
+  "clementine_clementine",
+  "fico_fig",
+  "kiwi_kiwifruit",
+  "lampone_raspberry",
+  "limone_lemon",
+  "mandarino_mandarin",
+  "mango_mango",
+  "mela_apple",
+  "melograno_pomegranate",
+  "mirtillo_blueberry",
+  "mora_blackberry",
+  "pera_pear",
+  "pesca_peach",
+  "susina_plum",
+  "uva_table_grape"
+ ],
+ "seasonality": {
+  "origano_oregano": {
+   "S": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "source": "ortodacoltivare",
+   "url": "https://www.ortodacoltivare.it/erbe/origano/",
+   "quote": "Raccolta da Aprile a Novembre."
+  },
+  "fungo_porcino_porcini_mushroom": {
+   "p": [
+    8
+   ],
+   "S": [
+    9,
+    10
+   ],
+   "f": [
+    11
+   ],
+   "source": "provincia_cuneo_funghi",
+   "url": "https://natura.provincia.cuneo.it/funghi/commestibili/boletus-edulis/",
+   "quote": "Habitat: in boschi di aghifoglie e latifoglie, da fine estate all'autunno; è il porcino autunnale per eccellenza.",
+   "rule": [
+    "'da fine estate all'autunno' reso come agosto inizio, settembre-ottobre di stagione, novembre fine",
+    "'from late summer into autumn' rendered as August early, September-October in season, November end"
+   ]
+  },
+  "fungo_pleurotus_oyster_mushroom": {
+   "S": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "source": "provincia_cuneo_funghi",
+   "url": "https://natura.provincia.cuneo.it/funghi/commestibili/pleurotus-ostreatus/",
+   "quote": "Oltre a crescere spontaneo in natura, si presta molto bene alla coltivazione, per cui lo si trova in commercio in tutte le stagioni.",
+   "rule": [
+    "prodotto coltivato, in commercio tutto l'anno (allo stato spontaneo cresce d'inverno)",
+    "cultivated product, on sale all year (in the wild it grows in winter)"
+   ]
+  }
+ },
+ "values": {
+  "cachi_persimmon": [
+   {
+    "path": "ripening_and_storage.postharvest_physiology.estimated_shelf_life_days.refrigerated_days",
+    "value": [
+     3,
+     3
+    ],
+    "source": "altroconsumo",
+    "url": "https://www.altroconsumo.it/alimentazione/fare-la-spesa/consigli/calendario-frutta-verdura/caki",
+    "quote": "Come conservare: in frigo fino a 3 giorni.",
+    "basis": [
+     "Frigorifero: al massimo 3 giorni (Altroconsumo).",
+     "Fridge: up to 3 days (Altroconsumo)."
+    ]
+   }
+  ],
+  "fico_fig": [
+   {
+    "path": "ripening_and_storage.postharvest_physiology.estimated_shelf_life_days.refrigerated_days",
+    "value": [
+     3,
+     3
+    ],
+    "source": "altroconsumo",
+    "url": "https://www.altroconsumo.it/alimentazione/fare-la-spesa/consigli/calendario-frutta-verdura/fico",
+    "quote": "Come conservare: nel ripiano meno freddo del frigo per al massimo 3 giorni.",
+    "basis": [
+     "Frigorifero: al massimo 3 giorni, nel ripiano meno freddo (Altroconsumo).",
+     "Fridge: up to 3 days, on the least cold shelf (Altroconsumo)."
+    ]
+   }
+  ],
+  "castagna_chestnut": [
+   {
+    "path": "ripening_and_storage.postharvest_physiology.estimated_shelf_life_days.refrigerated_days",
+    "value": [
+     30,
+     30
+    ],
+    "source": "altroconsumo",
+    "url": "https://www.altroconsumo.it/alimentazione/fare-la-spesa/consigli/calendario-frutta-verdura/castagna",
+    "quote": "Come conservare: in frigo nel primo ripiano dal basso per 1 mese.",
+    "basis": [
+     "Frigorifero: 1 mese, nel primo ripiano dal basso (Altroconsumo).",
+     "Fridge: 1 month, on the lowest shelf (Altroconsumo)."
+    ]
+   }
+  ],
+  "topinambur_jerusalem_artichoke": [
+   {
+    "path": "ripening_and_storage.postharvest_physiology.estimated_shelf_life_days.refrigerated_days",
+    "value": [
+     4,
+     4
+    ],
+    "source": "altroconsumo",
+    "url": "https://www.altroconsumo.it/alimentazione/fare-la-spesa/consigli/calendario-frutta-verdura/topinambur",
+    "quote": "Come conservare: nel cassetto del frigo fino a 4 giorni.",
+    "basis": [
+     "Frigorifero: fino a 4 giorni, nel cassetto (Altroconsumo).",
+     "Fridge: up to 4 days, in the crisper drawer (Altroconsumo)."
+    ]
+   }
+  ],
+  "cavolo_nero_black_kale": [
+   {
+    "path": "ripening_and_storage.ethylene_compatibility.produces_ethylene",
+    "value": false,
+    "source": "usda_hb66",
+    "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf#page=364",
+    "quote": "Greens for Cooking: 'The ethylene production rate for fresh spinach is <0.1 µL kg-1 h-1 at 20 ºC. Similar data are not available for other greens, but their ethylene production rates could reasonably be expected to be in the same general range'."
+   }
+  ],
+  "cima_di_rapa_turnip_greens": [
+   {
+    "path": "ripening_and_storage.ethylene_compatibility.produces_ethylene",
+    "value": false,
+    "source": "usda_hb66",
+    "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf#page=364",
+    "quote": "Greens for Cooking: 'The ethylene production rate for fresh spinach is <0.1 µL kg-1 h-1 at 20 ºC. Similar data are not available for other greens, but their ethylene production rates could reasonably be expected to be in the same general range'."
+   }
+  ],
+  "fagiolo_bean": [
+   {
+    "path": "ripening_and_storage.postharvest_physiology.chilling_injury.critical_temperature_c",
+    "value": 5.0,
+    "source": "usda_hb66",
+    "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf#page=241",
+    "quote": "Bean: 'Snap and pod beans are chilling sensitive [...]. Below 5 °C (41 °F), chilling injury produces a general opaque discoloration of the entire bean.'"
+   }
+  ],
+  "mela_apple": [
+   {
+    "path": "ripening_and_storage.postharvest_physiology.chilling_injury.susceptible",
+    "value": true,
+    "source": "usda_hb66",
+    "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf#page=206",
+    "quote": "Apple: 'Chilling-sensitive cultivars develop and express chilling injury symptoms (gel breakdown, flesh browning, and loss of flavor) more rapidly at 5 °C than at 0 °C.' (sensibilità che dipende dalla cultivar)"
+   }
+  ],
+  "peperoncino_chili_pepper": [
+   {
+    "path": "ripening_and_storage.ethylene_compatibility.sensitive_to_ethylene",
+    "value": true,
+    "source": "usda_hb66",
+    "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf#page=492",
+    "quote": "Pepper: 'The use of ethylene to enhance ripening or color change is not recommended because it stimulates respiration and softening [...] To maintain quality, store them away from ethylene-producing fruits and ripening rooms.'"
+   },
+   {
+    "path": "botany.plant_part_used",
+    "value": "frutto",
+    "source": "usda_hb66",
+    "url": "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf#page=492",
+    "quote": "Pepper: 'Peppers are nonclimacteric and produce very low levels of ethylene' (capitolo dedicato al frutto)."
+   }
+  ],
+  "clementine_clementine": [
+   {
+    "path": "botany.family",
+    "value": "Rutaceae",
+    "source": "wfo",
+    "url": "https://www.worldfloraonline.org/taxon/wfo-0000608241",
+    "quote": "WFO: Citrus clementina hort. (wfo-0001133206) è un nome non collocato; il genere Citrus appartiene alle Rutaceae (es. Citrus reticulata, wfo-0000608241)."
+   },
+   {
+    "path": "botany.plant_part_used",
+    "value": "frutto",
+    "source": "ortodacoltivare",
+    "url": "https://www.ortodacoltivare.it/frutti/mandarini/",
+    "quote": "Scopriamo le caratteristiche e la tecnica di coltivazione dell'albero dei mandarini o delle clementine: sono agrumi che regalano grandi soddisfazioni."
+   }
+  ],
+  "fungo_porcino_porcini_mushroom": [
+   {
+    "path": "botany.plant_part_used",
+    "value": "fungo_carpoforo",
+    "source": "provincia_cuneo_funghi",
+    "url": "https://natura.provincia.cuneo.it/funghi/commestibili/boletus-edulis/",
+    "quote": "Scheda Boletus edulis: descrizione di cappello, gambo e carne del corpo fruttifero."
+   }
+  ],
+  "avena_oat": [
+   {
+    "path": "botany.plant_part_used",
+    "value": "seme",
+    "source": "regione_er_dpi",
+    "url": "https://agricoltura.regione.emilia-romagna.it/produzioni-agroalimentari/agricoltura-sostenibile/agricoltura-integrata/Collezione-dpi/dpi_2024/documenti/erbacee/norme-tecniche-avena-2024.pdf/@@download/file",
+    "quote": "Avena: 'Si consiglia una densità di semina di circa 400 cariossidi pure e germinabili per m²'."
+   }
+  ],
+  "orzo_barley": [
+   {
+    "path": "botany.plant_part_used",
+    "value": "seme",
+    "source": "regione_er_dpi",
+    "url": "https://agricoltura.regione.emilia-romagna.it/produzioni-agroalimentari/agricoltura-sostenibile/agricoltura-integrata/Collezione-dpi/dpi_2024/documenti/erbacee/norme-tecniche-orzo-2024.pdf/@@download/file",
+    "quote": "Orzo: densità di semina espressa in cariossidi/m² (Allegato Dose di semina orzo)."
+   }
+  ],
+  "riso_rice": [
+   {
+    "path": "botany.plant_part_used",
+    "value": "seme",
+    "source": "regione_er_dpi",
+    "url": "https://agricoltura.regione.emilia-romagna.it/produzioni-agroalimentari/agricoltura-sostenibile/agricoltura-integrata/Collezione-dpi/dpi_2024/documenti/erbacee/norme-tecniche-riso-2024.pdf/@@download/file",
+    "quote": "Riso: densità di semina espressa in cariossidi/m²."
+   }
+  ]
+ }
+}

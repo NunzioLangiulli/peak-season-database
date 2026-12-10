@@ -9,11 +9,12 @@ it uses /favicon.ico. It saves:
 A uniform light background (white/very light grey) is made transparent.
 
 Better logos by hand: put a high-resolution PNG/WebP/JPG (ideally >= 256 px,
-preferably already with a transparent background) in fonti_locali/loghi_fonti/<key>.png
+preferably already with a transparent background) in local_sources/source_logos/<key>.png
 (e.g. eufic_map.png) and re-run the script: the manual file takes precedence.
 Logos belong to their respective organisations: they are used only to identify the source.
 
-Usage: python scripts/fetch_source_favicons.py
+Usage: python scripts/fetch_source_favicons.py [--only KEY ...]
+  --only KEY   process only these sources (the others keep their current logo)
 """
 import io
 import re
@@ -28,7 +29,7 @@ from PIL import Image
 ROOT = Path(__file__).resolve().parent.parent
 RAW = ROOT / "data" / "raw" / "favicons"
 OUT = ROOT / "app" / "assets" / "sources"
-MANUAL = ROOT / "fonti_locali" / "loghi_fonti"
+MANUAL = ROOT / "local_sources" / "source_logos"
 DART = ROOT / "app" / "lib" / "data" / "source_logos.g.dart"
 UA = {"User-Agent": "Mozilla/5.0 (PeakSeason favicon fetcher; non-commercial study app)"}
 
@@ -61,9 +62,17 @@ SITES = {
     "wfo": "https://www.worldfloraonline.org/",
     "gbif": "https://www.gbif.org/",
     "eea_biogeo": "https://www.eea.europa.eu/",
-    "fao_fnp77": "https://www.fao.org/",                 # logo supplied by the user (fonti_locali/loghi_fonti)
+    "fao_fnp77": "https://www.fao.org/",                 # logo supplied by the user (local_sources/source_logos)
     "englyst_1994_nsp": "https://pubs.rsc.org/en/journals/journalissues/an",   # logo supplied by the user
     "ajpcr_2018_scorzonera_inulin": "https://journals.innovareacademics.in/index.php/ajpcr",   # text logo "AJPCR" made on request (the journal has none)
+    "regione_sicilia_dpi": "https://www.regione.sicilia.it/",   # logo supplied by the user
+    "istat_coltivazioni": "https://www.istat.it/",   # logo supplied by the user (corners rounded)
+    "efsa_crop_phenology": "https://www.efsa.europa.eu/",   # logo supplied by the user
+    "verbraucherzentrale_saisonkalender": "https://www.verbraucherzentrale.de/",
+    "eu_commission_fv_calendar": "https://ec.europa.eu/",        # European Commission logo
+    "jrc_agri4cast_crop_calendars": "https://ec.europa.eu/",     # JRC is a Commission service: Commission logo
+    "jrc_agri4cast_crop_stats": "https://ec.europa.eu/",
+    "interfel_calendrier": "https://www.lesfruitsetlegumesfrais.com/",
 }
 
 
@@ -190,7 +199,7 @@ def is_dark(im):
 def make_logo(im):
     """Logo ready for the app: uniform light background made transparent, margins trimmed, 128 x 128 px centred."""
     im = clear_background(im.convert("RGBA"))
-    bbox = im.getbbox()  # toglie i margini trasparenti
+    bbox = im.getbbox()  # trims the transparent margins
     if bbox:
         im = im.crop(bbox)
     # scale small icons (16-48 px) up to 128 px too, so they fill the box
@@ -229,7 +238,12 @@ def main():
     RAW.mkdir(parents=True, exist_ok=True)
     OUT.mkdir(parents=True, exist_ok=True)
     failed = []
+    only = set(sys.argv[sys.argv.index("--only") + 1:]) if "--only" in sys.argv else None
+    if only and only - SITES.keys():
+        sys.exit(f"unknown keys: {sorted(only - SITES.keys())}")
     for key, home in SITES.items():
+        if only and key not in only:
+            continue
         manual = next((f for f in MANUAL.glob(f"{key}.*") if f.suffix.lower() in {".png", ".webp", ".jpg", ".jpeg"}), None) if MANUAL.exists() else None
         if manual:
             im = Image.open(manual)

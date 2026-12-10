@@ -67,7 +67,7 @@ def curve(m, harvest, storage):
     """Assigns early season, peak and end of season to each period; returns the new series."""
     m = list(m)
     rs = runs(m)
-    if rs is None:                                   # disponibile tutto l'anno
+    if rs is None:                                   # available all year
         hv = sorted(harvest or [])
         if hv and len(hv) < 12:                      # picco = raccolta in pieno campo
             for i in range(12):
@@ -104,6 +104,25 @@ MONTHS_EN = ["January", "February", "March", "April", "May", "June", "July", "Au
 
 def _join(xs, conj):
     return xs[0] if len(xs) == 1 else ", ".join(xs[:-1]) + f" {conj} " + xs[-1]
+
+
+def harvest_phrase(ms, lang):
+    """Harvest months in full words (user request 2026-12-10): "Raccolta a luglio", "Raccolta tra giugno e luglio",
+    "Raccolta da settembre a novembre" / "Harvested in July", "... between June and July", "... from September to November".
+    The span starts after the longest gap, so harvests across the year end read e.g. "da novembre a febbraio"."""
+    ms = sorted(set(ms))
+    names = MONTHS_IT if lang == "it" else MONTHS_EN
+    if len(ms) == 12:
+        return "Raccolta tutto l'anno" if lang == "it" else "Harvested all year round"
+    gaps = [((ms[(i + 1) % len(ms)] - ms[i]) % 12, i) for i in range(len(ms))]
+    _, last = max(gaps)
+    first, end = ms[(last + 1) % len(ms)], ms[last]
+    span = (end - first) % 12 + 1
+    a, b = names[first - 1], names[end - 1]
+    if lang == "it":
+        ad = lambda m: ("ad " if m[0] == "a" else "a ") + m
+        return f"Raccolta {ad(a)}" if span == 1 else (f"Raccolta tra {a} e {b}" if span == 2 else f"Raccolta da {a} {ad(b)}")
+    return f"Harvested in {a}" if span == 1 else (f"Harvested between {a} and {b}" if span == 2 else f"Harvested from {a} to {b}")
 
 
 def basis_text(changed, voted):
@@ -190,8 +209,8 @@ def main():
             pos = [i + 1 for i, x in enumerate(nat) if x in POS]
             if hv and pos and len(pos) > len(hv):
                 s["availability_note"] = {
-                    "it": f"Raccolta in {rng(hv, AB)}; resta di stagione per più mesi grazie alla naturale conservabilità (cantina, fruttaio o prodotto secco), senza serre riscaldate.",
-                    "en": f"Harvested in {rng(hv, AB_EN)}; it stays in season for several more months thanks to its natural keeping quality (cellar, fruit store or dried), without heated greenhouses."}
+                    "it": f"{harvest_phrase(hv, 'it')}; resta di stagione per più mesi grazie alla naturale conservabilità (cantina, fruttaio o prodotto secco), senza serre riscaldate.",
+                    "en": f"{harvest_phrase(hv, 'en')}; it stays in season for several more months thanks to its natural keeping quality (cellar, fruit store or dried), without heated greenhouses."}
                 stats["case3_notes"] += 1
             elif pos:
                 s["availability_note"] = {

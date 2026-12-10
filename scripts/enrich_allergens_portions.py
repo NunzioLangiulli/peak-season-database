@@ -36,7 +36,7 @@ def main():
         mark_enriched(it, [f"{N}.allergens_eu"])
         if EURLEX not in it["sources_by_topic"]["other_urls"]:
             it["sources_by_topic"]["other_urls"].append(EURLEX)
-        # --- porzione
+        # --- portion
         g = grp_of.get(iid) or ("frutta" if it["category"] == "frutta" else "verdure")
         grams, g_it, g_en, f_it, f_en = cfg["groups"][g]
         eq = cfg["equivalents"].get(iid) or (

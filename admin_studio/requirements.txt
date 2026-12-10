@@ -1,7 +1,7 @@
-# Peak Season Admin Studio - moduli Python necessari (Python 3.10 o successivo)
-# Installazione:  python -m pip install -r admin_studio/requirements.txt
+# Peak Season Admin Studio - required Python packages (Python 3.10 or later)
+# Install:  python -m pip install -r admin_studio/requirements.txt
 #
-# Il server web usa solo la libreria standard di Python (http.server, urllib, json, subprocess): niente Flask.
-Pillow>=11.3        # scheda Immagini: conversione delle foto scaricate in JPG; build_app_assets.py: miniature WebP
-jsonschema>=4.18    # validazione del database dopo ogni salvataggio (scripts/validate_db.py)
-requests>=2.32.4    # importato da scripts/common.py
+# The web server uses only the Python standard library (http.server, urllib, json, subprocess): no Flask.
+Pillow>=11.3        # Images tab: converts downloaded photos to JPG; build_app_assets.py: WebP thumbnails
+jsonschema>=4.18    # validates the database after every save (scripts/validate_db.py)
+requests>=2.32.4    # imported by scripts/common.py

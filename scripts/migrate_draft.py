@@ -106,13 +106,13 @@ def sources_block(ix, from_draft):
     b = ix["botany_check"]
     local = []
     if s.get("odc_pdf_row"):
-        local += ["fonti_locali/odc-tabella-nord.pdf", "fonti_locali/odc-tabella-centro.pdf", "fonti_locali/odc-tabella-sud.pdf"]
+        local += ["local_sources/odc-tabella-nord.pdf", "local_sources/odc-tabella-centro.pdf", "local_sources/odc-tabella-sud.pdf"]
     if s.get("wwf_row"):
-        local.append("fonti_locali/Calendario-della-Frutta-e-Verdura-di-Stagione.pdf")
+        local.append("local_sources/Calendario-della-Frutta-e-Verdura-di-Stagione.pdf")
     if s.get("greenpeace_name"):
-        local.append("fonti_locali/calendario-frutta-e-verdura-di-stagione_greenpeace.pdf")
+        local.append("local_sources/calendario-frutta-e-verdura-di-stagione_greenpeace.pdf")
     if s.get("biosuisse_row"):
-        local.append("fonti_locali/BioSuisse-calendariostagionale-2026-11-01.pdf")
+        local.append("local_sources/BioSuisse-calendariostagionale-2026-11-01.pdf")
     post = [u for u in [(s.get("uc_davis") or {}).get("url"), s["usda_hb66"]["url"]] if u]
     bot = [u for u in [b["eppo"].get("url"), (b.get("wfo") or {}).get("url"), (b.get("gbif") or {}).get("url")] if u]
     return {

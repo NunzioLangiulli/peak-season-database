@@ -1,5 +1,5 @@
 {
- "_doc": "Glossario dell'app (icona '?'). Ogni voce: term, short (una riga, per il tooltip), text (spiegazione breve ma completa), sources (chiavi di metadata.official_sources), see_also, keywords (parole che, trovate nei testi di un alimento, generano il rimando in item.help_refs). Testi scritti per questo progetto sulla base delle fonti indicate.",
+ "_doc": "App glossary ('?' icon). Each entry: term, short (one line, for the tooltip), text (short but complete explanation), sources (metadata.official_sources keys), see_also, keywords (words that, found in a product's texts, create the link in item.help_refs). Texts written for this project from the listed sources. section_links (optional): words of the text that open a section of the product page [{text {it,en}, field}].",
  "entries": [
   {
    "id": "climacteric",
@@ -318,12 +318,12 @@
     "en": "Seasonality states"
    },
    "short": {
-    "it": "Primizia, di stagione, piena stagione, fine stagione, fuori stagione.",
-    "en": "Early, in season, peak, end of season, out of season."
+    "it": "Primizia, di stagione, piena stagione, fine stagione, da conservazione, fuori stagione.",
+    "en": "Early, in season, peak, end of season, from storage, out of season."
    },
    "text": {
-    "it": "Per ogni mese il database indica se il prodotto è una primizia, di stagione, al picco della stagione, a fine stagione o fuori stagione. \nUn prodotto viene caregorizzato come 'Di stagione' se almeno metà delle fonti lo indica tale; come 'Primizia' o 'Fine stagione' se lo indica una parte delle fonti prima o dopo il periodo di stagione, oppure se una fonte lo dichiara esplicitamente. L'etichetta  'Al Picco' viene assegnata solo nei mesi centrali di un periodo in cui il prodotto è 'Di stagione' per almeno tre mesi secondo almeno due fonti disponibili.",
-    "en": "For each month the database says whether the produce is early season, in season, at peak, at the end of the season or out of season. \nA product is categorized as 'In season' if at least half of the sources classify it as such; it is labeled 'Early season' or 'End of season' if some sources indicate it falls before or after the main in-season period, or if a source explicitly states this. The label 'Peak season' is assigned only during the central months of a period in which the product is 'In season' for at least three months, according to at least two available sources."
+    "it": "Per ogni mese il database indica se il prodotto è una primizia, di stagione, al picco della stagione, a fine stagione, da conservazione o fuori stagione. \nUn prodotto viene categorizzato come 'Di stagione' se almeno metà delle fonti lo indica tale; come 'Primizia' o 'Fine stagione' se lo indica una parte delle fonti prima o dopo il periodo di stagione, oppure se una fonte lo dichiara esplicitamente. L'etichetta 'Al Picco' viene assegnata solo nei mesi centrali di un periodo in cui il prodotto è 'Di stagione' per almeno tre mesi secondo almeno due fonti disponibili.\nDa conservazione indica i mesi in cui il prodotto non si raccoglie più, ma si trova ancora quello stagionale dell'ultima raccolta, perché si conserva a lungo (in cantina, in magazzino, in cella frigorifera o come prodotto secco), senza serre riscaldate né importazioni.",
+    "en": "For each month the database says whether the produce is early season, in season, at peak, at the end of the season, from storage or out of season. \nA product is categorized as 'In season' if at least half of the sources classify it as such; it is labeled 'Early season' or 'End of season' if some sources indicate it falls before or after the main in-season period, or if a source explicitly states this. The label 'Peak season' is assigned only during the central months of a period in which the product is 'In season' for at least three months, according to at least two available sources.\nFrom storage marks the months when the produce is no longer harvested, but seasonal produce from the last harvest is still available because it keeps for a long time (in a cellar, a store, a cold room or dried), without heated greenhouses or imports."
    }
   },
   {
@@ -414,7 +414,7 @@
     "en": "Garden work months by area."
    },
    "text": {
-    "it": "Il calendario dell'orto mostra i mesi dei lavori per Nord, Centro e Sud Italia:\n•Ssemina in semenzaio: si semina al riparo e poi si trapianta\n• Semina diretta: si semina in piena terra\n• Trapianto: si mette a dimora la piantina\n• Raccolta: i mesi in cui si raccoglie\nI mesi vengono dalle tabelle e dalle schede di coltivazione di Orto da Coltivare. Per alcuni alberi da frutto, erbe perenni e cereali sono indicativi.",
+    "it": "Il calendario dell'orto mostra i mesi dei lavori per Nord, Centro e Sud Italia:\n• Semina in semenzaio: si semina al riparo e poi si trapianta\n• Semina diretta: si semina in piena terra\n• Trapianto: si mette a dimora la piantina\n• Raccolta: i mesi in cui si raccoglie\nI mesi vengono dalle tabelle e dalle schede di coltivazione di Orto da Coltivare. Per alcuni alberi da frutto, erbe perenni e cereali sono indicativi.",
     "en": "The garden calendar shows the work months for North, Centre and South Italy:\n• Seedbed sowing: sow under cover, then transplant\n• Direct sowing: sow straight in the ground\n• Transplanting: plant out the seedling\n• Harvest: the months when it is picked\nMonths come from Orto da Coltivare's tables and growing guides. For some fruit trees, perennial herbs and grains they are indicative."
    }
   },
@@ -439,6 +439,37 @@
     "it": "Esempio: parte edibile 34% significa che su 1 kg di carciofi se ne mangiano 340 g; il resto sono scarti (foglie esterne, gambo). Tutti i valori nutrizionali sono riferiti a 100 g di parte edibile, come nelle tabelle CREA e BDA-IEO. Il calcolatore Quanto Comprarne, nella lista della spesa, serve quando una ricetta indica la quantità di prodotto da usare: scrivi la parte edibile e ti dice quanto comprarne. Funziona anche al contrario: dal peso acquistato ricavi la parte edibile.",
     "en": "Example: an edible portion of 34% means that out of 1 kg of artichokes 340 g are eaten; the rest is waste (outer leaves, stem). All nutrition values refer to 100 g of edible portion, as in the CREA and BDA-IEO tables. The How Much to Buy calculator in the shopping list helps when a recipe gives the quantity of product to use: enter the edible part and it tells you how much to buy. It also works backwards: from the weight bought you get the edible part."
    }
+  },
+  {
+   "id": "edible_parts",
+   "sources": [
+    "usda_sr28",
+    "usda_hb66"
+   ],
+   "see_also": [
+    "edible_portion"
+   ],
+   "term": {
+    "it": "Cosa si mangia",
+    "en": "What you eat"
+   },
+   "short": {
+    "it": "La parte del prodotto che si mangia e quella che di solito si scarta.",
+    "en": "The part of the product that is eaten and the part usually discarded."
+   },
+   "text": {
+    "it": "«Si mangia» viene dal manuale USDA Handbook 66, che descrive la parte edibile di ogni prodotto. «Di solito si scarta» viene dalla banca dati USDA SR28, che elenca le parti tolte prima del consumo (es. buccia, torsolo, semi). È lo scarto abituale all'acquisto: alcune di queste parti si possono comunque riusare, come suggerisce la sezione Antispreco.",
+    "en": "\"What you eat\" comes from the USDA Handbook 66, which describes the edible part of each product. \"Usually discarded\" comes from the USDA SR28 database, which lists the parts removed before eating (e.g. peel, core, seeds). It is the usual waste at purchase: some of these parts can still be reused, as the Zero Waste section suggests."
+   },
+   "section_links": [
+    {
+     "text": {
+      "it": "Antispreco",
+      "en": "Zero Waste"
+     },
+     "field": "nutrition_and_sustainability.culinary_waste_reduction"
+    }
+   ]
   },
   {
    "id": "available_carbohydrates",
@@ -964,6 +995,51 @@
    "text": {
     "it": "Ogni scheda elenca le fonti da cui vengono i dati e alcuni link per approfondire:\n• fonti: banche dati nutrizionali, manuali di conservazione, calendari di stagione, registri ufficiali;\n• link utili: schede di coltivazione, proprietà, prodotti tipici e altre pagine dedicate al prodotto.\nLe fonti sono scelte tra enti pubblici, università, banche dati scientifiche e associazioni riconosciute, e per ogni dato il database indica da dove viene.\n\nI link aprono siti esterni, che non fanno parte dell'app: contenuti e disponibilità dipendono dai rispettivi editori.",
     "en": "Each page lists the sources its data come from and some links to learn more:\n• sources: nutrition databases, storage handbooks, seasonal calendars, official registers;\n• useful links: growing guides, properties, traditional products and other pages about the product.\nSources are chosen among public bodies, universities, scientific databases and recognised associations, and for every value the database records where it comes from.\n\nThe links open external websites, which are not part of the app: their content and availability depend on their publishers."
+   }
+  },
+  {
+   "id": "production_italy",
+   "sources": [
+    "istat_coltivazioni",
+    "jrc_agri4cast_crop_stats"
+   ],
+   "see_also": [
+    "italy_macro_areas"
+   ],
+   "term": {
+    "it": "Dove Si Coltiva",
+    "en": "Where It Is Grown"
+   },
+   "short": {
+    "it": "Quanta parte della produzione italiana viene da ogni area e regione (ISTAT 2025).",
+    "en": "How much of Italian production comes from each area and region (ISTAT 2025)."
+   },
+   "text": {
+    "it": "Le percentuali dicono quanta parte della produzione italiana, in tonnellate, viene da ciascuna macro-area (Nord, Centro, Sud e Isole) e dalle regioni che ne producono di più. I dati sono le statistiche ufficiali ISTAT sulle coltivazioni del 2025; quando ISTAT separa piena aria e serra, le due voci sono sommate.",
+    "en": "The percentages show how much of Italian production, in tonnes, comes from each macro-area (North, Centre, South and Islands) and from the regions that produce the most. The data are ISTAT's official crop statistics for 2025; when ISTAT lists open field and greenhouse apart, the two are added together."
+   }
+  },
+  {
+   "id": "field_phenology",
+   "sources": [
+    "efsa_crop_phenology"
+   ],
+   "see_also": [
+    "sowing_transplant",
+    "eufic_zones",
+    "italy_macro_areas"
+   ],
+   "term": {
+    "it": "Fasi in Campo",
+    "en": "Field Growth Stages"
+   },
+   "short": {
+    "it": "Mesi di semina, fioritura e raccolta osservati in prove di campo (EFSA).",
+    "en": "Sowing, flowering and harvest months seen in field trials (EFSA)."
+   },
+   "text": {
+    "it": "Le osservazioni sono state raccolte da Wageningen University & Research per l'Autorità Europea per la Sicurezza Alimentare (EFSA). Le fasi seguono la scala internazionale BBCH: semina o piantagione, emergenza (la piantina spunta dal terreno), fioritura, maturazione piena, raccolta.",
+    "en": "The observations were collected by Wageningen University & Research for the European Food Safety Authority (EFSA). The stages follow the international BBCH scale: sowing or planting, emergence (the seedling comes up through the soil), flowering, full ripeness, harvest."
    }
   }
  ]

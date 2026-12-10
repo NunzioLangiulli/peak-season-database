@@ -43,6 +43,8 @@ FIELD_HELP = {
     "seasonality.eufic_climatic_zones": ["eufic_zones", "seasonality_states"],
     "seasonality.estimates": ["seasonality_estimate", "eufic_zones", "italy_macro_areas"],
     "agricultural_calendar_italy": ["sowing_transplant"],
+    "production_italy": ["production_italy", "italy_macro_areas"],
+    "field_phenology": ["field_phenology", "sowing_transplant"],
     "nutrition_and_sustainability.edible_portion_percentage": ["edible_portion"],
     "nutrition_and_sustainability.macros_per_100g.carbs_g": ["available_carbohydrates"],
     "nutrition_and_sustainability.vitamins": ["nrv"],
@@ -61,6 +63,7 @@ FIELD_HELP = {
     "botany.varieties_registered_italy": ["scientific_name"],
     "botany.eppo_code": ["scientific_name"],
     "sources_by_topic.useful_links": ["useful_links"],
+    "nutrition_and_sustainability.edible_parts": ["edible_parts", "edible_portion"],
 }
 TEXT_FIELDS = ["buying_guide.shopping_list_preview", "buying_guide.detailed_selection", "ripening_and_storage.storage_instructions",
                "ripening_and_storage.postharvest_physiology.chilling_injury.symptoms", "nutrition_and_sustainability.health_benefits_and_curiosities",
@@ -94,7 +97,10 @@ def main():
                                "sources": [{"key": s, "name": src.get(s, {}).get("name"), "url": src.get(s, {}).get("url")} for s in e["sources"]],
                                "see_also": e.get("see_also", []),
                                # optional very short line shown on the product page before the "?" (the app falls back to short)
-                               **({"footnote": e["footnote"]} if e.get("footnote") else {})} for e in gl}
+                               **({"footnote": e["footnote"]} if e.get("footnote") else {}),
+                               # optional words of the text that open a section of the product page: [{text {it,en}, field}]
+                               # (the app links them only when the product has that field) (2026-12-08)
+                               **({"section_links": e["section_links"]} if e.get("section_links") else {})} for e in gl}
     # groups written by later scripts (botany.family by build_app_support_metadata.py) are kept, so the order of reruns
     # does not matter
     kept = {k: v for k, v in (m.get("vocabulary") or {}).items() if k not in VOCAB and k in ("botany.family",)}

@@ -58,7 +58,7 @@ def links(it):
 def item_detail(iid):
     it = next((x for x in _db()["items"] if x["id"] == iid), None)
     if not it:
-        return {"error": "prodotto non trovato"}
+        return {"error": "product not found"}
     im = it["images"]
     det = {d["filename"]: d for d in im.get("image_details") or []}
     manual = load_json(MANUAL) if MANUAL.exists() else {}
@@ -165,7 +165,7 @@ def resolve(url):
             parts = path.split("/")
             name = parts[-2] if "/thumb/" in path else parts[-1]
             return _commons("File:" + name)
-        if "media" in u.fragment:                   # .../wiki/Pagina#/media/File:Nome.jpg
+        if "media" in u.fragment:                   # .../wiki/Page#/media/File:Name.jpg
             return _commons("File:" + urllib.parse.unquote(u.fragment).split("File:", 1)[1])
     info = {"image_url": url, "source_url": url, "author": None, "license": None, "license_url": None,
             "provider": "usda_ars" if "usda.gov" in host else "user"}

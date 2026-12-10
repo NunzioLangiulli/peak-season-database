@@ -1,5 +1,5 @@
 {
-  "_doc": "Valori della bozza originale (v1.0.0, 2026-11-02) non riportati in database.json, con il motivo nelle note di ciascun alimento. La bozza completa è in data/_backup_bozza_2026-11-04/.",
+  "_doc": "Values of the original draft (v1.0.0, 2026-11-02) not carried into database.json; the reason is in each product's notes. The full draft is in data/_backup_bozza_2026-11-04/.",
   "items": {
     "aglio_garlic": {
       "images.image_details": [
@@ -231,7 +231,8 @@
       "agricultural_calendar_italy.sud_isole.cultivation_notes": {
         "it": "Raccolta anticipata a maggio-giugno quando le foglie ingialliscono per 2/3.",
         "en": "Early harvest in May-June when leaves turn yellow by two thirds."
-      }
+      },
+      "agricultural_calendar_italy.agronomic_params.lunar_phase_advice": "fase_calante"
     },
     "asparago_asparagus": {
       "images.image_details": [
@@ -466,7 +467,8 @@
       "ripening_and_storage.postharvest_physiology.estimated_shelf_life_days.room_temp_days": [
         1,
         2
-      ]
+      ],
+      "agricultural_calendar_italy.agronomic_params.lunar_phase_advice": "fase_calante"
     },
     "carciofo_artichoke": {
       "images.image_details": [
@@ -699,7 +701,8 @@
         "it": "Ciclo rifiorente autunno-invernale (Spinoso Sardo e Violetto di Sicilia). Raccolte continuative da novembre a maggio.",
         "en": "Autumn-winter reflowering cycle (Spinoso Sardo, Violetto). Continuous harvest from November to May."
       },
-      "ripening_and_storage.postharvest_physiology.estimated_shelf_life_days.in_freezer_months": 10
+      "ripening_and_storage.postharvest_physiology.estimated_shelf_life_days.in_freezer_months": 10,
+      "agricultural_calendar_italy.agronomic_params.lunar_phase_advice": "fase_crescente"
     },
     "carota_carrot": {
       "images.image_details": [
@@ -935,7 +938,8 @@
       "ripening_and_storage.postharvest_physiology.estimated_shelf_life_days.room_temp_days": [
         7,
         10
-      ]
+      ],
+      "agricultural_calendar_italy.agronomic_params.lunar_phase_advice": "fase_calante"
     },
     "barbabietola_beetroot": {
       "images.image_details": [
@@ -1170,7 +1174,8 @@
       "agricultural_calendar_italy.sud_isole.cultivation_notes": {
         "it": "Semina autunnale per raccolte invernali e primaverili. Mantenere terreno fresco con pacciamatura.",
         "en": "Autumn sowing for winter and spring harvests. Keep soil cool with organic mulching."
-      }
+      },
+      "agricultural_calendar_italy.agronomic_params.lunar_phase_advice": "fase_calante"
     },
     "bietola_da_coste_swiss_chard": {
       "images.image_details": [
@@ -1409,7 +1414,9 @@
       "ripening_and_storage.postharvest_physiology.estimated_shelf_life_days.room_temp_days": [
         1,
         2
-      ]
+      ],
+      "agricultural_calendar_italy.agronomic_params.lunar_phase_advice": "fase_calante",
+      "ripening_and_storage.postharvest_physiology.estimated_shelf_life_days.in_freezer_months": 8
     },
     "bietola_da_taglio_leaf_beet": {
       "images.image_details": [
@@ -1873,7 +1880,29 @@
         "it": "Imbianchimento obbligatorio tramite interramento per eliminare l'amaro.",
         "en": "Blanching by trenching is mandatory to remove bitter astringency."
       },
-      "ripening_and_storage.postharvest_physiology.chilling_injury.critical_temperature_c": -0.5
+      "ripening_and_storage.postharvest_physiology.chilling_injury.critical_temperature_c": -0.5,
+      "agricultural_calendar_italy.agronomic_params.lunar_phase_advice": "fase_crescente",
+      "ripening_and_storage.ethylene_compatibility.produces_ethylene": false,
+      "ripening_and_storage.ethylene_compatibility.sensitive_to_ethylene": true,
+      "ripening_and_storage.postharvest_physiology.chilling_injury.susceptible": false,
+      "ripening_and_storage.postharvest_physiology.chilling_injury.symptoms": {
+        "it": "Non sensibile ai danni da freddo: va conservato il più freddo possibile senza congelare.",
+        "en": "Not chilling-sensitive: store as cold as possible without freezing."
+      },
+      "ripening_and_storage.postharvest_physiology.estimated_shelf_life_days.in_freezer_months": 6,
+      "ripening_and_storage.postharvest_physiology.estimated_shelf_life_days.refrigerated_days": [
+        14,
+        21
+      ],
+      "ripening_and_storage.postharvest_physiology.estimated_shelf_life_days.room_temp_days": [
+        4,
+        7
+      ],
+      "ripening_and_storage.postharvest_physiology.optimal_humidity_percent.max": 98,
+      "ripening_and_storage.postharvest_physiology.optimal_humidity_percent.min": 95,
+      "ripening_and_storage.postharvest_physiology.optimal_temperature_c.max": 2.0,
+      "ripening_and_storage.postharvest_physiology.optimal_temperature_c.min": 0.0,
+      "ripening_and_storage.postharvest_physiology.respiration_rate_class": "moderate"
     },
     "cavoletto_di_bruxelles_brussels_sprout": {
       "images.image_details": [
@@ -2110,7 +2139,8 @@
       "texts_hb_before_sync": [
         "Per 100 g sono ricchi di vitamina C (circa il fabbisogno giornaliero), folati e vitamina B6 e fonte di vitamina A e potassio. Come gli altri cavoli contengono glucosinolati, responsabili del gusto amarognolo.",
         "Per 100 g they are high in vitamin C (about the daily requirement), folate and vitamin B6 and a source of vitamin A and potassium. Like other cabbages they contain glucosinolates, responsible for their slightly bitter taste."
-      ]
+      ],
+      "agricultural_calendar_italy.agronomic_params.lunar_phase_advice": "fase_calante"
     },
     "cavolfiore_cauliflower": {
       "images.image_details": [
@@ -2343,7 +2373,8 @@
       "ripening_and_storage.postharvest_physiology.estimated_shelf_life_days.room_temp_days": [
         2,
         3
-      ]
+      ],
+      "agricultural_calendar_italy.agronomic_params.lunar_phase_advice": "fase_calante"
     },
     "broccolo_broccoli": {
       "images.image_details": [
@@ -2579,7 +2610,8 @@
       "ripening_and_storage.postharvest_physiology.estimated_shelf_life_days.room_temp_days": [
         1,
         2
-      ]
+      ],
+      "agricultural_calendar_italy.agronomic_params.lunar_phase_advice": "fase_calante"
     },
     "cavolo_cappuccio_cabbage": {
       "images.image_details": [
@@ -2815,7 +2847,8 @@
       "ripening_and_storage.postharvest_physiology.estimated_shelf_life_days.room_temp_days": [
         7,
         14
-      ]
+      ],
+      "agricultural_calendar_italy.agronomic_params.lunar_phase_advice": "fase_calante"
     },
     "cavolo_nero_black_kale": {
       "images.image_details": [
@@ -3048,7 +3081,8 @@
       "ripening_and_storage.postharvest_physiology.estimated_shelf_life_days.room_temp_days": [
         2,
         3
-      ]
+      ],
+      "agricultural_calendar_italy.agronomic_params.lunar_phase_advice": "fase_calante"
     },
     "cavolo_rapa_kohlrabi": {
       "images.image_details": [
@@ -3281,7 +3315,8 @@
       "ripening_and_storage.postharvest_physiology.estimated_shelf_life_days.room_temp_days": [
         5,
         7
-      ]
+      ],
+      "agricultural_calendar_italy.agronomic_params.lunar_phase_advice": "fase_calante"
     },
     "cavolo_verza_savoy_cabbage": {
       "images.image_details": [
@@ -3517,7 +3552,8 @@
       "ripening_and_storage.postharvest_physiology.estimated_shelf_life_days.room_temp_days": [
         7,
         10
-      ]
+      ],
+      "agricultural_calendar_italy.agronomic_params.lunar_phase_advice": "fase_calante"
     },
     "cece_chickpea": {
       "images.image_details": [
@@ -3764,7 +3800,8 @@
       "texts_hb_before_sync": [
         "Valori per i ceci secchi: per 100 g sono ricchi di folati, rame, fosforo, ferro, potassio, magnesio, zinco, vitamina B6 e tiamina e ad alto contenuto di proteine e fibre. Abbinati ai cereali forniscono proteine di buona qualità.",
         "Values for dried chickpeas: per 100 g they are high in folate, copper, phosphorus, iron, potassium, magnesium, zinc, vitamin B6 and thiamin, and high in protein and fibre. Combined with grains they provide good-quality protein."
-      ]
+      ],
+      "agricultural_calendar_italy.agronomic_params.lunar_phase_advice": "fase_crescente"
     },
     "cetriolo_cucumber": {
       "images.image_details": [
@@ -4001,7 +4038,8 @@
       "ripening_and_storage.postharvest_physiology.estimated_shelf_life_days.room_temp_days": [
         3,
         5
-      ]
+      ],
+      "agricultural_calendar_italy.agronomic_params.lunar_phase_advice": "fase_crescente"
     },
     "cicoria_da_cespo_chicory": {
       "images.image_details": [
@@ -4468,7 +4506,8 @@
         1,
         2
       ],
-      "ripening_and_storage.postharvest_physiology.estimated_shelf_life_days.in_freezer_months": 6
+      "ripening_and_storage.postharvest_physiology.estimated_shelf_life_days.in_freezer_months": 6,
+      "agricultural_calendar_italy.agronomic_params.lunar_phase_advice": "fase_calante"
     },
     "cima_di_rapa_turnip_greens": {
       "images.image_details": [
@@ -4706,7 +4745,8 @@
       "ripening_and_storage.postharvest_physiology.estimated_shelf_life_days.room_temp_days": [
         1,
         2
-      ]
+      ],
+      "agricultural_calendar_italy.agronomic_params.lunar_phase_advice": "fase_crescente"
     },
     "cipolla_estiva_summer_onion": {
       "images.image_details": [
@@ -4937,7 +4977,8 @@
       "agricultural_calendar_italy.sud_isole.cultivation_notes": {
         "it": "Le cipolle estive contengono più acqua e zuccheri e hanno tunica più sottile.",
         "en": "Summer cultivars are sweeter, juicier with thinner protective skins."
-      }
+      },
+      "agricultural_calendar_italy.agronomic_params.lunar_phase_advice": "fase_calante"
     },
     "cipolla_invernale_winter_onion": {
       "images.image_details": [
@@ -5175,7 +5216,8 @@
       "agricultural_calendar_italy.sud_isole.cultivation_notes": {
         "it": "Varietà da serbo a tunica spessa adatte a lunghissima conservazione invernale in trecce.",
         "en": "Thick-skinned storage varieties perfectly suited for winter braided storage."
-      }
+      },
+      "agricultural_calendar_italy.agronomic_params.lunar_phase_advice": "fase_calante"
     },
     "fagiolo_bean": {
       "images.image_details": [
@@ -5410,7 +5452,8 @@
       "ripening_and_storage.postharvest_physiology.estimated_shelf_life_days.room_temp_days": [
         365,
         540
-      ]
+      ],
+      "agricultural_calendar_italy.agronomic_params.lunar_phase_advice": "fase_crescente"
     },
     "fagiolino_green_bean": {
       "images.image_details": [
@@ -5648,7 +5691,8 @@
       "ripening_and_storage.postharvest_physiology.estimated_shelf_life_days.room_temp_days": [
         2,
         3
-      ]
+      ],
+      "agricultural_calendar_italy.agronomic_params.lunar_phase_advice": "fase_crescente"
     },
     "fava_broad_bean": {
       "images.image_details": [
@@ -5895,7 +5939,8 @@
       "ripening_and_storage.postharvest_physiology.chilling_injury.symptoms": {
         "it": "Non sensibile ai danni da freddo: va conservato il più freddo possibile senza congelare.",
         "en": "Not chilling-sensitive: store as cold as possible without freezing."
-      }
+      },
+      "agricultural_calendar_italy.agronomic_params.lunar_phase_advice": "fase_crescente"
     },
     "finocchio_fennel": {
       "images.image_details": [
@@ -6147,7 +6192,8 @@
       "texts_hb_before_sync": [
         "Molto povero di calorie e ricco d'acqua, per 100 g è ricco di folati e fonte di potassio e vitamina C. Il caratteristico aroma di anice viene dall'anetolo.",
         "Very low in calories and rich in water, per 100 g it is high in folate and a source of potassium and vitamin C. Its characteristic aniseed aroma comes from anethole."
-      ]
+      ],
+      "agricultural_calendar_italy.agronomic_params.lunar_phase_advice": "fase_calante"
     },
     "lattuga_da_cespo_head_lettuce": {
       "images.image_details": [
@@ -6397,7 +6443,8 @@
       "texts_hb_before_sync": [
         "Ricca d'acqua e povera di calorie, per 100 g è ricca di folati, vitamina C e potassio e fonte di vitamina A (caroteni). Le foglie esterne, più verdi, contengono più caroteni di quelle interne.",
         "Watery and low in calories, per 100 g it is high in folate, vitamin C and potassium and a source of vitamin A (carotenes). The greener outer leaves contain more carotenes than the inner ones."
-      ]
+      ],
+      "agricultural_calendar_italy.agronomic_params.lunar_phase_advice": "fase_calante"
     },
     "lattuga_da_taglio_leaf_lettuce": {
       "images.image_details": [
@@ -6636,7 +6683,8 @@
       "texts_hb_before_sync": [
         "Povera di calorie, per 100 g è ricca di vitamina C e folati e fonte di vitamina A (caroteni). Si raccoglie a più riprese, tagliando le foglie e lasciando ricrescere la pianta.",
         "Low in calories, per 100 g it is high in vitamin C and folate and a source of vitamin A (carotenes). It is harvested repeatedly by cutting the leaves and letting the plant regrow."
-      ]
+      ],
+      "agricultural_calendar_italy.agronomic_params.lunar_phase_advice": "fase_calante"
     },
     "lenticchia_lentil": {
       "images.image_details": [
@@ -6880,7 +6928,8 @@
       "texts_hb_before_sync": [
         "Valori per le lenticchie secche: per 100 g sono ricche di rame, vitamina B6, ferro, folati, fosforo, potassio, tiamina, zinco e magnesio e fonte di selenio, con molte proteine e fibre. La vitamina C (ad esempio un po' di limone o di verdure crude) aiuta l'assorbimento del ferro vegetale.",
         "Values for dried lentils: per 100 g they are high in copper, vitamin B6, iron, folate, phosphorus, potassium, thiamin, zinc and magnesium and a source of selenium, with plenty of protein and fibre. Vitamin C (for example a little lemon or raw vegetables) helps absorb plant iron."
-      ]
+      ],
+      "agricultural_calendar_italy.agronomic_params.lunar_phase_advice": "fase_crescente"
     },
     "melanzana_eggplant": {
       "images.image_details": [
@@ -7132,7 +7181,8 @@
       "agricultural_calendar_italy.sud_isole.cultivation_notes": {
         "it": "Esige temperature elevate e terreno fertile; cimare per favorire l'ingrossamento dei frutti migliori.",
         "en": "Requires warm summer heat and fertile soil; prune lateral shoots for larger uniform fruits."
-      }
+      },
+      "agricultural_calendar_italy.agronomic_params.lunar_phase_advice": "fase_crescente"
     },
     "pastinaca_parsnip": {
       "images.image_details": [
@@ -7368,7 +7418,8 @@
       "ripening_and_storage.postharvest_physiology.estimated_shelf_life_days.room_temp_days": [
         7,
         14
-      ]
+      ],
+      "agricultural_calendar_italy.agronomic_params.lunar_phase_advice": "fase_calante"
     },
     "patata_potato": {
       "images.image_details": [
@@ -7603,7 +7654,8 @@
       "texts_hb_before_sync": [
         "È ricca di carboidrati complessi e per 100 g è ricca di vitamina B6 e potassio e fonte di vitamina C, folati, niacina e rame. Cotta e raffreddata sviluppa amido resistente, che si comporta come una fibra.",
         "It is rich in complex carbohydrates and per 100 g high in vitamin B6 and potassium and a source of vitamin C, folate, niacin and copper. Cooked and cooled it develops resistant starch, which behaves like fibre."
-      ]
+      ],
+      "agricultural_calendar_italy.agronomic_params.lunar_phase_advice": "fase_calante"
     },
     "peperone_bell_pepper": {
       "images.image_details": [
@@ -7841,7 +7893,8 @@
       "ripening_and_storage.postharvest_physiology.estimated_shelf_life_days.room_temp_days": [
         2,
         4
-      ]
+      ],
+      "agricultural_calendar_italy.agronomic_params.lunar_phase_advice": "fase_crescente"
     },
     "pisello_pea": {
       "images.image_details": [
@@ -8081,7 +8134,8 @@
       "ripening_and_storage.postharvest_physiology.chilling_injury.symptoms": {
         "it": "Non sensibile ai danni da freddo: va conservato il più freddo possibile senza congelare.",
         "en": "Not chilling-sensitive: store as cold as possible without freezing."
-      }
+      },
+      "agricultural_calendar_italy.agronomic_params.lunar_phase_advice": "fase_crescente"
     },
     "pomodoro_tomato": {
       "images.image_details": [
@@ -8322,7 +8376,8 @@
       "agricultural_calendar_italy.sud_isole.cultivation_notes": {
         "it": "Richiede tutori e sfemminellatura regolare (rimozione getti ascellari) per concentrare la linfa sui grappoli principali.",
         "en": "Needs sturdy stakes and regular pruning of suckers to channel energy into large sweet fruit clusters."
-      }
+      },
+      "agricultural_calendar_italy.agronomic_params.lunar_phase_advice": "fase_crescente"
     },
     "porro_leek": {
       "images.image_details": [
@@ -8565,7 +8620,8 @@
       "ripening_and_storage.postharvest_physiology.estimated_shelf_life_days.room_temp_days": [
         5,
         7
-      ]
+      ],
+      "agricultural_calendar_italy.agronomic_params.lunar_phase_advice": "fase_calante"
     },
     "radicchio_radicchio": {
       "images.image_details": [
@@ -8808,7 +8864,8 @@
       "ripening_and_storage.postharvest_physiology.estimated_shelf_life_days.room_temp_days": [
         2,
         3
-      ]
+      ],
+      "agricultural_calendar_italy.agronomic_params.lunar_phase_advice": "fase_calante"
     },
     "rapa_turnip": {
       "images.image_details": [
@@ -9053,7 +9110,8 @@
       "ripening_and_storage.postharvest_physiology.estimated_shelf_life_days.room_temp_days": [
         4,
         7
-      ]
+      ],
+      "agricultural_calendar_italy.agronomic_params.lunar_phase_advice": "fase_calante"
     },
     "ravanello_radish": {
       "images.image_details": [
@@ -9295,7 +9353,8 @@
       "ripening_and_storage.postharvest_physiology.estimated_shelf_life_days.room_temp_days": [
         2,
         3
-      ]
+      ],
+      "agricultural_calendar_italy.agronomic_params.lunar_phase_advice": "fase_calante"
     },
     "rucola_arugula": {
       "images.image_details": [
@@ -9546,7 +9605,8 @@
       "texts_hb_before_sync": [
         "Per 100 g è ricchissima di vitamina C e vitamina A (caroteni) e ricca di folati, calcio, ferro e potassio, con pochissime calorie. Il sapore piccante è dovuto a composti solforati tipici delle Brassicacee.",
         "Per 100 g it is very high in vitamin C and vitamin A (carotenes) and high in folate, calcium, iron and potassium, with very few calories. The peppery flavour comes from sulphur compounds typical of the cabbage family."
-      ]
+      ],
+      "agricultural_calendar_italy.agronomic_params.lunar_phase_advice": "fase_calante"
     },
     "scalogno_shallot": {
       "images.image_details": [
@@ -9793,7 +9853,8 @@
       "agricultural_calendar_italy.sud_isole.cultivation_notes": {
         "it": "Si riproduce quasi esclusivamente per via vegetativa interrando i bulbilli; non produce semi fertili.",
         "en": "Propagated vegetatively by planting cloves in well-drained soil; rarely sets fertile seed."
-      }
+      },
+      "agricultural_calendar_italy.agronomic_params.lunar_phase_advice": "fase_calante"
     },
     "sedano_celery": {
       "images.image_details": [
@@ -10043,7 +10104,8 @@
       "ripening_and_storage.postharvest_physiology.estimated_shelf_life_days.room_temp_days": [
         3,
         5
-      ]
+      ],
+      "agricultural_calendar_italy.agronomic_params.lunar_phase_advice": "fase_calante"
     },
     "spinacio_spinach": {
       "images.image_details": [
@@ -10292,7 +10354,8 @@
       "texts_hb_before_sync": [
         "Per 100 g sono ricchi di folati, vitamina C, vitamina A, riboflavina, potassio e ferro e fonte di magnesio e rame. Il ferro degli spinaci è poco assorbibile: abbinarli a cibi ricchi di vitamina C (es. limone) aiuta.",
         "Per 100 g they are high in folate, vitamin C, vitamin A, riboflavin, potassium and iron and a source of magnesium and copper. Spinach iron is poorly absorbed: pairing it with vitamin C-rich foods (such as lemon) helps."
-      ]
+      ],
+      "agricultural_calendar_italy.agronomic_params.lunar_phase_advice": "fase_calante"
     },
     "topinambur_jerusalem_artichoke": {
       "images.image_details": [
@@ -10543,7 +10606,10 @@
       "ripening_and_storage.postharvest_physiology.estimated_shelf_life_days.refrigerated_days": [
         180,
         360
-      ]
+      ],
+      "agricultural_calendar_italy.agronomic_params.lunar_phase_advice": "fase_calante",
+      "ripening_and_storage.ethylene_compatibility.produces_ethylene": false,
+      "ripening_and_storage.postharvest_physiology.estimated_shelf_life_days.in_freezer_months": 10
     },
     "valerianella_corn_salad": {
       "images.image_details": [
@@ -10793,7 +10859,8 @@
       "ripening_and_storage.postharvest_physiology.estimated_shelf_life_days.room_temp_days": [
         1,
         2
-      ]
+      ],
+      "agricultural_calendar_italy.agronomic_params.lunar_phase_advice": "fase_calante"
     },
     "zucca_pumpkin": {
       "images.image_details": [
@@ -11027,7 +11094,9 @@
       "agricultural_calendar_italy.sud_isole.cultivation_notes": {
         "it": "Raccogliere quando il peduncolo è secco e legnoso e la buccia non si scalfisce con l'unghia.",
         "en": "Harvest when stem peduncle is corky and dry, and rind resists thumb-nail punctures."
-      }
+      },
+      "agricultural_calendar_italy.agronomic_params.lunar_phase_advice": "fase_crescente",
+      "ripening_and_storage.postharvest_physiology.respiration_rate_class": "low"
     },
     "zucchina_zucchini": {
       "images.image_details": [
@@ -11278,7 +11347,8 @@
       "texts_hb_before_sync": [
         "Poco calorica e ricca d'acqua, per 100 g è ricca di rame e folati e fornisce fibre; parte delle vitamine si perde in cottura.",
         "Low in calories and rich in water, per 100 g it is high in copper and folate and provides fibre; some vitamins are lost in cooking."
-      ]
+      ],
+      "agricultural_calendar_italy.agronomic_params.lunar_phase_advice": "fase_crescente"
     },
     "arachide_peanut": {
       "images.image_details": [
@@ -11525,7 +11595,8 @@
       "texts_hb_before_sync": [
         "Molto energetiche, per 100 g sono ricche di manganese, rame, tiamina, niacina, vitamina E, magnesio, folati e vitamina B6 (dati BDA-IEO, arachidi fresche) e forniscono proteine e grassi soprattutto insaturi. Sono un legume, non una frutta secca, ma sono tra gli allergeni più importanti.",
         "Very energy-dense, per 100 g they are high in manganese, copper, thiamin, niacin, vitamin E, magnesium, folate and vitamin B6 (BDA-IEO data, fresh peanuts) and provide protein and mostly unsaturated fats. They are a legume, not a nut, but are among the most important allergens."
-      ]
+      ],
+      "agricultural_calendar_italy.agronomic_params.lunar_phase_advice": "fase_calante"
     },
     "anguria_watermelon": {
       "images.image_details": [
@@ -11765,7 +11836,8 @@
       "agricultural_calendar_italy.sud_isole.cultivation_notes": {
         "it": "Richiede terreno caldo e profondo. Raccogliere quando il cirro vicino al frutto è completamente secco.",
         "en": "Requires deep warm soil. Harvest when the tendril opposite the fruit stem turns dry."
-      }
+      },
+      "agricultural_calendar_italy.agronomic_params.lunar_phase_advice": "fase_crescente"
     },
     "melone_melon": {
       "images.image_details": [
@@ -11996,7 +12068,8 @@
       "agricultural_calendar_italy.sud_isole.cultivation_notes": {
         "it": "Irrigare con regolarità sospendendo gli apporti idrici una settimana prima della raccolta per concentrare gli zuccheri.",
         "en": "Water regularly but cut back 1 week before harvest to concentrate sugars."
-      }
+      },
+      "agricultural_calendar_italy.agronomic_params.lunar_phase_advice": "fase_crescente"
     },
     "albicocca_apricot": {
       "images.image_details": [
@@ -12220,7 +12293,9 @@
         2,
         3
       ],
-      "ripening_and_storage.postharvest_physiology.estimated_shelf_life_days.in_freezer_months": 10
+      "ripening_and_storage.postharvest_physiology.estimated_shelf_life_days.in_freezer_months": 10,
+      "agricultural_calendar_italy.agronomic_params.lunar_phase_advice": "fase_crescente",
+      "agricultural_calendar_italy.agronomic_params.sowing_depth_cm": 50.0
     },
     "arancia_orange": {
       "images.image_details": [
@@ -12449,7 +12524,9 @@
           "percent_nrv": null,
           "source": "user_draft"
         }
-      ]
+      ],
+      "agricultural_calendar_italy.agronomic_params.lunar_phase_advice": "fase_crescente",
+      "agricultural_calendar_italy.agronomic_params.sowing_depth_cm": 50.0
     },
     "cachi_persimmon": {
       "images.image_details": [
@@ -12672,6 +12749,12 @@
       "italian_varieties_and_territories.notable_varieties_unverified": [
         "Cachi di Misilmeri",
         "Loto di Romagna"
+      ],
+      "agricultural_calendar_italy.agronomic_params.lunar_phase_advice": "fase_crescente",
+      "agricultural_calendar_italy.agronomic_params.sowing_depth_cm": 50.0,
+      "ripening_and_storage.postharvest_physiology.estimated_shelf_life_days.room_temp_days": [
+        3,
+        7
       ]
     },
     "castagna_chestnut": {
@@ -12897,7 +12980,43 @@
       "texts_hb_before_sync": [
         "A differenza della frutta secca è ricca di amido e povera di grassi. Per 100 g è ricca di rame, folati, manganese e vitamina B6 e fonte di riboflavina, potassio e zinco. Non contiene glutine.",
         "Unlike nuts, it is rich in starch and low in fat. Per 100 g it is high in copper, folate, manganese and vitamin B6 and a source of riboflavin, potassium and zinc. It is gluten-free."
-      ]
+      ],
+      "agricultural_calendar_italy.agronomic_params.lunar_phase_advice": "fase_crescente",
+      "agricultural_calendar_italy.nord.sowing_or_transplant_months": [
+        11,
+        12,
+        1,
+        2
+      ],
+      "agricultural_calendar_italy.centro.sowing_or_transplant_months": [
+        11,
+        12,
+        1,
+        2
+      ],
+      "agricultural_calendar_italy.sud_isole.sowing_or_transplant_months": [
+        11,
+        12,
+        1,
+        2
+      ],
+      "agricultural_calendar_italy.agronomic_params.sowing_depth_cm": 50.0,
+      "agricultural_calendar_italy.agronomic_params.plant_spacing_cm.between_rows": 800,
+      "agricultural_calendar_italy.agronomic_params.plant_spacing_cm.between_plants": 800,
+      "agricultural_calendar_italy.agronomic_params.sun_exposure": "soleggiato",
+      "ripening_and_storage.ethylene_compatibility.produces_ethylene": false,
+      "ripening_and_storage.ethylene_compatibility.sensitive_to_ethylene": false,
+      "ripening_and_storage.postharvest_physiology.chilling_injury.susceptible": false,
+      "ripening_and_storage.postharvest_physiology.chilling_injury.symptoms": {
+        "it": "Non sensibile ai danni da freddo: va conservato il più freddo possibile senza congelare.",
+        "en": "Not chilling-sensitive: store as cold as possible without freezing."
+      },
+      "ripening_and_storage.postharvest_physiology.estimated_shelf_life_days.in_freezer_months": 12,
+      "ripening_and_storage.postharvest_physiology.estimated_shelf_life_days.room_temp_days": [
+        5,
+        7
+      ],
+      "ripening_and_storage.postharvest_physiology.respiration_rate_class": "moderate"
     },
     "ciliegia_cherry": {
       "images.image_details": [
@@ -13128,7 +13247,9 @@
       "ripening_and_storage.postharvest_physiology.estimated_shelf_life_days.room_temp_days": [
         1,
         2
-      ]
+      ],
+      "agricultural_calendar_italy.agronomic_params.lunar_phase_advice": "fase_crescente",
+      "agricultural_calendar_italy.agronomic_params.sowing_depth_cm": 50.0
     },
     "clementine_clementine": {
       "images.image_details": [
@@ -13347,7 +13468,10 @@
         },
         "primary_location": "luogo_fresco_buio",
         "ripening_type": "non_climaterico"
-      }
+      },
+      "agricultural_calendar_italy.agronomic_params.lunar_phase_advice": "fase_crescente",
+      "agricultural_calendar_italy.agronomic_params.sowing_depth_cm": 50.0,
+      "ripening_and_storage.ethylene_compatibility.sensitive_to_ethylene": true
     },
     "fico_fig": {
       "images.image_details": [
@@ -13572,7 +13696,10 @@
       "ripening_and_storage.postharvest_physiology.estimated_shelf_life_days.room_temp_days": [
         1,
         2
-      ]
+      ],
+      "agricultural_calendar_italy.agronomic_params.lunar_phase_advice": "fase_crescente",
+      "agricultural_calendar_italy.agronomic_params.sowing_depth_cm": 50.0,
+      "ripening_and_storage.postharvest_physiology.estimated_shelf_life_days.in_freezer_months": 10
     },
     "fragola_strawberry": {
       "images.image_details": [
@@ -13807,7 +13934,9 @@
       "ripening_and_storage.postharvest_physiology.estimated_shelf_life_days.room_temp_days": [
         1,
         2
-      ]
+      ],
+      "agricultural_calendar_italy.agronomic_params.lunar_phase_advice": "fase_crescente",
+      "agricultural_calendar_italy.agronomic_params.sowing_depth_cm": 0.5
     },
     "kiwi_kiwifruit": {
       "images.image_details": [
@@ -14032,7 +14161,9 @@
         7,
         14
       ],
-      "ripening_and_storage.postharvest_physiology.estimated_shelf_life_days.in_freezer_months": 10
+      "ripening_and_storage.postharvest_physiology.estimated_shelf_life_days.in_freezer_months": 10,
+      "agricultural_calendar_italy.agronomic_params.lunar_phase_advice": "fase_crescente",
+      "agricultural_calendar_italy.agronomic_params.sowing_depth_cm": 50.0
     },
     "lampone_raspberry": {
       "images.image_details": [
@@ -14263,7 +14394,9 @@
       "ripening_and_storage.postharvest_physiology.estimated_shelf_life_days.room_temp_days": [
         1,
         2
-      ]
+      ],
+      "agricultural_calendar_italy.agronomic_params.lunar_phase_advice": "fase_crescente",
+      "agricultural_calendar_italy.agronomic_params.sowing_depth_cm": 10.0
     },
     "limone_lemon": {
       "images.image_details": [
@@ -14496,7 +14629,9 @@
       "texts_hb_before_sync": [
         "Per 100 g è ricco di vitamina C e rame. Il succo aiuta ad assorbire il ferro dei vegetali e impedisce l'annerimento di frutta e verdura tagliate.",
         "Per 100 g it is high in vitamin C and copper. Its juice helps absorb plant iron and stops cut fruit and vegetables from browning."
-      ]
+      ],
+      "agricultural_calendar_italy.agronomic_params.lunar_phase_advice": "fase_crescente",
+      "agricultural_calendar_italy.agronomic_params.sowing_depth_cm": 50.0
     },
     "mandarino_mandarin": {
       "images.image_details": [
@@ -14724,7 +14859,10 @@
           "percent_nrv": null,
           "source": "user_draft"
         }
-      ]
+      ],
+      "agricultural_calendar_italy.agronomic_params.lunar_phase_advice": "fase_crescente",
+      "agricultural_calendar_italy.agronomic_params.sowing_depth_cm": 50.0,
+      "ripening_and_storage.ethylene_compatibility.sensitive_to_ethylene": true
     },
     "mela_apple": {
       "images.image_details": [
@@ -14951,7 +15089,9 @@
           "percent_nrv": null,
           "source": "user_draft"
         }
-      ]
+      ],
+      "agricultural_calendar_italy.agronomic_params.lunar_phase_advice": "fase_crescente",
+      "agricultural_calendar_italy.agronomic_params.sowing_depth_cm": 50.0
     },
     "melograno_pomegranate": {
       "images.image_details": [
@@ -15180,7 +15320,9 @@
           "percent_nrv": null,
           "source": "user_draft"
         }
-      ]
+      ],
+      "agricultural_calendar_italy.agronomic_params.lunar_phase_advice": "fase_crescente",
+      "agricultural_calendar_italy.agronomic_params.sowing_depth_cm": 50.0
     },
     "mirtillo_blueberry": {
       "images.image_details": [
@@ -15414,7 +15556,9 @@
       "ripening_and_storage.postharvest_physiology.estimated_shelf_life_days.room_temp_days": [
         2,
         3
-      ]
+      ],
+      "agricultural_calendar_italy.agronomic_params.lunar_phase_advice": "fase_crescente",
+      "agricultural_calendar_italy.agronomic_params.sowing_depth_cm": 10.0
     },
     "mora_blackberry": {
       "images.image_details": [
@@ -15648,7 +15792,9 @@
       "ripening_and_storage.postharvest_physiology.estimated_shelf_life_days.room_temp_days": [
         1,
         2
-      ]
+      ],
+      "agricultural_calendar_italy.agronomic_params.lunar_phase_advice": "fase_crescente",
+      "agricultural_calendar_italy.agronomic_params.sowing_depth_cm": 10.0
     },
     "pera_pear": {
       "images.image_details": [
@@ -15869,7 +16015,9 @@
       "ripening_and_storage.postharvest_physiology.chilling_injury.symptoms": {
         "it": "Non sensibile ai danni da freddo: va conservato il più freddo possibile senza congelare.",
         "en": "Not chilling-sensitive: store as cold as possible without freezing."
-      }
+      },
+      "agricultural_calendar_italy.agronomic_params.lunar_phase_advice": "fase_crescente",
+      "agricultural_calendar_italy.agronomic_params.sowing_depth_cm": 50.0
     },
     "pesca_peach": {
       "images.image_details": [
@@ -16088,7 +16236,10 @@
         },
         "primary_location": "temperatura_ambiente",
         "ripening_type": "climaterico"
-      }
+      },
+      "agricultural_calendar_italy.agronomic_params.lunar_phase_advice": "fase_crescente",
+      "agricultural_calendar_italy.agronomic_params.sowing_depth_cm": 50.0,
+      "ripening_and_storage.ethylene_compatibility.sensitive_to_ethylene": true
     },
     "susina_plum": {
       "images.image_details": [
@@ -16320,7 +16471,9 @@
           "percent_nrv": null,
           "source": "user_draft"
         }
-      ]
+      ],
+      "agricultural_calendar_italy.agronomic_params.lunar_phase_advice": "fase_crescente",
+      "agricultural_calendar_italy.agronomic_params.sowing_depth_cm": 50.0
     },
     "uva_table_grape": {
       "images.image_details": [
@@ -16557,7 +16710,9 @@
       "texts_hb_before_sync": [
         "Ricca di zuccheri, per 100 g è ricca di rame e contiene potassio e vitamina C. Le varietà nere e rosse sono particolarmente ricche di polifenoli, concentrati nella buccia.",
         "Rich in sugars, per 100 g it is high in copper and contains potassium and vitamin C. Black and red varieties are especially rich in polyphenols, concentrated in the skin."
-      ]
+      ],
+      "agricultural_calendar_italy.agronomic_params.lunar_phase_advice": "fase_crescente",
+      "agricultural_calendar_italy.agronomic_params.sowing_depth_cm": 50.0
     },
     "banana_banana": {
       "images.image_details": [
@@ -17012,7 +17167,34 @@
           "percent_nrv": null,
           "source": "user_draft"
         }
-      ]
+      ],
+      "agricultural_calendar_italy.agronomic_params.lunar_phase_advice": "fase_crescente",
+      "agricultural_calendar_italy.nord.sowing_or_transplant_months": [
+        3,
+        4
+      ],
+      "agricultural_calendar_italy.nord.harvest_months": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "agricultural_calendar_italy.centro.sowing_or_transplant_months": [
+        3,
+        4
+      ],
+      "agricultural_calendar_italy.centro.harvest_months": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "agricultural_calendar_italy.sud_isole.sowing_or_transplant_months": [
+        3,
+        4
+      ],
+      "agricultural_calendar_italy.agronomic_params.sowing_depth_cm": 50.0,
+      "agricultural_calendar_italy.agronomic_params.sun_exposure": "molto_soleggiato"
     },
     "avocado_avocado": {
       "images.image_details": [
@@ -17237,7 +17419,40 @@
         3,
         5
       ],
-      "ripening_and_storage.postharvest_physiology.estimated_shelf_life_days.in_freezer_months": 6
+      "ripening_and_storage.postharvest_physiology.estimated_shelf_life_days.in_freezer_months": 6,
+      "agricultural_calendar_italy.agronomic_params.lunar_phase_advice": "fase_crescente",
+      "agricultural_calendar_italy.nord.sowing_or_transplant_months": [
+        3,
+        4
+      ],
+      "agricultural_calendar_italy.nord.harvest_months": [
+        10,
+        11,
+        12,
+        1,
+        2,
+        3,
+        4
+      ],
+      "agricultural_calendar_italy.centro.sowing_or_transplant_months": [
+        3,
+        4
+      ],
+      "agricultural_calendar_italy.centro.harvest_months": [
+        10,
+        11,
+        12,
+        1,
+        2,
+        3,
+        4
+      ],
+      "agricultural_calendar_italy.sud_isole.sowing_or_transplant_months": [
+        3,
+        4
+      ],
+      "agricultural_calendar_italy.agronomic_params.sowing_depth_cm": 50.0,
+      "agricultural_calendar_italy.agronomic_params.sun_exposure": "molto_soleggiato"
     },
     "basilico_basil": {
       "images.image_details": [
@@ -17493,7 +17708,9 @@
       "texts_hb_before_sync": [
         "Si usa in piccole quantità, ma per 100 g è ricco di vitamina A, ferro, vitamina C, calcio, folati e riboflavina. L'aroma deriva dagli oli essenziali, che si perdono con la cottura prolungata: aggiungilo a fine cottura. Il Basilico Genovese è DOP.",
         "It is used in small amounts, but per 100 g it is high in vitamin A, iron, vitamin C, calcium, folate and riboflavin. Its aroma comes from essential oils, which are lost with long cooking: add it at the end. Basilico Genovese is a PDO."
-      ]
+      ],
+      "agricultural_calendar_italy.agronomic_params.lunar_phase_advice": "fase_crescente",
+      "ripening_and_storage.postharvest_physiology.estimated_shelf_life_days.in_freezer_months": 6
     },
     "peperoncino_chili_pepper": {
       "images.image_details": [
@@ -17742,7 +17959,8 @@
       "ripening_and_storage.postharvest_physiology.estimated_shelf_life_days.room_temp_days": [
         14,
         21
-      ]
+      ],
+      "agricultural_calendar_italy.agronomic_params.lunar_phase_advice": "fase_crescente"
     },
     "prezzemolo_parsley": {
       "images.image_details": [
@@ -17980,7 +18198,8 @@
       "texts_hb_before_sync": [
         "Si usa in piccole quantità, ma per 100 g è ricchissimo di vitamina C e vitamina A e ricco di folati, potassio, ferro e calcio.",
         "It is used in small amounts, but per 100 g it is very high in vitamin C and vitamin A and high in folate, potassium, iron and calcium."
-      ]
+      ],
+      "agricultural_calendar_italy.agronomic_params.lunar_phase_advice": "fase_crescente"
     },
     "rosmarino_rosemary": {
       "images.image_details": [
@@ -18220,7 +18439,10 @@
         "it": "Non sensibile ai danni da freddo: va conservato il più freddo possibile senza congelare.",
         "en": "Not chilling-sensitive: store as cold as possible without freezing."
       },
-      "ripening_and_storage.postharvest_physiology.estimated_shelf_life_days.in_freezer_months": 12
+      "ripening_and_storage.postharvest_physiology.estimated_shelf_life_days.in_freezer_months": 12,
+      "agricultural_calendar_italy.agronomic_params.lunar_phase_advice": "fase_crescente",
+      "agricultural_calendar_italy.agronomic_params.sowing_depth_cm": 1.0,
+      "ripening_and_storage.postharvest_physiology.respiration_rate_class": "low"
     },
     "salvia_sage": {
       "images.image_details": [
@@ -18471,6 +18693,13 @@
       "texts_hb_before_sync": [
         "Si usa in piccole quantità, ma per 100 g è ricca di vitamina B6, calcio, ferro, niacina e riboflavina e fonte di vitamina A, potassio e zinco. Il profumo deriva dagli oli essenziali.",
         "It is used in small amounts, but per 100 g it is high in vitamin B6, calcium, iron, niacin and riboflavin and a source of vitamin A, potassium and zinc. Its aroma comes from essential oils."
+      ],
+      "agricultural_calendar_italy.agronomic_params.lunar_phase_advice": "fase_crescente",
+      "agricultural_calendar_italy.agronomic_params.sowing_depth_cm": 1.0,
+      "ripening_and_storage.postharvest_physiology.estimated_shelf_life_days.in_freezer_months": 12,
+      "ripening_and_storage.postharvest_physiology.estimated_shelf_life_days.refrigerated_days": [
+        10,
+        14
       ]
     },
     "origano_oregano": {
@@ -18720,6 +18949,50 @@
       "ripening_and_storage.postharvest_physiology.estimated_shelf_life_days.refrigerated_days": [
         14,
         21
+      ],
+      "agricultural_calendar_italy.agronomic_params.lunar_phase_advice": "fase_crescente",
+      "agricultural_calendar_italy.agronomic_params.sowing_depth_cm": 0.5,
+      "seasonality.italy_macro_areas.nord": [
+        "out_of_season",
+        "out_of_season",
+        "out_of_season",
+        "out_of_season",
+        "primizie",
+        "in_season",
+        "peak_season",
+        "peak_season",
+        "peak_season",
+        "end_of_season",
+        "out_of_season",
+        "out_of_season"
+      ],
+      "seasonality.italy_macro_areas.centro": [
+        "out_of_season",
+        "out_of_season",
+        "out_of_season",
+        "primizie",
+        "in_season",
+        "peak_season",
+        "peak_season",
+        "peak_season",
+        "peak_season",
+        "end_of_season",
+        "out_of_season",
+        "out_of_season"
+      ],
+      "seasonality.italy_macro_areas.sud_isole": [
+        "out_of_season",
+        "out_of_season",
+        "primizie",
+        "in_season",
+        "peak_season",
+        "peak_season",
+        "peak_season",
+        "peak_season",
+        "peak_season",
+        "in_season",
+        "end_of_season",
+        "out_of_season"
       ]
     },
     "timo_thyme": {
@@ -18958,7 +19231,10 @@
       "texts_hb_before_sync": [
         "Valori del timo fresco (BDA-IEO): per 100 g è ricchissimo di ferro e ricco di calcio, vitamina B6 e zinco e fonte di folati e riboflavina. Si usa in piccole quantità; l'aroma deriva dal timolo.",
         "Values for fresh thyme (BDA-IEO): per 100 g it is very high in iron and high in calcium, vitamin B6 and zinc, and a source of folate and riboflavin. It is used in small amounts; its aroma comes from thymol."
-      ]
+      ],
+      "agricultural_calendar_italy.agronomic_params.lunar_phase_advice": "fase_crescente",
+      "agricultural_calendar_italy.agronomic_params.sowing_depth_cm": 0.5,
+      "ripening_and_storage.postharvest_physiology.estimated_shelf_life_days.in_freezer_months": 12
     },
     "menta_mint": {
       "images.image_details": [
@@ -19207,7 +19483,9 @@
       "texts_hb_before_sync": [
         "Si usa in piccole quantità, ma per 100 g è ricca di ferro, folati, vitamina E, vitamina C, calcio e riboflavina e fonte di vitamina A. La sensazione di freschezza è data dal mentolo.",
         "It is used in small amounts, but per 100 g it is high in iron, folate, vitamin E, vitamin C, calcium and riboflavin and a source of vitamin A. Its cooling sensation comes from menthol."
-      ]
+      ],
+      "agricultural_calendar_italy.agronomic_params.lunar_phase_advice": "fase_crescente",
+      "agricultural_calendar_italy.agronomic_params.sowing_depth_cm": 1.0
     },
     "fungo_porcino_porcini_mushroom": {
       "images.image_details": [
@@ -19449,6 +19727,74 @@
       "texts_hb_before_sync": [
         "Per 100 g sono ricchi di vitamina D, tiamina e niacina e fonte di riboflavina, folati e fosforo, con poche calorie. Vanno sempre consumati cotti.",
         "Per 100 g they are high in vitamin D, thiamin and niacin and a source of riboflavin, folate and phosphorus, with few calories. They should always be eaten cooked."
+      ],
+      "agricultural_calendar_italy.centro.cultivation_notes.en": "Wild mycorrhizal forest mushroom strictly symbiotic with oak, beech, chestnut, and fir; uncultivable in home gardens.",
+      "agricultural_calendar_italy.centro.cultivation_notes.it": "Fungo selvatico simbionte micorrizico di faggi, castagni, querce e abeti; non si coltiva nell'orto domestico.",
+      "agricultural_calendar_italy.centro.harvest_months": [
+        5,
+        6,
+        9,
+        10,
+        11
+      ],
+      "agricultural_calendar_italy.nord.cultivation_notes.en": "Wild mycorrhizal forest mushroom strictly symbiotic with oak, beech, chestnut, and fir; uncultivable in home gardens.",
+      "agricultural_calendar_italy.nord.cultivation_notes.it": "Fungo selvatico simbionte micorrizico di faggi, castagni, querce e abeti; non si coltiva nell'orto domestico.",
+      "agricultural_calendar_italy.nord.harvest_months": [
+        6,
+        7,
+        9,
+        10,
+        11
+      ],
+      "agricultural_calendar_italy.sud_isole.cultivation_notes.en": "Wild mycorrhizal forest mushroom strictly symbiotic with oak, beech, chestnut, and fir; uncultivable in home gardens.",
+      "agricultural_calendar_italy.sud_isole.cultivation_notes.it": "Fungo selvatico simbionte micorrizico di faggi, castagni, querce e abeti; non si coltiva nell'orto domestico.",
+      "agricultural_calendar_italy.sud_isole.harvest_months": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "seasonality.italy_macro_areas.nord": [
+        "out_of_season",
+        "out_of_season",
+        "out_of_season",
+        "out_of_season",
+        "out_of_season",
+        "out_of_season",
+        "primizie",
+        "in_season",
+        "peak_season",
+        "peak_season",
+        "in_season",
+        "out_of_season"
+      ],
+      "seasonality.italy_macro_areas.centro": [
+        "out_of_season",
+        "out_of_season",
+        "out_of_season",
+        "out_of_season",
+        "out_of_season",
+        "primizie",
+        "in_season",
+        "peak_season",
+        "peak_season",
+        "peak_season",
+        "in_season",
+        "out_of_season"
+      ],
+      "seasonality.italy_macro_areas.sud_isole": [
+        "out_of_season",
+        "out_of_season",
+        "out_of_season",
+        "out_of_season",
+        "out_of_season",
+        "primizie",
+        "in_season",
+        "peak_season",
+        "peak_season",
+        "peak_season",
+        "peak_season",
+        "in_season"
       ]
     },
     "fungo_champignon_button_mushroom": {
@@ -19683,6 +20029,96 @@
       "ripening_and_storage.postharvest_physiology.estimated_shelf_life_days.room_temp_days": [
         1,
         2
+      ],
+      "agricultural_calendar_italy.centro.cultivation_notes.en": "Cultivated year-round in dark climate-controlled mushroom caves on pasteurized compost and straw beds.",
+      "agricultural_calendar_italy.centro.cultivation_notes.it": "Coltivato in fungaie climatizzate a buio costante su substrato di letame compostato e paglia pastorizzata.",
+      "agricultural_calendar_italy.centro.harvest_months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "agricultural_calendar_italy.centro.sowing_or_transplant_months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "agricultural_calendar_italy.nord.cultivation_notes.en": "Cultivated year-round in dark climate-controlled mushroom caves on pasteurized compost and straw beds.",
+      "agricultural_calendar_italy.nord.cultivation_notes.it": "Coltivato in fungaie climatizzate a buio costante su substrato di letame compostato e paglia pastorizzata.",
+      "agricultural_calendar_italy.nord.harvest_months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "agricultural_calendar_italy.nord.sowing_or_transplant_months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "agricultural_calendar_italy.sud_isole.cultivation_notes.en": "Cultivated year-round in dark climate-controlled mushroom caves on pasteurized compost and straw beds.",
+      "agricultural_calendar_italy.sud_isole.cultivation_notes.it": "Coltivato in fungaie climatizzate a buio costante su substrato di letame compostato e paglia pastorizzata.",
+      "agricultural_calendar_italy.sud_isole.harvest_months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "agricultural_calendar_italy.sud_isole.sowing_or_transplant_months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
       ]
     },
     "fungo_pleurotus_oyster_mushroom": {
@@ -19935,6 +20371,89 @@
       "ripening_and_storage.postharvest_physiology.estimated_shelf_life_days.room_temp_days": [
         1,
         2
+      ],
+      "agricultural_calendar_italy.centro.cultivation_notes.en": "Wood-decay saprophyte easily cultivated on inoculated straw logs or poplar tree stumps in cool shade.",
+      "agricultural_calendar_italy.centro.cultivation_notes.it": "Fungo saprofita lignicolo facile da coltivare su ceppi di pioppo o balle di paglia inoculate con micelio.",
+      "agricultural_calendar_italy.centro.harvest_months": [
+        10,
+        11,
+        12,
+        1,
+        2
+      ],
+      "agricultural_calendar_italy.centro.sowing_or_transplant_months": [
+        9,
+        10,
+        11
+      ],
+      "agricultural_calendar_italy.nord.cultivation_notes.en": "Wood-decay saprophyte easily cultivated on inoculated straw logs or poplar tree stumps in cool shade.",
+      "agricultural_calendar_italy.nord.cultivation_notes.it": "Fungo saprofita lignicolo facile da coltivare su ceppi di pioppo o balle di paglia inoculate con micelio.",
+      "agricultural_calendar_italy.nord.harvest_months": [
+        10,
+        11,
+        12,
+        1,
+        2
+      ],
+      "agricultural_calendar_italy.nord.sowing_or_transplant_months": [
+        9,
+        10,
+        11
+      ],
+      "agricultural_calendar_italy.sud_isole.cultivation_notes.en": "Wood-decay saprophyte easily cultivated on inoculated straw logs or poplar tree stumps in cool shade.",
+      "agricultural_calendar_italy.sud_isole.cultivation_notes.it": "Fungo saprofita lignicolo facile da coltivare su ceppi di pioppo o balle di paglia inoculate con micelio.",
+      "agricultural_calendar_italy.sud_isole.harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "agricultural_calendar_italy.sud_isole.sowing_or_transplant_months": [
+        10,
+        11
+      ],
+      "seasonality.italy_macro_areas.nord": [
+        "out_of_season",
+        "out_of_season",
+        "out_of_season",
+        "out_of_season",
+        "out_of_season",
+        "out_of_season",
+        "primizie",
+        "in_season",
+        "peak_season",
+        "peak_season",
+        "in_season",
+        "out_of_season"
+      ],
+      "seasonality.italy_macro_areas.centro": [
+        "out_of_season",
+        "out_of_season",
+        "out_of_season",
+        "out_of_season",
+        "out_of_season",
+        "primizie",
+        "in_season",
+        "peak_season",
+        "peak_season",
+        "peak_season",
+        "in_season",
+        "out_of_season"
+      ],
+      "seasonality.italy_macro_areas.sud_isole": [
+        "out_of_season",
+        "out_of_season",
+        "out_of_season",
+        "out_of_season",
+        "out_of_season",
+        "primizie",
+        "in_season",
+        "peak_season",
+        "peak_season",
+        "peak_season",
+        "peak_season",
+        "in_season"
       ]
     },
     "mais_corn": {
@@ -20221,12 +20740,13 @@
             ]
           }
         ],
-        "reason": "Varieta' verificate (Slow Food, Orto da Coltivare) ma di mais da granella/polenta, non di mais dolce: la scheda descrive la pannocchia fresca (decisione utente 2026-11-04)."
+        "reason": "Varieties verified (Slow Food, Orto da Coltivare) but of grain/polenta corn, not sweet corn: the product page describes the fresh cob (owner's decision of 2026-11-04)."
       },
       "ripening_and_storage.postharvest_physiology.estimated_shelf_life_days.room_temp_days": [
         1,
         2
-      ]
+      ],
+      "agricultural_calendar_italy.agronomic_params.lunar_phase_advice": "fase_crescente"
     },
     "farro_emmer": {
       "botany.scientific_name": "Triticum dicoccum / spelta",
@@ -20459,7 +20979,30 @@
       "texts_hb_before_sync": [
         "Valori del farro perlato crudo: per 100 g è ricco di manganese, fosforo, niacina, rame, tiamina, magnesio, zinco e selenio e fonte di potassio, vitamina B6 e folati. Contiene glutine.",
         "Values for raw pearled farro: per 100 g it is high in manganese, phosphorus, niacin, copper, thiamin, magnesium, zinc and selenium and a source of potassium, vitamin B6 and folate. It contains gluten."
-      ]
+      ],
+      "agricultural_calendar_italy.agronomic_params.lunar_phase_advice": "fase_crescente",
+      "agricultural_calendar_italy.nord.sowing_or_transplant_months": [
+        10,
+        11
+      ],
+      "agricultural_calendar_italy.nord.harvest_months": [
+        6,
+        7,
+        8
+      ],
+      "agricultural_calendar_italy.sud_isole.sowing_or_transplant_months": [
+        11,
+        12
+      ],
+      "agricultural_calendar_italy.sud_isole.harvest_months": [
+        5,
+        6,
+        7
+      ],
+      "agricultural_calendar_italy.agronomic_params.sowing_depth_cm": 3.0,
+      "agricultural_calendar_italy.agronomic_params.plant_spacing_cm.between_plants": 5,
+      "agricultural_calendar_italy.agronomic_params.plant_spacing_cm.between_rows": 20,
+      "agricultural_calendar_italy.agronomic_params.sun_exposure": "molto_soleggiato"
     },
     "orzo_barley": {
       "images.image_details": [
@@ -20701,7 +21244,31 @@
       "ripening_and_storage.postharvest_physiology.estimated_shelf_life_days.refrigerated_days": [
         365,
         540
-      ]
+      ],
+      "agricultural_calendar_italy.agronomic_params.lunar_phase_advice": "fase_crescente",
+      "agricultural_calendar_italy.nord.sowing_or_transplant_months": [
+        10,
+        11
+      ],
+      "agricultural_calendar_italy.nord.harvest_months": [
+        6,
+        7
+      ],
+      "agricultural_calendar_italy.centro.sowing_or_transplant_months": [
+        10,
+        11
+      ],
+      "agricultural_calendar_italy.centro.harvest_months": [
+        6,
+        7
+      ],
+      "agricultural_calendar_italy.sud_isole.harvest_months": [
+        5,
+        6
+      ],
+      "agricultural_calendar_italy.agronomic_params.plant_spacing_cm.between_plants": 5,
+      "agricultural_calendar_italy.agronomic_params.plant_spacing_cm.between_rows": 20,
+      "agricultural_calendar_italy.agronomic_params.sun_exposure": "soleggiato"
     },
     "grano_duro_durum_wheat": {
       "images.image_details": [
@@ -20943,7 +21510,9 @@
       "texts_hb_before_sync": [
         "Valori del frumento duro: per 100 g è ricco di manganese, fosforo, magnesio, rame, tiamina, niacina, vitamina B6, zinco, ferro e potassio e fonte di folati. È il cereale della pasta italiana. Contiene glutine.",
         "Values for durum wheat: per 100 g it is high in manganese, phosphorus, magnesium, copper, thiamin, niacin, vitamin B6, zinc, iron and potassium and a source of folate. It is the grain of Italian pasta. It contains gluten."
-      ]
+      ],
+      "agricultural_calendar_italy.agronomic_params.lunar_phase_advice": "fase_crescente",
+      "agricultural_calendar_italy.agronomic_params.sowing_depth_cm": 3.0
     },
     "riso_rice": {
       "images.image_details": [
@@ -21170,7 +21739,36 @@
       "ripening_and_storage.postharvest_physiology.estimated_shelf_life_days.refrigerated_days": [
         365,
         730
-      ]
+      ],
+      "agricultural_calendar_italy.agronomic_params.lunar_phase_advice": "fase_crescente",
+      "agricultural_calendar_italy.nord.sowing_or_transplant_months": [
+        4,
+        5
+      ],
+      "agricultural_calendar_italy.nord.harvest_months": [
+        9,
+        10
+      ],
+      "agricultural_calendar_italy.centro.sowing_or_transplant_months": [
+        4,
+        5
+      ],
+      "agricultural_calendar_italy.centro.harvest_months": [
+        9,
+        10
+      ],
+      "agricultural_calendar_italy.sud_isole.sowing_or_transplant_months": [
+        4,
+        5
+      ],
+      "agricultural_calendar_italy.sud_isole.harvest_months": [
+        9,
+        10
+      ],
+      "agricultural_calendar_italy.agronomic_params.sowing_depth_cm": 2.0,
+      "agricultural_calendar_italy.agronomic_params.plant_spacing_cm.between_plants": 10,
+      "agricultural_calendar_italy.agronomic_params.plant_spacing_cm.between_rows": 25,
+      "agricultural_calendar_italy.agronomic_params.sun_exposure": "molto_soleggiato"
     },
     "avena_oat": {
       "images.image_details": [
@@ -21425,7 +22023,28 @@
       "texts_hb_before_sync": [
         "Valori dei fiocchi d'avena (CREA): per 100 g sono ricchissimi di manganese e ricchi di fosforo, tiamina, rame, magnesio, zinco, ferro, folati e potassio. Sono noti per le fibre solubili (beta-glucani).",
         "Values for rolled oats (CREA): per 100 g they are very high in manganese and high in phosphorus, thiamin, copper, magnesium, zinc, iron, folate and potassium. They are known for their soluble fibre (beta-glucans)."
-      ]
+      ],
+      "agricultural_calendar_italy.agronomic_params.lunar_phase_advice": "fase_crescente",
+      "agricultural_calendar_italy.nord.harvest_months": [
+        6,
+        7
+      ],
+      "agricultural_calendar_italy.centro.sowing_or_transplant_months": [
+        10,
+        11
+      ],
+      "agricultural_calendar_italy.centro.harvest_months": [
+        6,
+        7
+      ],
+      "agricultural_calendar_italy.sud_isole.harvest_months": [
+        5,
+        6
+      ],
+      "agricultural_calendar_italy.agronomic_params.sowing_depth_cm": 3.0,
+      "agricultural_calendar_italy.agronomic_params.plant_spacing_cm.between_plants": 5,
+      "agricultural_calendar_italy.agronomic_params.plant_spacing_cm.between_rows": 20,
+      "agricultural_calendar_italy.agronomic_params.sun_exposure": "soleggiato"
     },
     "grano_saraceno_buckwheat": {
       "images.image_details": [
@@ -21678,7 +22297,28 @@
       "texts_hb_before_sync": [
         "Valori del grano saraceno crudo: per 100 g è ricco di manganese, rame, tiamina, fosforo, ferro, niacina, vitamina B6, zinco e potassio e fonte di selenio. È naturalmente privo di glutine e tipico di pizzoccheri e polenta taragna.",
         "Values for raw buckwheat: per 100 g it is high in manganese, copper, thiamin, phosphorus, iron, niacin, vitamin B6, zinc and potassium and a source of selenium. It is naturally gluten-free and typical of pizzoccheri and polenta taragna."
-      ]
+      ],
+      "agricultural_calendar_italy.agronomic_params.lunar_phase_advice": "fase_crescente",
+      "agricultural_calendar_italy.centro.sowing_or_transplant_months": [
+        5,
+        6
+      ],
+      "agricultural_calendar_italy.centro.harvest_months": [
+        9,
+        10
+      ],
+      "agricultural_calendar_italy.sud_isole.sowing_or_transplant_months": [
+        4,
+        5
+      ],
+      "agricultural_calendar_italy.sud_isole.harvest_months": [
+        8,
+        9
+      ],
+      "agricultural_calendar_italy.agronomic_params.sowing_depth_cm": 2.5,
+      "agricultural_calendar_italy.agronomic_params.plant_spacing_cm.between_plants": 10,
+      "agricultural_calendar_italy.agronomic_params.plant_spacing_cm.between_rows": 30,
+      "agricultural_calendar_italy.agronomic_params.sun_exposure": "soleggiato"
     },
     "cavolo_rosso_red_cabbage": {
       "seasonality.italy_macro_areas": {

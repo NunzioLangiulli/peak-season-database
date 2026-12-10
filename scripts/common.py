@@ -11,7 +11,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
 RAW = DATA / "raw"
 CONFIG = ROOT / "scripts" / "config"
-FONTI = ROOT / "fonti_locali"
+LOCAL_SOURCES = ROOT / "local_sources"
 IMAGES = ROOT / "assets" / "images"
 
 UA = "PeakSeasonDataBot/0.1 (progetto universitario; python-requests)"
@@ -152,7 +152,7 @@ def iter_blocks(items, size=15):
 
 
 def cached_json(cache_path, key, fetch):
-    """Cache JSON chiave->valore su disco (salvataggio incrementale)."""
+    """Key->value JSON cache on disk (incremental saving)."""
     cache_path = pathlib.Path(cache_path)
     cache = load_json(cache_path) if cache_path.exists() else {}
     if key not in cache:

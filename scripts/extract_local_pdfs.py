@@ -1,4 +1,4 @@
-"""Step 1.3b - Extracts the data from the vector PDFs in fonti_locali/ (reading the graphics, not the text).
+"""Step 1.3b - Extracts the data from the vector PDFs in local_sources/ (reading the graphics, not the text).
 
 1) Orto da Coltivare (odc-tabella-nord/centro/sud.pdf): for each row the coloured bars
    red=sowing in seed trays, blue=direct sowing, green=transplanting, orange=harvest, with half-month resolution
@@ -17,7 +17,7 @@ import hashlib
 
 import pymupdf
 
-from common import CONFIG, FONTI, RAW, load_json, save_json
+from common import CONFIG, LOCAL_SOURCES, RAW, load_json, save_json
 
 BAR = {"seedbed": (0.70, 0.19, 0.20), "direct": (0.00, 0.68, 0.94), "transplant": (0.20, 0.52, 0.37), "harvest": (0.96, 0.51, 0.12)}
 SUN_FULL, SUN_LIGHT, CLOUD = (1.0, 0.8, 0.02), (1.0, 0.96, 0.52), (0.53, 0.6, 0.76)
@@ -39,8 +39,8 @@ def page_geometry(page):
     bands = sorted({round(x["rect"].y0, 1) for x in d
                     if x.get("fill") and x["rect"].width > 500 and 15 < x["rect"].height < 40})
     if len(vl) < 13 or len(bands) < 2:
-        return d, [], None, None          # pagina senza tabella (es. lettera dell'autore)
-    # i primi 13 separatori verticali delimitano i 12 mesi
+        return d, [], None, None          # page without a table (e.g. the author's letter)
+    # the first 13 vertical separators bound the 12 months
     cols = [vl[0][1]] + [(a + b) / 2 for a, b in vl[1:13]]
     y0, pitch = bands[0], (bands[1] - bands[0]) / 2
     return d, cols, y0, pitch
@@ -164,17 +164,17 @@ def main():
     rows = load_json(RAW / "local_pdf_lists.json")["odc_rows"]["rows"]
     res, hashes = {}, {}
     for area, fn in (("nord", "odc-tabella-nord.pdf"), ("centro", "odc-tabella-centro.pdf"), ("sud_isole", "odc-tabella-sud.pdf")):
-        res[area], hashes[area] = parse_odc(FONTI / fn, rows)
+        res[area], hashes[area] = parse_odc(LOCAL_SOURCES / fn, rows)
         print(area, "rows read:", len(res[area]))
     diff = [r for r in rows if not (hashes["nord"].get(r) == hashes["centro"].get(r) == hashes["sud_isole"].get(r))]
     params = load_json(CONFIG / "odc_params_transcribed.json")
     save_json(RAW / "odc_tables.json", {
-        "_source": "fonti_locali/odc-tabella-{nord,centro,sud}.pdf (Orto da Coltivare, M. Cereda) - estrazione vettoriale",
+        "_source": "local_sources/odc-tabella-{nord,centro,sud}.pdf (Orto da Coltivare, M. Cereda) - estrazione vettoriale",
         "areas": res, "params_transcribed": params["rows"],
         "param_cells_differ_between_areas": diff})
     print("rows with depth/spacing cells differing between tables:", diff)
-    wwf = parse_wwf(FONTI / "Calendario-della-Frutta-e-Verdura-di-Stagione.pdf")
-    save_json(RAW / "wwf_calendar.json", {"_source": "fonti_locali/Calendario-della-Frutta-e-Verdura-di-Stagione.pdf (WWF)", "rows": wwf})
+    wwf = parse_wwf(LOCAL_SOURCES / "Calendario-della-Frutta-e-Verdura-di-Stagione.pdf")
+    save_json(RAW / "wwf_calendar.json", {"_source": "local_sources/Calendario-della-Frutta-e-Verdura-di-Stagione.pdf (WWF)", "rows": wwf})
     missing = sorted(set(load_json(RAW / "local_pdf_lists.json")["wwf"]["rows"]) - set(wwf))
     print("WWF rows read:", len(wwf), "| not read:", missing)
 

@@ -10,13 +10,13 @@ import html
 import re
 import sys
 
-from common import DATA, FONTI, RAW, http_get, load_json, save_json
+from common import DATA, LOCAL_SOURCES, RAW, http_get, load_json, save_json
 
 
 def greenpeace_tips():
     from pypdf import PdfReader
     out = {}
-    for pg in PdfReader(str(FONTI / "calendario-frutta-e-verdura-di-stagione_greenpeace.pdf")).pages:
+    for pg in PdfReader(str(LOCAL_SOURCES / "calendario-frutta-e-verdura-di-stagione_greenpeace.pdf")).pages:
         t = pg.extract_text() or ""
         m = re.search(r"(FRUTTO|VERDURA) DEL MESE\s*\n(.+?)\n", t)
         if m:

@@ -17,7 +17,7 @@ DRY = {"cece_chickpea", "lenticchia_lentil", "farro_emmer", "orzo_barley", "gran
        "grano_saraceno_buckwheat", "arachide_peanut", "origano_oregano"}
 LABEL = {"fridge": ("In frigorifero", "In the fridge"),
          "counter_then_fridge": ("Fuori dal frigo finché matura, poi in frigo", "On the counter until ripe, then in the fridge"),
-         "room_temperature": ("A temperatura ambiente", "At room temperature"),   # 2026-11-13: uniforme alle altre
+         "room_temperature": ("A temperatura ambiente", "At room temperature"),   # 2026-11-13: same as the others
          "cool_dry_pantry": ("In dispensa, al fresco e all'asciutto", "In a cool, dry pantry")}
 UCD = {"refrigerator": "fridge", "ripen_on_counter_then_refrigerator": "counter_then_fridge", "room_temperature_only": "room_temperature"}
 FK = {"fridge_only": "fridge", "until_ripe": "counter_then_fridge"}

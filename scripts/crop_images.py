@@ -61,10 +61,10 @@ def main():
                 continue
             if abs(w / h - 1.5) <= TOL:
                 continue
-            if w / h > 1.5:          # troppo larga: taglio ai lati
+            if w / h > 1.5:          # too wide: crop the sides
                 nw = round(h * 1.5)
                 box = ((w - nw) // 2, 0, (w - nw) // 2 + nw, h)
-            else:                    # troppo alta (4:3, quadrata, verticale): taglio sopra e sotto
+            else:                    # too tall (4:3, square, portrait): crop top and bottom
                 nh = round(w / 1.5)
                 top = round((h - nh) * VERTICAL_ANCHOR.get(f.name, 0.5))
                 box = (0, top, w, top + nh)

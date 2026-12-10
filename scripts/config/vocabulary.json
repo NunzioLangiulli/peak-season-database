@@ -88,6 +88,10 @@
         "it": "Fine stagione",
         "en": "End of season"
       },
+      "from_storage": {
+        "it": "Da conservazione",
+        "en": "From storage"
+      },
       "out_of_season": {
         "it": "Fuori stagione",
         "en": "Out of season"
@@ -381,21 +385,6 @@
       "anche_mezzombra": {
         "it": "Anche mezz'ombra",
         "en": "Also partial shade"
-      }
-    },
-    "agricultural_calendar_italy.agronomic_params.lunar_phase_advice": {
-      "_glossary": null,
-      "fase_crescente": {
-        "it": "Luna crescente (tradizione)",
-        "en": "Waxing moon (tradition)"
-      },
-      "fase_calante": {
-        "it": "Luna calante (tradizione)",
-        "en": "Waning moon (tradition)"
-      },
-      "indifferente": {
-        "it": "Indifferente",
-        "en": "Not relevant"
       }
     },
     "images.image_details.view_type": {

@@ -325,7 +325,7 @@ def main():
                 (OUT / iid / fn).unlink()
                 continue
             iso.append({**h, "file": f"{iid}/{fn}"})
-        for t, lst in res.items():                      # nomi definitivi <tipo>_<n>.jpg
+        for t, lst in res.items():                      # final names <type>_<n>.jpg
             for n, h in enumerate(lst, 1):
                 src, dst = OUT / h["file"], OUT / iid / f"{t}_{n}.jpg"
                 src.replace(dst)

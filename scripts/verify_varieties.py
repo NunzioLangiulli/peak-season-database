@@ -54,7 +54,7 @@ def main():
     sfi = load_json(RAW / "slowfood_index.json")
     slugs = [(kind, u, set(s.split("-"))) for kind in ("presidi", "arca") for u, s in sfi[kind].items()]
 
-    def has(w, words):  # uguaglianza o stessa radice (singolare/plurale: peperone/peperoni)
+    def has(w, words):  # equality or same root (singular/plural: peperone/peperoni)
         return any(x == w or (len(w) > 4 and len(x) == len(w) and x[:-1] == w[:-1]) for x in words)
 
     def slow_lookup(toks, first, item_words):

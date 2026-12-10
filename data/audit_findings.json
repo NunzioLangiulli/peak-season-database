@@ -84,11 +84,11 @@
     "msg": "group 1B at 0-2 °C but chill-sensitive below 5 °C"
   },
   {
-    "item": "cachi_persimmon",
-    "area": "texts",
-    "field": "storage_instructions",
-    "severity": "I",
-    "msg": "the text cites 3-3 days in the fridge, FoodKeeper [7, 14]"
+    "item": "albicocca_apricot",
+    "area": "storage",
+    "field": "perishability",
+    "severity": "E",
+    "msg": "perishability level differs from the respiration class"
   },
   {
     "item": "lampone_raspberry",
@@ -112,6 +112,20 @@
     "msg": "the text cites 10-10 days in the fridge, FoodKeeper [28, 42]"
   },
   {
+    "item": "pera_pear",
+    "area": "storage",
+    "field": "perishability",
+    "severity": "E",
+    "msg": "perishability level differs from the respiration class"
+  },
+  {
+    "item": "susina_plum",
+    "area": "storage",
+    "field": "perishability",
+    "severity": "E",
+    "msg": "perishability level differs from the respiration class"
+  },
+  {
     "item": "avocado_avocado",
     "area": "storage",
     "field": "chilling_injury",
@@ -124,27 +138,6 @@
     "field": "storage_compatibility",
     "severity": "W",
     "msg": "group 1B at 0-2 °C but chill-sensitive below 13 °C"
-  },
-  {
-    "item": "fungo_pleurotus_oyster_mushroom",
-    "area": "calendar",
-    "field": "nord.harvest_months",
-    "severity": "I",
-    "msg": "harvest [10, 11, 12, 1, 2] barely overlaps seasonality [7, 8, 9, 10, 11]"
-  },
-  {
-    "item": "fungo_pleurotus_oyster_mushroom",
-    "area": "calendar",
-    "field": "centro.harvest_months",
-    "severity": "I",
-    "msg": "harvest [10, 11, 12, 1, 2] barely overlaps seasonality [6, 7, 8, 9, 10, 11]"
-  },
-  {
-    "item": "fungo_pleurotus_oyster_mushroom",
-    "area": "calendar",
-    "field": "sud_isole.harvest_months",
-    "severity": "I",
-    "msg": "harvest [11, 12, 1, 2, 3] barely overlaps seasonality [6, 7, 8, 9, 10, 11, 12]"
   },
   {
     "item": "orzo_barley",

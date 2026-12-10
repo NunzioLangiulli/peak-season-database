@@ -2,7 +2,7 @@
 
 Logos: for each source (metadata.official_sources) the current logo (its own, shared with another source from the same
 organisation, or none), publisher, title and search text. The logo uploaded by the user:
-  - original in fonti_locali/loghi_fonti/<key>.<ext> (also takes precedence for scripts/fetch_source_favicons.py);
+  - original in local_sources/source_logos/<key>.<ext> (also takes precedence for scripts/fetch_source_favicons.py);
   - app version in app/assets/sources/<key>.png (128 px, light background made transparent, same function);
   - list of dark logos regenerated (app/lib/data/source_logos.g.dart and official_sources[].favicon_dark).
 Publisher, title and search text are saved in scripts/config/source_display.json.
@@ -21,7 +21,7 @@ from common import CONFIG, DATA, ROOT, load_json, save_json
 DISPLAY = CONFIG / "source_display.json"
 LINK_OV = CONFIG / "link_overrides.json"
 LOGOS = ROOT / "app" / "assets" / "sources"
-MANUAL = ROOT / "fonti_locali" / "loghi_fonti"
+MANUAL = ROOT / "local_sources" / "source_logos"
 KEY = re.compile(r"^[a-z0-9_]+$")
 
 

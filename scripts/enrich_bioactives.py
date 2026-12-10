@@ -19,7 +19,7 @@ PRE = "FoodData_Central_sr_legacy_food_csv_2018-04/"
 NUTR = {"337": ("Licopene", "Lycopene"), "338": ("Luteina + zeaxantina", "Lutein + zeaxanthin"),
         "322": ("Alfa-carotene", "Alpha-carotene"), "334": ("Beta-criptoxantina", "Beta-cryptoxanthin")}
 DRAFT_SAME = {"licopene": "337", "luteina": "338", "luteina e zeaxantina": "338", "zeaxantina e luteina": "338"}
-# id alimento -> (fdc_id, corrispondenza)
+# product id -> (fdc_id, match)
 FDC = {
     "aglio_garlic": 169230, "asparago_asparagus": 168389, "carciofo_artichoke": 169205, "carota_carrot": 170393,
     "barbabietola_beetroot": 169145, "bietola_da_coste_swiss_chard": 169991, "bietola_da_taglio_leaf_beet": (170375, "approx"),

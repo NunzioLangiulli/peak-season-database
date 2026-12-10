@@ -1,5 +1,5 @@
 {
- "_doc": "Secondo passaggio (find_image_candidates.py --fill): scarti a vista con i numeri del NOME FILE. Applicati da prune_candidates.py --pass2.",
+ "_doc": "Second pass (find_image_candidates.py --fill): rejections by eye using the FILE NAME numbers. Applied by prune_candidates.py --pass2.",
  "cavolo_nero_black_kale": {
   "full_frame": [
    2,

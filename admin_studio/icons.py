@@ -76,9 +76,9 @@ def catalog():
     return {"svg": svg, "material": material_names(), "material_source": str(APP_MATERIAL.relative_to(ROOT))}
 
 
-# ------------------------------------------------------------------ voci iniziali dal database
+# ------------------------------------------------------------------ initial slots from the database
 SVG_NAME = {"sprout": "svg:season/primizie", "seedling": "svg:season/in_season", "plant_large": "svg:season/peak_season",
-            "plant_drooping": "svg:season/end_of_season", "apple": "svg:season/apple"}
+            "plant_drooping": "svg:season/end_of_season", "warehouse": "svg:season/from_storage", "apple": "svg:season/apple"}
 
 
 def to_ref(name, zone=False):
@@ -102,45 +102,56 @@ def to_db(ref, zone=False):
         return ref.split(":", 1)[1]
     if zone and ref.startswith("svg:zones/"):
         return ref.split("/", 1)[1]
-    return ref                                        # altri SVG: "svg:cartella/nome"
+    return ref                                        # other SVGs: "svg:folder/name"
 
 
 def defaults():
+    """Icon map built from the database, used only when data/ui_config.json is missing. Like the real file, each slot has
+    group/description in Italian and group_en/description_en in English (the studio shows the English ones;
+    app/test/ui_config_test.dart requires all four)."""
     db = load_json(DATA / "database.json")
     m = db["metadata"]
     voc = m.get("vocabulary") or {}
     slots = []
-    lab = lambda v: v.get("it") if isinstance(v, dict) else str(v)  # noqa: E731
+
+    def slot(name, group, desc, icon, target):
+        slots.append({"slot": name, "group": group[0], "group_en": group[1], "description": desc[0], "description_en": desc[1],
+                      "icon": icon, "target": target})
+
+    lab = lambda v, lang: v.get(lang) if isinstance(v, dict) else str(v)  # noqa: E731
     for code, v in (voc.get("seasonality.state") or {}).items():
         if code.startswith("_") or not isinstance(v, dict):
             continue
-        slots.append({"slot": f"seasonality.state.{code}", "group": "Stati stagionali (indicatore a 3 punti e calendario)",
-                      "description": f"Stato \"{lab(v)}\"", "icon": to_ref(v.get("icon")), "target": "database"})
+        slot(f"seasonality.state.{code}", ("Stati stagionali (indicatore a 3 punti e calendario)", "Season states (3-dot indicator and calendar)"),
+             (f"Stato \"{lab(v, 'it')}\"", f"State \"{lab(v, 'en')}\""), to_ref(v.get("icon")), "database")
     for code, v in (voc.get("category") or {}).items():
         if code.startswith("_") or not isinstance(v, dict):
             continue
-        slots.append({"slot": f"category.{code}", "group": "Categorie (filtri)", "description": f"Categoria \"{lab(v)}\"",
-                      "icon": to_ref(v.get("icon")), "target": "database"})
+        slot(f"category.{code}", ("Categorie (filtri)", "Categories (filters)"),
+             (f"Categoria \"{lab(v, 'it')}\"", f"Category \"{lab(v, 'en')}\""), to_ref(v.get("icon")), "database")
     for code, v in (voc.get("seasonality.estimates") or {}).items():
         if code.startswith("_") or not isinstance(v, dict) or v.get("icon") in (None, "≈"):
             continue
-        slots.append({"slot": f"seasonality.estimates.{code}", "group": "Stime e dati mancanti", "description": f"\"{lab(v)}\"",
-                      "icon": to_ref(v.get("icon")), "target": "database"})
+        slot(f"seasonality.estimates.{code}", ("Stime e dati mancanti", "Estimates and missing data"),
+             (f"\"{lab(v, 'it')}\"", f"\"{lab(v, 'en')}\""), to_ref(v.get("icon")), "database")
     for z, v in (m.get("eufic_climatic_zones_legend") or {}).items():
         if z.startswith("_") or not isinstance(v, dict):
             continue
-        slots.append({"slot": f"zone.{z}", "group": "Zone climatiche (mappa e filtri)", "description": f"Zona {v.get('it')}",
-                      "icon": to_ref(v.get("icon"), zone=True), "target": "database"})
-    app = [("storage.frigorifero", "Conservazione", "Dove conservarlo: frigorifero", "svg:ui/fridge"),
-           ("storage.temperatura_ambiente", "Conservazione", "Dove conservarlo: temperatura ambiente", "svg:ui/room_temp"),
-           ("storage.dispensa", "Conservazione", "Dove conservarlo: dispensa", "svg:ui/pantry"),
-           ("nav.home", "Barra di navigazione", "Scheda Home (non selezionata)", "material:eco"),
-           ("nav.shopping", "Barra di navigazione", "Scheda Lista Spesa", "material:checklist"),
-           ("nav.settings", "Barra di navigazione", "Scheda Impostazioni", "material:settings")]
-    slots += [{"slot": s, "group": g, "description": d, "icon": i, "target": "app"} for s, g, d, i in app]
-    return {"_meta": {"description": "Mappa delle icone dell'app, modificabile con l'Admin Studio (scheda Icone). icon = svg:<cartella>/<nome> "
-                                     "(app/assets/icons) oppure material:<nome> (Material Symbols Rounded). target database = scritta anche nel "
-                                     "database da build_app_support_metadata.py.", "updated": date.today().isoformat()},
+        slot(f"zone.{z}", ("Zone climatiche (mappa e filtri)", "Climate zones (map and filters)"),
+             (f"Zona {v.get('it')}", f"{v.get('en')} zone"), to_ref(v.get("icon"), zone=True), "database")
+    storage = ("Conservazione", "Storage")
+    nav = ("Barra di navigazione", "Navigation bar")
+    for name, group, desc, icon in [
+            ("storage.frigorifero", storage, ("Dove conservarlo: frigorifero", "Where to store it: fridge"), "svg:ui/fridge"),
+            ("storage.temperatura_ambiente", storage, ("Dove conservarlo: temperatura ambiente", "Where to store it: room temperature"), "svg:ui/room_temp"),
+            ("storage.dispensa", storage, ("Dove conservarlo: dispensa", "Where to store it: pantry"), "svg:ui/pantry"),
+            ("nav.home", nav, ("Scheda Home (non selezionata)", "Home tab (not selected)"), "material:eco"),
+            ("nav.shopping", nav, ("Scheda Lista Spesa", "Shopping List tab"), "material:checklist"),
+            ("nav.settings", nav, ("Scheda Impostazioni", "Settings tab"), "material:settings")]:
+        slot(name, group, desc, icon, "app")
+    return {"_meta": {"description": "Map of the app icons, editable with the Admin Studio (Icons tab). icon = svg:<folder>/<name> "
+                                     "(app/assets/icons) or material:<name> (Material Symbols Rounded). target database = also written into the "
+                                     "database by build_app_support_metadata.py.", "updated": date.today().isoformat()},
             "icon_slots": slots}
 
 

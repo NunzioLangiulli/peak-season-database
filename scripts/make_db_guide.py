@@ -20,7 +20,7 @@ def trim_months(o):
     if isinstance(o, dict):
         return {k: trim_months(v) for k, v in o.items()}
     if isinstance(o, list) and len(o) == 12 and all(isinstance(x, str) for x in o):
-        return " ".join({"out_of_season": "·", "in_season": "S", "peak_season": "P", "primizie": "p", "end_of_season": "f",
+        return " ".join({"out_of_season": "·", "in_season": "S", "peak_season": "P", "primizie": "p", "end_of_season": "f", "from_storage": "c",
                          "not_applicable": "x"}[x] for x in o)
     if isinstance(o, list) and len(o) == 12 and all(isinstance(x, bool) for x in o):
         return "".join("S" if x else "·" for x in o)
@@ -99,7 +99,7 @@ def main():
 
     w("## 7. Agricultural (garden) calendar\n")
     w(js(it["agricultural_calendar_italy"], 1500))
-    w("Sowing, transplanting and harvest months by area, with agronomic parameters (depth, spacing, exposure, moon) "
+    w("Sowing, transplanting and harvest months by area, with agronomic parameters (depth, spacing, exposure) "
       "from Orto da Coltivare. For fruit, herbs and cereals the draft values are still used (documented gap).\n")
 
     w("## 8. Buying, ripening and storage\n")

@@ -1,0 +1,123 @@
+{
+ "_doc": "Growth stages observed in the field, from the EFSA/WUR curated phenology dataset (Zenodo record 17658924, version 2025-06-16 without PEP725; data/raw/efsa_bbch_zenodo). Only products of the database whose crop is in the dataset and has observations: barley (winter and spring shown apart; observations without the type are not used) and potato. Durum wheat and faba bean have no observations at these stages; grain maize and sugar beet are not the same product as sweet corn and beetroot, so they are not used. Used by build_field_phenology.py.",
+ "rule": {
+  "min_obs": 10,
+  "min_share_pct": 20
+ },
+ "note": [
+  "Mesi in cui cade la maggior parte delle osservazioni in prove di campo (dataset EFSA/WUR): un mese conta se ha almeno il 20% delle osservazioni, con almeno 10 osservazioni per area. Le aree senza abbastanza osservazioni restano vuote.",
+  "Months holding most of the field-trial observations (EFSA/WUR dataset): a month counts when it has at least 20% of the observations, with at least 10 observations per area. Areas without enough observations stay empty."
+ ],
+ "stages": [
+  {
+   "key": "sowing",
+   "bbch": [
+    "00"
+   ],
+   "label": [
+    "Semina",
+    "Sowing"
+   ]
+  },
+  {
+   "key": "emergence",
+   "bbch": [
+    "09"
+   ],
+   "label": [
+    "Emergenza",
+    "Emergence"
+   ]
+  },
+  {
+   "key": "flowering",
+   "bbch": [
+    "61",
+    "65"
+   ],
+   "label": [
+    "Fioritura",
+    "Flowering"
+   ]
+  },
+  {
+   "key": "ripeness",
+   "bbch": [
+    "89"
+   ],
+   "label": [
+    "Maturazione Piena",
+    "Full Ripeness"
+   ]
+  },
+  {
+   "key": "harvest",
+   "bbch": [
+    "99"
+   ],
+   "label": [
+    "Raccolta",
+    "Harvest"
+   ]
+  }
+ ],
+ "items": {
+  "orzo_barley": [
+   {
+    "efsa_crops": [
+     "BARW"
+    ],
+    "label": [
+     "Orzo Invernale",
+     "Winter Barley"
+    ],
+    "stages": [
+     "sowing",
+     "emergence",
+     "flowering",
+     "ripeness",
+     "harvest"
+    ]
+   },
+   {
+    "efsa_crops": [
+     "BARS"
+    ],
+    "label": [
+     "Orzo Primaverile",
+     "Spring Barley"
+    ],
+    "stages": [
+     "sowing",
+     "emergence",
+     "flowering",
+     "ripeness",
+     "harvest"
+    ]
+   }
+  ],
+  "patata_potato": [
+   {
+    "efsa_crops": [
+     "POT"
+    ],
+    "label": [
+     "Patata",
+     "Potato"
+    ],
+    "stages": [
+     "sowing",
+     "emergence",
+     "flowering",
+     "harvest"
+    ],
+    "stage_labels": {
+     "sowing": [
+      "Piantagione",
+      "Planting"
+     ]
+    }
+   }
+  ]
+ }
+}

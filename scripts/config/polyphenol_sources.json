@@ -1,5 +1,5 @@
 {
- "_doc": "Corrispondenze per enrich_polyphenols.py. usda_ndb_fallback: codice NDB della USDA Flavonoid Database 3.3 quando il codice FDC dell'alimento (enrich_bioactives.FDC) non e' presente nella banca dati dei flavonoidi ('approx' = voce simile). phenol_explorer: nome dell'alimento in Phenol-Explorer 3.6 (solo crudo/fresco; 'approx' = voce simile).",
+ "_doc": "Matches for enrich_polyphenols.py. usda_ndb_fallback: USDA Flavonoid Database 3.3 NDB code when the product's FDC code (enrich_bioactives.FDC) is not in the flavonoid database ('approx' = similar entry). phenol_explorer: product name in Phenol-Explorer 3.6 (raw/fresh only; 'approx' = similar entry).",
  "usda_ndb_fallback": {
   "arachide_peanut": [
    "16089",

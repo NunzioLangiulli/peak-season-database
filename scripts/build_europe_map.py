@@ -147,7 +147,7 @@ def main():
             d, _, _ = path_for(f["geometry"], VIEW, W, 0.6)
             if d:
                 shapes.append(f'<path d="{d}" fill="{land}"/>')
-        # 2) regioni biogeografiche colorate
+        # 2) coloured biogeographical regions
         for f in eea["features"]:
             code = f["properties"]["code"]
             if code == "Outside":
@@ -157,7 +157,7 @@ def main():
             d = path_3035(f["geometry"])
             if d:
                 shapes.append(f'<path d="{d}" fill="{color}" stroke="{color}" stroke-width="0.4"/>')
-        # 3) confini degli Stati sopra, sottili
+        # 3) thin country borders on top
         for f in ne["features"]:
             d, _, _ = path_for(f["geometry"], VIEW, W, 0.6)
             if d:

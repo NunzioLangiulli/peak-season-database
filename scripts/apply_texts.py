@@ -52,7 +52,7 @@ def main():
                        "health_benefits_and_curiosities": n["health_benefits_and_curiosities"],
                        "culinary_waste_reduction": n["culinary_waste_reduction"], "primary_location": r["primary_location"],
                        "ripening_type": r["ripening_type"]}
-        # --- testi scritti
+        # --- written texts
         bg["shopping_list_preview"], bg["detailed_selection"] = bil(t["sl"]), bil(t["ds"])
         r["card_short_storage"], r["storage_instructions"] = bil(t["cs"]), bil(t["si"])
         n["health_benefits_and_curiosities"], n["culinary_waste_reduction"] = bil(t["hb"]), bil(t["wr"])
@@ -60,7 +60,7 @@ def main():
         for k, lim in (("sl", 130), ("cs", 42)):
             if len(t[k][0]) > lim or len(t[k][1]) > lim:
                 warn.append(f"{iid}: {k} oltre {lim} caratteri")
-        # --- template: etichetta maturazione
+        # --- template: ripening label
         if iid in DRY:
             r["ripening_badge_label"] = {"it": "Prodotto secco, a lunga conservazione", "en": "Dry product, long shelf life"}
         elif t["rt"] == "climaterico":
@@ -89,7 +89,7 @@ def main():
             parts_it.append("conservalo separato da verdure a foglia e frutta da conservare")
             parts_en.append("store it apart from leafy greens and fruit you want to keep")
         eth["compatibility_notes"] = {"it": "; ".join(parts_it).capitalize() + ".", "en": "; ".join(parts_en).capitalize() + "."} if parts_it else None
-        # --- template: gestione maturazione
+        # --- template: ripening management
         crit = ph["chilling_injury"]["critical_temperature_c"] if ph["chilling_injury"]["susceptible"] else None
         base = {"frigorifero": ("Conservalo in frigorifero, protetto dalla disidratazione", "Keep it in the fridge, protected from drying out"),
                 "temperatura_ambiente": ("Tienilo in un luogo fresco, lontano da sole e fonti di calore", "Keep it in a cool place, away from sun and heat"),

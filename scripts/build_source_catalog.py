@@ -9,11 +9,11 @@ import collections
 
 from common import DATA, ROOT, load_json, save_json
 
-TOPIC = {  # etichette bilingui degli argomenti
-    "nutrition": ("Nutrizione", "Nutrition"), "edible_portion": ("Parte edibile", "Edible portion"), "bioactive_compounds": ("Composti bioattivi", "Bioactive compounds"),
+TOPIC = {  # bilingual topic labels
+    "nutrition": ("Nutrizione", "Nutrition"), "edible_portion": ("Parte edibile", "Edible portion"), "edible_parts": ("Parti che si mangiano e scarti", "Edible and discarded parts"), "bioactive_compounds": ("Composti bioattivi", "Bioactive compounds"),
     "nutrition_claims": ("Claim UE", "EU claims"), "percent_nrv": ("%VNR", "%NRV"), "allergens": ("Allergeni", "Allergens"), "reference_intakes": ("LARN", "LARN"),
     "reference_portion": ("Porzioni", "Portions"), "seasonality": ("Stagionalità", "Seasonality"), "seasonality_europe": ("Stagionalità europea", "European seasonality"),
-    "agricultural_calendar": ("Calendario agricolo", "Growing calendar"), "agronomic_params": ("Parametri di coltivazione", "Growing parameters"),
+    "agricultural_calendar": ("Calendario agricolo", "Growing calendar"), "production_italy": ("Dove Si Coltiva", "Where It Is Grown"), "agronomic_params": ("Parametri di coltivazione", "Growing parameters"),
     "postharvest": ("Post-raccolta", "Postharvest"), "ethylene": ("Etilene", "Ethylene"), "chilling_injury": ("Danno da freddo", "Chilling injury"),
     "storage_compatibility": ("Conservazione compatibile", "Compatible storage"), "home_storage": ("Conservazione in casa", "Home storage"),
     "botany": ("Botanica", "Botany"), "botany_upov_code": ("Codice UPOV", "UPOV code"), "varieties": ("Varietà", "Varieties"), "dop_igp": ("DOP/IGP", "PDO/PGI"),

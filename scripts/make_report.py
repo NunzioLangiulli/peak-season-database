@@ -81,7 +81,7 @@ def main():
         ["Bilingual {it, en} texts", count_bilingual(db), "everything the user reads exists in Italian and English (§3.4)"],
         ["Schema validation", "0 data errors", f"only image-file warnings remain ({img_err})"],
         ["Systematic re-check (data)", f"{sev['E']} errors, {sev['W']} to review, {sev['I']} informational", "all explained (§6.3)"],
-        ["Values still to verify", pend, "almost all agricultural calendars of fruit, herbs and cereals (§7)"],
+        ["Values still to verify", pend, "draft values verified on 2026-12-07 or retired to draft_legacy_values.json (§7)"],
         ["Fields without data", miss, "real gaps, mapped in §7"],
         ["Non-applicable fields, with reason", na, "e.g. chilling injury for produce that is not sensitive"],
     ], ["Item", "Value", "Notes"]))
@@ -235,7 +235,7 @@ def main():
         w(f"- {t}")
     w("\nNot recoverable from accessible sources (documented gaps):\n")
     for t in [
-        "**Agricultural calendars of fruit, herbs and cereals by macro-area**: neither ISMEA nor regional services publish structured data for North/Centre/South; the draft values remain \"to verify\".",
+        "**Agricultural calendars of fruit, herbs and cereals by macro-area** (resolved on 2026-12-07, `apply_pending_verification.py`): months, spacing and exposure from Orto da Coltivare sheets, the Sicilian and Emilia-Romagna integrated production specifications and PDO/PGI specifications (harvest only, representative territory); rice in the North from the USDA FAS crop calendar for Italy (added on 2026-12-08). Draft values with no source were moved to `draft_legacy_values.json` and are now missing. Still missing: rice in the Centre and South; barley harvest and North/Centre sowing; oat Centre sowing and harvest; emmer North/South; buckwheat Centre/South; avocado and mango North/Centre; chestnut planting and growing parameters. The moon phase is never stored (traditional practice with no scientific basis).",
         "**Local varieties (Law 194/2015)**: there is no downloadable national list, only heterogeneous regional registers.",
         "**Missing Atlantic, Continental, Boreal and Pannonian zones**: they mostly concern products not grown there (citrus, persimmon, loquat, prickly pear); they stay empty.",
         "**Agronomic parameters of herbs and mushrooms (CREA-OF)**: not attempted in this phase.",

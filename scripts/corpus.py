@@ -20,7 +20,7 @@ import unicodedata
 
 KEY = "shared_descriptions_corpus"
 MIN_USES = 3
-MIN_ITEMS = 2                                                # testi comuni ad almeno due prodotti diversi
+MIN_ITEMS = 2                                                # texts shared by at least two different products
 FIELDS = {"tip", "tips", "speed_up", "slow_down", "symptoms", "compatibility_notes", "basis", "availability_note",
           "derivation_notes", "curve_basis", "cultivation_notes", "derivation", "note", "storage_instructions", "method",
           "description", "explanation", "summary", "consumption_tip", "ideal_conditions"}

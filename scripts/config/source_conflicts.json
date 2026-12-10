@@ -1,5 +1,5 @@
 {
-  "_doc": "Casi generali in cui le fonti danno valori diversi: perché accade, come si è deciso, perché. Bilingue, in metadata.source_conflicts.",
+  "_doc": "General cases where the sources give different values: why it happens, what was decided and why. Bilingual, in metadata.source_conflicts.",
   "conflicts": [
     {
       "id": "draft_vs_sources",
@@ -306,6 +306,54 @@
       "rationale": [
         "Leggibilità per l'utente e verificabilità sul registro.",
         "Readability for the user and verifiability on the register."
+      ]
+    },
+    {
+      "id": "rice_harvest_italy",
+      "topic": "agricultural_calendar",
+      "sources": [
+        "usda_fas_ipad",
+        "fao_rice_conference"
+      ],
+      "issue": [
+        "Per la raccolta del riso il calendario USDA per l'Italia indica ottobre-novembre, una relazione FAO per l'Europa occidentale da metà settembre a fine ottobre.",
+        "For the rice harvest the USDA calendar for Italy gives October-November, an FAO paper for Western Europe mid-September to late October."
+      ],
+      "why": [
+        "Le due fonti hanno ambiti diversi (Italia contro Europa occidentale) e anni diversi (2026 contro 2004); la semina coincide (aprile-maggio).",
+        "The two sources cover different areas (Italy versus Western Europe) and years (2026 versus 2004); sowing matches (April-May)."
+      ],
+      "decision": [
+        "Si usa il calendario USDA, specifico per l'Italia, e si riporta l'altra indicazione nella nota del prodotto.",
+        "The USDA calendar, specific to Italy, is used and the other indication is given in the product note."
+      ],
+      "rationale": [
+        "Vale la fonte più specifica per il territorio; nessun mese aggiunto per unione di ambiti diversi.",
+        "The source most specific to the area prevails; no months are added by merging different areas."
+      ]
+    },
+    {
+      "id": "ec_calendar_vs_eufic",
+      "topic": "seasonality_europe",
+      "sources": [
+        "eu_commission_fv_calendar",
+        "eufic_map"
+      ],
+      "issue": [
+        "In 4 casi su 163 il calendario della Commissione europea indica un prodotto raccolto in una stagione in cui EUFIC lo dà fuori stagione: lamponi in inverno (zona mediterranea); indivia, fagiolini e kiwi in inverno (zona temperata/continentale).",
+        "In 4 cases out of 163 the European Commission calendar lists a product as harvested in a season when EUFIC has it out of season: raspberries in winter (Mediterranean zone); endive, green beans and kiwifruit in winter (temperate/continental zone)."
+      ],
+      "why": [
+        "La Commissione dà un elenco indicativo e non esaustivo per stagione, sui principali Paesi produttori, e la sua zona temperata non coincide con la zona continentale EUFIC; EUFIC dà i mesi dai calendari nazionali.",
+        "The Commission gives an indicative, non-exhaustive list by season for the top producing countries, and its temperate zone does not match the EUFIC continental zone; EUFIC gives months from national calendars."
+      ],
+      "decision": [
+        "Restano i mesi EUFIC; la Commissione serve solo da controllo e il caso è annotato nella scheda del prodotto.",
+        "The EUFIC months stay; the Commission is used only as a check and the case is noted in the product record."
+      ],
+      "rationale": [
+        "Il dato per mese è più preciso di quello per stagione; nessun mese aggiunto da un dato per stagione.",
+        "Monthly data is more precise than seasonal data; no month is added from a seasonal listing."
       ]
     }
   ]

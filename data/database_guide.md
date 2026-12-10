@@ -323,7 +323,7 @@ In the excerpt the 12 months (Jan→Dec) are abbreviated: `·` out of season, `p
     "sun_exposure": "molto_soleggiato",
   …
 ```
-Sowing, transplanting and harvest months by area, with agronomic parameters (depth, spacing, exposure, moon) from Orto da Coltivare. For fruit, herbs and cereals the draft values are still used (documented gap).
+Sowing, transplanting and harvest months by area, with agronomic parameters (depth, spacing, exposure) from Orto da Coltivare. For fruit, herbs and cereals the draft values are still used (documented gap).
 
 ## 8. Buying, ripening and storage
 
@@ -856,7 +856,7 @@ Texts: benefits (only with nutrients consistent with the claims) and anti-waste 
   ]
 }
 ```
-`sources_used` lists **all** the sources used for this product (27 for the tomato), with topic, URL and local files. `useful_links` are the links shown to the user (12). `source_codes` holds the exact record codes (CREA, BDA, FDC…).
+`sources_used` lists **all** the sources used for this product (29 for the tomato), with topic, URL and local files. `useful_links` are the links shown to the user (12). `source_codes` holds the exact record codes (CREA, BDA, FDC…).
 
 ## 11. Traceability: `data_completeness`
 
@@ -866,15 +866,15 @@ Texts: benefits (only with nutrients consistent with the claims) and anti-waste 
   "fields_pending_verification": [],
   "missing_fields": [
     "names.synonyms",
+    "nutrition_and_sustainability.edible_parts.edible",
     "ripening_and_storage.postharvest_physiology.estimated_shelf_life_days.commercial_optimal_days",
-    "ripening_and_storage.postharvest_physiology.freezing_point_c",
-    "seasonality.eufic_climatic_zones.pannonian"
+    "ripening_and_storage.postharvest_physiology.freezing_point_c"
   ],
   "not_applicable_fields": [
+    "agricultural_calendar_italy.agronomic_params.lunar_phase_advice",
     "agricultural_calendar_italy.centro.cultivation_notes",
     "agricultural_calendar_italy.nord.cultivation_notes",
-    "agricultural_calendar_italy.sud_isole.cultivation_notes",
-    "botany.upov_note"
+    "agricultural_calendar_italy.sud_isole.cultivation_notes"
   ],
   "discrepancies": [
     {
@@ -931,6 +931,10 @@ This block is for maintainers, not for users: it says what came from the draft, 
 - `nutrition_claims_eu_rules`
 - `detail_display_rules`
 - `macros_note`
+- `id_redirects`
+- `agricultural_calendar_rules`
+- `italy_regions_legend`
+- `seasonality_source_rules`
 
 The **legends** (seasonal states, zones, perishability, storage, compatibility groups) and the **methods** (seasonality, postharvest, protein, footprints) are designed to be read directly by the app.
 
@@ -961,7 +965,7 @@ The app can be used entirely in Italian or entirely in English:
   }
 }
 ```
-Vocabulary groups (26): `category`, `botany.plant_part_used`, `seasonality.state`, `seasonality.italy_macro_areas`, `seasonality.eufic_climatic_zones`, `seasonality.estimates`, `seasonality.estimates.from`, `month`, `ripening_and_storage.ripening_type`, `ripening_and_storage.primary_location`, `class_scale`, `ripening_and_storage.postharvest_physiology.freezing_susceptibility`, `ripening_and_storage.home_storage.location`, `ripening_and_storage.postharvest_physiology.estimated_shelf_life_days.room_temp_mode`, `ripening_and_storage.storage_compatibility.group`, `agricultural_calendar_italy.agronomic_params.sun_exposure`, `agricultural_calendar_italy.agronomic_params.lunar_phase_advice`, `images.image_details.view_type`, `botany.upov_register`, `nutrition_and_sustainability.bioactive_compounds.group`, `ripening_and_storage.ethylene_compatibility.ethylene_production_class`, `ripening_and_storage.ethylene_compatibility.sensitive_to_ethylene`, `sustainability_level`, `match`, `nutrition_and_sustainability.allergens_eu.annex_ii_number`, `botany.family`.
+Vocabulary groups (25): `category`, `botany.plant_part_used`, `seasonality.state`, `seasonality.italy_macro_areas`, `seasonality.eufic_climatic_zones`, `seasonality.estimates`, `seasonality.estimates.from`, `month`, `ripening_and_storage.ripening_type`, `ripening_and_storage.primary_location`, `class_scale`, `ripening_and_storage.postharvest_physiology.freezing_susceptibility`, `ripening_and_storage.home_storage.location`, `ripening_and_storage.postharvest_physiology.estimated_shelf_life_days.room_temp_mode`, `ripening_and_storage.storage_compatibility.group`, `agricultural_calendar_italy.agronomic_params.sun_exposure`, `images.image_details.view_type`, `botany.upov_register`, `nutrition_and_sustainability.bioactive_compounds.group`, `ripening_and_storage.ethylene_compatibility.ethylene_production_class`, `ripening_and_storage.ethylene_compatibility.sensitive_to_ethylene`, `sustainability_level`, `match`, `nutrition_and_sustainability.allergens_eu.annex_ii_number`, `botany.family`.
 
 ## 14. Glossary and "?" icons
 
@@ -1025,7 +1029,7 @@ Explanations are written once, in `metadata.glossary`, and reached from several 
       "publisher": {
   …
 ```
-Each entry: `term`, `short` (one line for the tooltip), `text` (full explanation), `sources` (name and URL from the catalogue), `see_also`. Entries (41): `climacteric`, `non_climacteric`, `ethylene`, `keep_away_from`, `perishability`, `chilling_injury`, `lowest_safe_temperature`, `freezing_point`, `freezing_susceptibility`, `optimal_storage`, `shelf_life_home`, `home_storage`, `storage_compatibility`, `seasonality_states`, `italy_macro_areas`, `eufic_zones`, `seasonality_estimate`, `sowing_transplant`, `edible_portion`, `available_carbohydrates`, `inulin`, `carbs_by_difference`, `nrv`, `nutrition_claims`, `larn`, `reference_portion`, `allergens`, `gluten`, `carotenoids`, `polyphenols`, `flavonoids`, `carbon_footprint`, `water_footprint`, `greenhouse`, `dop_igp`, `pat`, `slow_food`, `varieties`, `scientific_name`, `favism`, `useful_links`.
+Each entry: `term`, `short` (one line for the tooltip), `text` (full explanation), `sources` (name and URL from the catalogue), `see_also`. Entries (44): `climacteric`, `non_climacteric`, `ethylene`, `keep_away_from`, `perishability`, `chilling_injury`, `lowest_safe_temperature`, `freezing_point`, `freezing_susceptibility`, `optimal_storage`, `shelf_life_home`, `home_storage`, `storage_compatibility`, `seasonality_states`, `italy_macro_areas`, `eufic_zones`, `seasonality_estimate`, `sowing_transplant`, `edible_portion`, `edible_parts`, `available_carbohydrates`, `inulin`, `carbs_by_difference`, `nrv`, `nutrition_claims`, `larn`, `reference_portion`, `allergens`, `gluten`, `carotenoids`, `polyphenols`, `flavonoids`, `carbon_footprint`, `water_footprint`, `greenhouse`, `dop_igp`, `pat`, `slow_food`, `varieties`, `scientific_name`, `favism`, `useful_links`, `production_italy`, `field_phenology`.
 
 ```json
 {
@@ -1155,6 +1159,16 @@ Each entry: `term`, `short` (one line for the tooltip), `text` (full explanation
 - **Products (144)**: aglio_garlic, agretti_saltwort, albicocca_apricot, alchechengi_cape_gooseberry, amarena_sour_cherry, ananas_pineapple, anguria_watermelon, arachide_peanut, arancia_orange, asparago_asparagus, asparago_selvatico_wild_asparagus, avena_oat, avocado_avocado, banana_banana, barbabietola_beetroot, basilico_basil, bietola_da_coste_swiss_chard, broccolo_broccoli, broccolo_romanesco_romanesco, cachi_persimmon, carciofo_artichoke, cardo_cardoon, cardoncello_king_oyster_mushroom, carota_carrot, carruba_carob, castagna_chestnut, cavoletto_di_bruxelles_brussels_sprout, cavolfiore_cauliflower, cavolo_cappuccio_cabbage, cavolo_cinese_chinese_cabbage, cavolo_nero_black_kale, cavolo_rapa_kohlrabi, cavolo_rosso_red_cabbage, cavolo_verza_savoy_cabbage, cece_chickpea, cetriolo_cucumber, cicoria_da_taglio_cutting_chicory, ciliegia_cherry, cima_di_rapa_turnip_greens, cipolla_estiva_summer_onion, cipolla_invernale_winter_onion, cipollotto_spring_onion, clementine_clementine, cocco_coconut, crescione_watercress, daikon_daikon, erba_cipollina_chives, fagiolino_green_bean, fagiolo_bean, farro_emmer, fava_broad_bean, fico_d_india_prickly_pear, fico_fig, finferlo_chanterelle, finocchio_fennel, fragola_strawberry, fungo_champignon_button_mushroom, fungo_ovolo_caesars_mushroom, fungo_pleurotus_oyster_mushroom, fungo_porcino_porcini_mushroom, gelso_mulberry, giuggiola_jujube, gombo_okra, grano_duro_durum_wheat, grano_saraceno_buckwheat, indivia_belga_belgian_endive, indivia_riccia_curly_endive, kiwi_kiwifruit, lampone_raspberry, lattuga_da_cespo_head_lettuce, lattuga_da_taglio_leaf_lettuce, lenticchia_lentil, lime_lime, limone_lemon, litchi_lychee, mais_corn, mandarino_mandarin, mandorla_almond, mango_mango, maracuja_passion_fruit, mela_apple, mela_cotogna_quince, melanzana_eggplant, melograno_pomegranate, melone_melon, menta_mint, mirabella_mirabelle_plum, mirtillo_blueberry, mirtillo_rosso_lingonberry, mora_blackberry, navone_swede, nespola_loquat, nocciola_hazelnut, noce_walnut, oliva_olive, origano_oregano, orzo_barley, papaya_papaya, pastinaca_parsnip, patata_dolce_sweet_potato, patata_potato, peperoncino_chili_pepper, peperone_bell_pepper, pera_pear, pesca_noce_nectarine, pesca_peach, pisello_pea, pistacchio_pistachio, pomodoro_tomato, pompelmo_grapefruit, porro_leek, prezzemolo_parsley, puntarelle_puntarelle, rabarbaro_rhubarb, radicchio_radicchio, rapa_turnip, ravanello_radish, ribes_nero_blackcurrant, ribes_redcurrant, riso_rice, rosmarino_rosemary, rucola_arugula, salvia_sage, sambuco_elderberry, scalogno_shallot, scarola_escarole, scorzonera_black_salsify, sedano_celery, sedano_rapa_celeriac, shiitake_shiitake, spinacio_spinach, spugnola_morel, susina_plum, taccola_snow_pea, tartufo_nero_black_truffle, timo_thyme, topinambur_jerusalem_artichoke, uva_spina_gooseberry, uva_table_grape, valerianella_corn_salad, zafferano_saffron, zucca_pumpkin, zucchina_spinosa_chayote, zucchina_zucchini
 - **Glossary entries**: larn, reference_portion
 
+### Wikimedia Commons API
+
+`wikimedia` · https://commons.wikimedia.org/w/api.php
+
+- **What it is**: Wikimedia Commons.
+- **Why it is authoritative**: An archive of images with verifiable free licences.
+- **What it offers**: Photos with author and licence (CC0, CC BY, CC BY-SA, public domain).
+- **Used for**: Images
+- **Products (143)**: aglio_garlic, agretti_saltwort, albicocca_apricot, alchechengi_cape_gooseberry, amarena_sour_cherry, ananas_pineapple, anguria_watermelon, arachide_peanut, arancia_orange, asparago_asparagus, asparago_selvatico_wild_asparagus, avena_oat, avocado_avocado, banana_banana, barbabietola_beetroot, basilico_basil, broccolo_romanesco_romanesco, cachi_persimmon, carciofo_artichoke, cardo_cardoon, cardoncello_king_oyster_mushroom, carota_carrot, carruba_carob, cavoletto_di_bruxelles_brussels_sprout, cavolo_cappuccio_cabbage, cavolo_cinese_chinese_cabbage, cavolo_nero_black_kale, cavolo_rapa_kohlrabi, cavolo_rosso_red_cabbage, cece_chickpea, cedro_citron, cetriolo_cucumber, chinotto_chinotto, cicerchia_grass_pea, cicoria_da_taglio_cutting_chicory, ciliegia_cherry, cima_di_rapa_turnip_greens, cipolla_estiva_summer_onion, cipolla_invernale_winter_onion, cipollotto_spring_onion, clementine_clementine, cocco_coconut, crescione_watercress, daikon_daikon, erba_cipollina_chives, fagiolino_green_bean, fagiolo_bean, farro_emmer, fava_broad_bean, fico_d_india_prickly_pear, fico_fig, finferlo_chanterelle, finocchio_fennel, fragola_strawberry, fungo_champignon_button_mushroom, fungo_ovolo_caesars_mushroom, fungo_pleurotus_oyster_mushroom, fungo_porcino_porcini_mushroom, gelso_mulberry, giuggiola_jujube, gombo_okra, grano_duro_durum_wheat, grano_saraceno_buckwheat, indivia_belga_belgian_endive, indivia_riccia_curly_endive, kiwi_kiwifruit, lampascioni_tassel_hyacinth, lampone_raspberry, lattuga_da_cespo_head_lettuce, lattuga_da_taglio_leaf_lettuce, lenticchia_lentil, lime_lime, limone_lemon, litchi_lychee, mais_corn, mandarino_mandarin, mandorla_almond, mango_mango, maracuja_passion_fruit, mela_apple, mela_cotogna_quince, melanzana_eggplant, melograno_pomegranate, melone_melon, menta_mint, mirabella_mirabelle_plum, mirtillo_blueberry, mirtillo_rosso_lingonberry, mora_blackberry, navone_swede, nespola_comune_medlar, nespola_loquat, nocciola_hazelnut, noce_walnut, oliva_olive, origano_oregano, orzo_barley, papaya_papaya, pastinaca_parsnip, patata_potato, peperoncino_chili_pepper, peperone_bell_pepper, pera_pear, pesca_noce_nectarine, pesca_peach, pisello_pea, pistacchio_pistachio, pompelmo_grapefruit, porro_leek, prezzemolo_parsley, puntarelle_puntarelle, rabarbaro_rhubarb, radicchio_radicchio, rafano_horseradish, rapa_turnip, ribes_nero_blackcurrant, ribes_redcurrant, riso_rice, rosmarino_rosemary, rucola_arugula, salicornia_samphire, salvia_sage, sambuco_elderberry, scalogno_shallot, scarola_escarole, scorzonera_black_salsify, sedano_celery, sedano_rapa_celeriac, shiitake_shiitake, spinacio_spinach, spugnola_morel, susina_plum, taccola_snow_pea, tartufo_bianco_white_truffle, tartufo_nero_black_truffle, timo_thyme, topinambur_jerusalem_artichoke, uva_spina_gooseberry, uva_table_grape, valerianella_corn_salad, zafferano_saffron, zucca_pumpkin, zucchina_spinosa_chayote
+
 ### World Flora Online - Plant List
 
 `wfo` · https://list.worldfloraonline.org/
@@ -1184,9 +1198,9 @@ Each entry: `term`, `short` (one line for the tooltip), `text` (full explanation
 - **What it is**: USDA Agriculture Handbook 66 'The Commercial Storage of Fruits, Vegetables, and Florist and Nursery Stocks' (2016).
 - **Why it is authoritative**: It is the international reference technical manual on fresh produce storage, with chapters written by specialists for each product.
 - **What it offers**: Optimal conditions, respiration (Kader classes), ethylene, chilling injury, freezing point, compatible storage groups.
-- **Used for**: Chilling Injury, Freezing_susceptibility, Plant_part_used, Postharvest, Compatible Storage, Texts, Varieties
+- **Used for**: Chilling Injury, Edible and Discarded Parts, Freezing_susceptibility, Plant_part_used, Postharvest, Compatible Storage, Texts, Varieties
 - **Products (132)**: aglio_garlic, albicocca_apricot, amarena_sour_cherry, ananas_pineapple, anguria_watermelon, arachide_peanut, arancia_orange, asparago_asparagus, asparago_selvatico_wild_asparagus, avocado_avocado, banana_banana, barbabietola_beetroot, basilico_basil, bietola_da_coste_swiss_chard, broccolo_broccoli, broccolo_romanesco_romanesco, cachi_persimmon, carciofo_artichoke, cardo_cardoon, cardoncello_king_oyster_mushroom, carota_carrot, cavoletto_di_bruxelles_brussels_sprout, cavolfiore_cauliflower, cavolo_cappuccio_cabbage, cavolo_cinese_chinese_cabbage, cavolo_nero_black_kale, cavolo_rapa_kohlrabi, cavolo_rosso_red_cabbage, cavolo_verza_savoy_cabbage, cedro_citron, cetriolo_cucumber, chinotto_chinotto, cicoria_da_taglio_cutting_chicory, ciliegia_cherry, cima_di_rapa_turnip_greens, cipolla_estiva_summer_onion, cipolla_invernale_winter_onion, cipollotto_spring_onion, clementine_clementine, cocco_coconut, crescione_watercress, daikon_daikon, erba_cipollina_chives, fagiolino_green_bean, fagiolo_bean, fava_broad_bean, fico_d_india_prickly_pear, fico_fig, finferlo_chanterelle, finocchio_fennel, fragola_strawberry, fungo_champignon_button_mushroom, fungo_ovolo_caesars_mushroom, fungo_pleurotus_oyster_mushroom, fungo_porcino_porcini_mushroom, gombo_okra, indivia_belga_belgian_endive, indivia_riccia_curly_endive, kiwi_kiwifruit, lampone_raspberry, lattuga_da_cespo_head_lettuce, lattuga_da_taglio_leaf_lettuce, lime_lime, limone_lemon, litchi_lychee, mais_corn, mandarino_mandarin, mandorla_almond, mango_mango, maracuja_passion_fruit, mela_apple, mela_cotogna_quince, melanzana_eggplant, melograno_pomegranate, melone_melon, menta_mint, mirabella_mirabelle_plum, mirtillo_blueberry, mirtillo_rosso_lingonberry, mora_blackberry, navone_swede, nespola_loquat, nocciola_hazelnut, noce_walnut, oliva_olive, papaya_papaya, pastinaca_parsnip, patata_dolce_sweet_potato, patata_potato, peperoncino_chili_pepper, peperone_bell_pepper, pera_pear, pesca_noce_nectarine, pesca_peach, pisello_pea, pistacchio_pistachio, pomodoro_tomato, pompelmo_grapefruit, porro_leek, prezzemolo_parsley, puntarelle_puntarelle, rabarbaro_rhubarb, radicchio_radicchio, rafano_horseradish, rapa_turnip, ravanello_radish, ribes_nero_blackcurrant, ribes_redcurrant, rosmarino_rosemary, rucola_arugula, salvia_sage, sambuco_elderberry, scalogno_shallot, scarola_escarole, scorzonera_black_salsify, sedano_celery, sedano_rapa_celeriac, shiitake_shiitake, spinacio_spinach, spugnola_morel, susina_plum, taccola_snow_pea, tartufo_bianco_white_truffle, tartufo_nero_black_truffle, timo_thyme, topinambur_jerusalem_artichoke, uva_spina_gooseberry, uva_table_grape, valerianella_corn_salad, zucca_pumpkin, zucchina_spinosa_chayote, zucchina_zucchini
-- **Glossary entries**: chilling_injury, climacteric, ethylene, freezing_point, freezing_susceptibility, keep_away_from, lowest_safe_temperature, non_climacteric, optimal_storage, perishability, storage_compatibility
+- **Glossary entries**: chilling_injury, climacteric, edible_parts, ethylene, freezing_point, freezing_susceptibility, keep_away_from, lowest_safe_temperature, non_climacteric, optimal_storage, perishability, storage_compatibility
 
 ### SU-EATABLE LIFE - database delle impronte di carbonio e idrica (Petersson et al. 2021)
 
@@ -1199,26 +1213,6 @@ Each entry: `term`, `short` (one line for the tooltip), `text` (full explanation
 - **Products (128)**: aglio_garlic, albicocca_apricot, amarena_sour_cherry, ananas_pineapple, anguria_watermelon, arachide_peanut, arancia_orange, asparago_asparagus, avena_oat, avocado_avocado, banana_banana, barbabietola_beetroot, basilico_basil, bietola_da_coste_swiss_chard, broccolo_broccoli, broccolo_romanesco_romanesco, cachi_persimmon, carciofo_artichoke, cardo_cardoon, cardoncello_king_oyster_mushroom, carota_carrot, castagna_chestnut, cavoletto_di_bruxelles_brussels_sprout, cavolfiore_cauliflower, cavolo_cappuccio_cabbage, cavolo_nero_black_kale, cavolo_rapa_kohlrabi, cavolo_rosso_red_cabbage, cavolo_verza_savoy_cabbage, cece_chickpea, cedro_citron, cetriolo_cucumber, chinotto_chinotto, cicoria_da_taglio_cutting_chicory, ciliegia_cherry, cima_di_rapa_turnip_greens, cipolla_estiva_summer_onion, cipolla_invernale_winter_onion, cipollotto_spring_onion, clementine_clementine, cocco_coconut, daikon_daikon, fagiolino_green_bean, fagiolo_bean, farro_emmer, fava_broad_bean, fico_d_india_prickly_pear, fico_fig, finocchio_fennel, fragola_strawberry, fungo_champignon_button_mushroom, fungo_pleurotus_oyster_mushroom, gelso_mulberry, gombo_okra, grano_duro_durum_wheat, grano_saraceno_buckwheat, indivia_belga_belgian_endive, indivia_riccia_curly_endive, kiwi_kiwifruit, lampone_raspberry, lattuga_da_cespo_head_lettuce, lattuga_da_taglio_leaf_lettuce, lenticchia_lentil, lime_lime, limone_lemon, litchi_lychee, mais_corn, mandarino_mandarin, mandorla_almond, mango_mango, maracuja_passion_fruit, mela_apple, mela_cotogna_quince, melanzana_eggplant, melograno_pomegranate, melone_melon, menta_mint, mirabella_mirabelle_plum, mirtillo_blueberry, mirtillo_rosso_lingonberry, mora_blackberry, navone_swede, nespola_loquat, nocciola_hazelnut, noce_walnut, oliva_olive, origano_oregano, orzo_barley, papaya_papaya, pastinaca_parsnip, patata_dolce_sweet_potato, patata_potato, peperoncino_chili_pepper, peperone_bell_pepper, pera_pear, pesca_noce_nectarine, pesca_peach, pisello_pea, pistacchio_pistachio, pomodoro_tomato, pompelmo_grapefruit, porro_leek, prezzemolo_parsley, radicchio_radicchio, rapa_turnip, ravanello_radish, ribes_nero_blackcurrant, ribes_redcurrant, riso_rice, rosmarino_rosemary, rucola_arugula, salvia_sage, scalogno_shallot, scarola_escarole, sedano_celery, sedano_rapa_celeriac, shiitake_shiitake, spinacio_spinach, susina_plum, taccola_snow_pea, timo_thyme, topinambur_jerusalem_artichoke, uva_spina_gooseberry, uva_table_grape, valerianella_corn_salad, zafferano_saffron, zucca_pumpkin, zucchina_zucchini
 - **Glossary entries**: carbon_footprint, greenhouse, water_footprint
 
-### Pixabay API
-
-`pixabay` · https://pixabay.com/
-
-- **What it is**: Pixabay.
-- **Why it is authoritative**: An image bank under the Pixabay Content License.
-- **What it offers**: High-resolution photos.
-- **Used for**: Images
-- **Products (124)**: aglio_garlic, agretti_saltwort, albicocca_apricot, alchechengi_cape_gooseberry, amarena_sour_cherry, ananas_pineapple, anguria_watermelon, arachide_peanut, arancia_orange, asparago_asparagus, avena_oat, avocado_avocado, banana_banana, barbabietola_beetroot, basilico_basil, bietola_da_coste_swiss_chard, broccolo_broccoli, broccolo_romanesco_romanesco, cachi_persimmon, carciofo_artichoke, cardo_cardoon, carota_carrot, carruba_carob, castagna_chestnut, cavoletto_di_bruxelles_brussels_sprout, cavolfiore_cauliflower, cavolo_cappuccio_cabbage, cavolo_nero_black_kale, cavolo_rapa_kohlrabi, cavolo_rosso_red_cabbage, cavolo_verza_savoy_cabbage, cece_chickpea, cetriolo_cucumber, cicerchia_grass_pea, ciliegia_cherry, cima_di_rapa_turnip_greens, cipolla_estiva_summer_onion, cipolla_invernale_winter_onion, cipollotto_spring_onion, clementine_clementine, cocco_coconut, crescione_watercress, erba_cipollina_chives, fagiolino_green_bean, farro_emmer, fico_d_india_prickly_pear, fico_fig, finferlo_chanterelle, finocchio_fennel, fragola_strawberry, fungo_champignon_button_mushroom, fungo_pleurotus_oyster_mushroom, fungo_porcino_porcini_mushroom, gelso_mulberry, giuggiola_jujube, gombo_okra, grano_duro_durum_wheat, grano_saraceno_buckwheat, kiwi_kiwifruit, lampone_raspberry, lattuga_da_cespo_head_lettuce, lattuga_da_taglio_leaf_lettuce, lenticchia_lentil, lime_lime, limone_lemon, litchi_lychee, mais_corn, mandarino_mandarin, mandorla_almond, mango_mango, maracuja_passion_fruit, mela_apple, mela_cotogna_quince, melanzana_eggplant, melograno_pomegranate, melone_melon, menta_mint, mirabella_mirabelle_plum, mirtillo_blueberry, mirtillo_rosso_lingonberry, mora_blackberry, nespola_comune_medlar, nespola_loquat, nocciola_hazelnut, noce_walnut, oliva_olive, origano_oregano, orzo_barley, papaya_papaya, pastinaca_parsnip, patata_dolce_sweet_potato, patata_potato, peperoncino_chili_pepper, peperone_bell_pepper, pera_pear, pesca_noce_nectarine, pesca_peach, pisello_pea, pistacchio_pistachio, pomodoro_tomato, pompelmo_grapefruit, prezzemolo_parsley, rabarbaro_rhubarb, rapa_turnip, ravanello_radish, ribes_nero_blackcurrant, ribes_redcurrant, riso_rice, rosmarino_rosemary, salvia_sage, sambuco_elderberry, scalogno_shallot, sedano_celery, sedano_rapa_celeriac, shiitake_shiitake, spinacio_spinach, susina_plum, timo_thyme, uva_spina_gooseberry, uva_table_grape, zafferano_saffron, zucca_pumpkin, zucchina_spinosa_chayote, zucchina_zucchini
-
-### Wikimedia Commons API
-
-`wikimedia` · https://commons.wikimedia.org/w/api.php
-
-- **What it is**: Wikimedia Commons.
-- **Why it is authoritative**: An archive of images with verifiable free licences.
-- **What it offers**: Photos with author and licence (CC0, CC BY, CC BY-SA, public domain).
-- **Used for**: Images
-- **Products (123)**: aglio_garlic, agretti_saltwort, albicocca_apricot, alchechengi_cape_gooseberry, amarena_sour_cherry, ananas_pineapple, anguria_watermelon, arachide_peanut, arancia_orange, asparago_asparagus, avena_oat, avocado_avocado, banana_banana, barbabietola_beetroot, basilico_basil, broccolo_romanesco_romanesco, cachi_persimmon, cardoncello_king_oyster_mushroom, carota_carrot, carruba_carob, cavolo_cappuccio_cabbage, cavolo_nero_black_kale, cavolo_rapa_kohlrabi, cavolo_verza_savoy_cabbage, cece_chickpea, cedro_citron, cetriolo_cucumber, cicerchia_grass_pea, cicoria_da_taglio_cutting_chicory, ciliegia_cherry, cima_di_rapa_turnip_greens, cipolla_estiva_summer_onion, cipolla_invernale_winter_onion, cipollotto_spring_onion, clementine_clementine, cocco_coconut, crescione_watercress, daikon_daikon, erba_cipollina_chives, fagiolino_green_bean, fagiolo_bean, farro_emmer, fava_broad_bean, fico_d_india_prickly_pear, fico_fig, finferlo_chanterelle, finocchio_fennel, fragola_strawberry, fungo_champignon_button_mushroom, fungo_ovolo_caesars_mushroom, fungo_pleurotus_oyster_mushroom, fungo_porcino_porcini_mushroom, gelso_mulberry, giuggiola_jujube, grano_duro_durum_wheat, grano_saraceno_buckwheat, indivia_belga_belgian_endive, kiwi_kiwifruit, lampascioni_tassel_hyacinth, lampone_raspberry, lattuga_da_cespo_head_lettuce, lattuga_da_taglio_leaf_lettuce, lenticchia_lentil, lime_lime, limone_lemon, litchi_lychee, mais_corn, mandarino_mandarin, mandorla_almond, mango_mango, maracuja_passion_fruit, mela_apple, mela_cotogna_quince, melanzana_eggplant, melograno_pomegranate, melone_melon, menta_mint, mirabella_mirabelle_plum, mirtillo_blueberry, mirtillo_rosso_lingonberry, mora_blackberry, nespola_comune_medlar, nespola_loquat, nocciola_hazelnut, noce_walnut, oliva_olive, origano_oregano, orzo_barley, papaya_papaya, pastinaca_parsnip, patata_potato, peperoncino_chili_pepper, peperone_bell_pepper, pera_pear, pesca_noce_nectarine, pisello_pea, pistacchio_pistachio, pompelmo_grapefruit, prezzemolo_parsley, puntarelle_puntarelle, rabarbaro_rhubarb, rafano_horseradish, rapa_turnip, ribes_nero_blackcurrant, ribes_redcurrant, riso_rice, rucola_arugula, salicornia_samphire, salvia_sage, sambuco_elderberry, scalogno_shallot, spinacio_spinach, spugnola_morel, susina_plum, tartufo_nero_black_truffle, timo_thyme, topinambur_jerusalem_artichoke, uva_spina_gooseberry, uva_table_grape, valerianella_corn_salad, zafferano_saffron, zucca_pumpkin, zucchina_spinosa_chayote
-
 ### BDA-IEO - Banca Dati di Composizione degli Alimenti (Istituto Europeo di Oncologia)
 
 `bda_ieo` · https://bda.ieo.it/
@@ -1229,6 +1223,16 @@ Each entry: `term`, `short` (one line for the tooltip), `text` (full explanation
 - **Used for**: Nutrition, Texts
 - **Products (120)**: aglio_garlic, agretti_saltwort, albicocca_apricot, amarena_sour_cherry, ananas_pineapple, anguria_watermelon, arachide_peanut, arancia_orange, asparago_asparagus, asparago_selvatico_wild_asparagus, avena_oat, avocado_avocado, banana_banana, barbabietola_beetroot, basilico_basil, bietola_da_coste_swiss_chard, broccolo_broccoli, cachi_persimmon, carciofo_artichoke, cardo_cardoon, carota_carrot, carruba_carob, castagna_chestnut, cavoletto_di_bruxelles_brussels_sprout, cavolfiore_cauliflower, cavolo_cappuccio_cabbage, cavolo_rosso_red_cabbage, cece_chickpea, cetriolo_cucumber, cicoria_da_taglio_cutting_chicory, ciliegia_cherry, cima_di_rapa_turnip_greens, cipolla_estiva_summer_onion, cipolla_invernale_winter_onion, cipollotto_spring_onion, clementine_clementine, cocco_coconut, crescione_watercress, daikon_daikon, erba_cipollina_chives, fagiolino_green_bean, fagiolo_bean, farro_emmer, fava_broad_bean, fico_d_india_prickly_pear, fico_fig, finferlo_chanterelle, finocchio_fennel, fragola_strawberry, fungo_champignon_button_mushroom, fungo_ovolo_caesars_mushroom, fungo_porcino_porcini_mushroom, gelso_mulberry, grano_duro_durum_wheat, grano_saraceno_buckwheat, indivia_belga_belgian_endive, indivia_riccia_curly_endive, kiwi_kiwifruit, lampone_raspberry, lattuga_da_cespo_head_lettuce, lattuga_da_taglio_leaf_lettuce, lenticchia_lentil, lime_lime, limone_lemon, litchi_lychee, mais_corn, mandarino_mandarin, mandorla_almond, mango_mango, maracuja_passion_fruit, mela_apple, mela_cotogna_quince, melanzana_eggplant, melograno_pomegranate, melone_melon, menta_mint, mirtillo_blueberry, nespola_loquat, nocciola_hazelnut, noce_walnut, oliva_olive, origano_oregano, orzo_barley, papaya_papaya, patata_dolce_sweet_potato, patata_potato, peperoncino_chili_pepper, peperone_bell_pepper, pera_pear, pesca_peach, pisello_pea, pistacchio_pistachio, pomodoro_tomato, pompelmo_grapefruit, porro_leek, prezzemolo_parsley, puntarelle_puntarelle, radicchio_radicchio, rapa_turnip, ravanello_radish, ribes_nero_blackcurrant, ribes_redcurrant, riso_rice, rosmarino_rosemary, salvia_sage, scalogno_shallot, scarola_escarole, scorzonera_black_salsify, sedano_celery, sedano_rapa_celeriac, spinacio_spinach, spugnola_morel, susina_plum, tartufo_nero_black_truffle, timo_thyme, uva_table_grape, valerianella_corn_salad, zafferano_saffron, zucca_pumpkin, zucchina_zucchini
 - **Glossary entries**: available_carbohydrates, edible_portion, inulin
+
+### Pixabay API
+
+`pixabay` · https://pixabay.com/
+
+- **What it is**: Pixabay.
+- **Why it is authoritative**: An image bank under the Pixabay Content License.
+- **What it offers**: High-resolution photos.
+- **Used for**: Images
+- **Products (120)**: aglio_garlic, agretti_saltwort, albicocca_apricot, alchechengi_cape_gooseberry, amarena_sour_cherry, ananas_pineapple, anguria_watermelon, arachide_peanut, arancia_orange, asparago_asparagus, avena_oat, avocado_avocado, banana_banana, barbabietola_beetroot, basilico_basil, bietola_da_coste_swiss_chard, broccolo_broccoli, cachi_persimmon, carciofo_artichoke, cardo_cardoon, carota_carrot, carruba_carob, castagna_chestnut, cavoletto_di_bruxelles_brussels_sprout, cavolfiore_cauliflower, cavolo_cappuccio_cabbage, cavolo_nero_black_kale, cavolo_rapa_kohlrabi, cavolo_rosso_red_cabbage, cavolo_verza_savoy_cabbage, cece_chickpea, cetriolo_cucumber, cicerchia_grass_pea, ciliegia_cherry, cima_di_rapa_turnip_greens, cipolla_estiva_summer_onion, cipolla_invernale_winter_onion, cipollotto_spring_onion, clementine_clementine, cocco_coconut, crescione_watercress, erba_cipollina_chives, fagiolino_green_bean, farro_emmer, fico_d_india_prickly_pear, fico_fig, finferlo_chanterelle, finocchio_fennel, fragola_strawberry, fungo_champignon_button_mushroom, fungo_pleurotus_oyster_mushroom, fungo_porcino_porcini_mushroom, gelso_mulberry, giuggiola_jujube, gombo_okra, grano_duro_durum_wheat, grano_saraceno_buckwheat, kiwi_kiwifruit, lampone_raspberry, lattuga_da_cespo_head_lettuce, lattuga_da_taglio_leaf_lettuce, lenticchia_lentil, lime_lime, limone_lemon, litchi_lychee, mais_corn, mandarino_mandarin, mandorla_almond, mango_mango, maracuja_passion_fruit, mela_apple, mela_cotogna_quince, melanzana_eggplant, melograno_pomegranate, melone_melon, menta_mint, mirabella_mirabelle_plum, mirtillo_blueberry, mirtillo_rosso_lingonberry, mora_blackberry, nespola_comune_medlar, nespola_loquat, noce_walnut, oliva_olive, origano_oregano, orzo_barley, papaya_papaya, pastinaca_parsnip, patata_dolce_sweet_potato, patata_potato, peperoncino_chili_pepper, peperone_bell_pepper, pera_pear, pesca_noce_nectarine, pesca_peach, pisello_pea, pistacchio_pistachio, pomodoro_tomato, pompelmo_grapefruit, prezzemolo_parsley, rapa_turnip, ravanello_radish, ribes_nero_blackcurrant, ribes_redcurrant, riso_rice, rosmarino_rosemary, salvia_sage, sambuco_elderberry, scalogno_shallot, sedano_celery, shiitake_shiitake, spinacio_spinach, susina_plum, timo_thyme, uva_spina_gooseberry, uva_table_grape, zafferano_saffron, zucca_pumpkin, zucchina_spinosa_chayote, zucchina_zucchini
 
 ### USDA FSIS FoodKeeper
 
@@ -1263,6 +1267,17 @@ Each entry: `term`, `short` (one line for the tooltip), `text` (full explanation
 - **Products (114)**: aglio_garlic, albicocca_apricot, ananas_pineapple, anguria_watermelon, arancia_orange, asparago_asparagus, avocado_avocado, banana_banana, barbabietola_beetroot, bietola_da_coste_swiss_chard, broccolo_broccoli, broccolo_romanesco_romanesco, cachi_persimmon, carciofo_artichoke, cardo_cardoon, carota_carrot, carruba_carob, cavoletto_di_bruxelles_brussels_sprout, cavolfiore_cauliflower, cavolo_cappuccio_cabbage, cavolo_cinese_chinese_cabbage, cavolo_nero_black_kale, cavolo_rapa_kohlrabi, cavolo_rosso_red_cabbage, cavolo_verza_savoy_cabbage, cetriolo_cucumber, ciliegia_cherry, cipolla_estiva_summer_onion, cipolla_invernale_winter_onion, cipollotto_spring_onion, clementine_clementine, crescione_watercress, daikon_daikon, fagiolino_green_bean, fagiolo_bean, fava_broad_bean, fico_d_india_prickly_pear, fico_fig, finferlo_chanterelle, finocchio_fennel, fragola_strawberry, fungo_champignon_button_mushroom, fungo_ovolo_caesars_mushroom, fungo_pleurotus_oyster_mushroom, fungo_porcino_porcini_mushroom, gelso_mulberry, giuggiola_jujube, gombo_okra, indivia_belga_belgian_endive, indivia_riccia_curly_endive, kiwi_kiwifruit, lampone_raspberry, lattuga_da_cespo_head_lettuce, lattuga_da_taglio_leaf_lettuce, limone_lemon, mais_corn, mandarino_mandarin, mango_mango, mela_apple, mela_cotogna_quince, melanzana_eggplant, melograno_pomegranate, melone_melon, mirabella_mirabelle_plum, mirtillo_blueberry, mirtillo_rosso_lingonberry, mora_blackberry, navone_swede, nespola_comune_medlar, nespola_loquat, oliva_olive, papaya_papaya, pastinaca_parsnip, patata_dolce_sweet_potato, patata_potato, peperoncino_chili_pepper, peperone_bell_pepper, pera_pear, pesca_noce_nectarine, pesca_peach, pisello_pea, pomodoro_tomato, pompelmo_grapefruit, porro_leek, puntarelle_puntarelle, rabarbaro_rhubarb, radicchio_radicchio, rafano_horseradish, rapa_turnip, ravanello_radish, ribes_nero_blackcurrant, ribes_redcurrant, rucola_arugula, salicornia_samphire, sambuco_elderberry, scalogno_shallot, scarola_escarole, scorzonera_black_salsify, sedano_celery, sedano_rapa_celeriac, shiitake_shiitake, spinacio_spinach, spugnola_morel, susina_plum, taccola_snow_pea, tartufo_bianco_white_truffle, tartufo_nero_black_truffle, topinambur_jerusalem_artichoke, uva_spina_gooseberry, uva_table_grape, valerianella_corn_salad, zucca_pumpkin, zucchina_spinosa_chayote, zucchina_zucchini
 - **Glossary entries**: eufic_zones, italy_macro_areas, seasonality_estimate, seasonality_states
 
+### Orto da Coltivare (Matteo Cereda) - tabelle di semina PDF + schede
+
+`ortodacoltivare` · https://www.ortodacoltivare.it/calendario/calendario-delle-raccolte/
+
+- **What it is**: Orto da Coltivare, Matteo Cereda's website and sowing tables (local PDFs for North, Centre, South).
+- **Why it is authoritative**: A widely used Italian reference for home gardens, with tables by climate area.
+- **What it offers**: Sowing, transplanting and harvest months by macro-area and growing parameters.
+- **Used for**: Growing Calendar, Plant_part_used, Seasonality, Texts, Varieties
+- **Products (110)**: aglio_garlic, agretti_saltwort, albicocca_apricot, alchechengi_cape_gooseberry, anguria_watermelon, arachide_peanut, arancia_orange, asparago_asparagus, asparago_selvatico_wild_asparagus, barbabietola_beetroot, basilico_basil, bietola_da_coste_swiss_chard, broccolo_broccoli, cachi_persimmon, carciofo_artichoke, cardo_cardoon, carota_carrot, cavoletto_di_bruxelles_brussels_sprout, cavolfiore_cauliflower, cavolo_cappuccio_cabbage, cavolo_cinese_chinese_cabbage, cavolo_nero_black_kale, cavolo_rapa_kohlrabi, cavolo_verza_savoy_cabbage, cece_chickpea, cedro_citron, cetriolo_cucumber, cicoria_da_taglio_cutting_chicory, ciliegia_cherry, cima_di_rapa_turnip_greens, cipolla_estiva_summer_onion, cipolla_invernale_winter_onion, clementine_clementine, crescione_watercress, erba_cipollina_chives, fagiolino_green_bean, fagiolo_bean, fava_broad_bean, fico_d_india_prickly_pear, fico_fig, finocchio_fennel, fragola_strawberry, gelso_mulberry, giuggiola_jujube, gombo_okra, grano_duro_durum_wheat, indivia_belga_belgian_endive, kiwi_kiwifruit, lampone_raspberry, lattuga_da_cespo_head_lettuce, lattuga_da_taglio_leaf_lettuce, lenticchia_lentil, limone_lemon, mais_corn, mandarino_mandarin, mandorla_almond, mela_apple, mela_cotogna_quince, melanzana_eggplant, melograno_pomegranate, melone_melon, menta_mint, mirtillo_blueberry, mora_blackberry, nespola_comune_medlar, nespola_loquat, nocciola_hazelnut, noce_walnut, oliva_olive, origano_oregano, pastinaca_parsnip, patata_dolce_sweet_potato, patata_potato, peperoncino_chili_pepper, peperone_bell_pepper, pera_pear, pesca_peach, pisello_pea, pistacchio_pistachio, pomodoro_tomato, pompelmo_grapefruit, porro_leek, prezzemolo_parsley, puntarelle_puntarelle, rabarbaro_rhubarb, radicchio_radicchio, rafano_horseradish, rapa_turnip, ravanello_radish, ribes_nero_blackcurrant, ribes_redcurrant, rosmarino_rosemary, rucola_arugula, salicornia_samphire, salvia_sage, scalogno_shallot, scarola_escarole, scorzonera_black_salsify, sedano_celery, sedano_rapa_celeriac, spinacio_spinach, susina_plum, timo_thyme, topinambur_jerusalem_artichoke, uva_table_grape, valerianella_corn_salad, zafferano_saffron, zucca_pumpkin, zucchina_spinosa_chayote, zucchina_zucchini
+- **Glossary entries**: italy_macro_areas, seasonality_states, sowing_transplant, varieties
+
 ### My-PersonalTrainer
 
 `my_personaltrainer` · https://www.my-personaltrainer.it/frutta-verdura-di-stagione.htm
@@ -1272,17 +1287,6 @@ Each entry: `term`, `short` (one line for the tooltip), `text` (full explanation
 - **What it offers**: Only cues for texts and further-reading links: no numerical value is taken from it.
 - **Used for**: Plant_part_used, Varieties, Verification_texts
 - **Products (109)**: aglio_garlic, albicocca_apricot, ananas_pineapple, anguria_watermelon, arachide_peanut, arancia_orange, asparago_asparagus, avena_oat, avocado_avocado, banana_banana, barbabietola_beetroot, basilico_basil, bietola_da_coste_swiss_chard, broccolo_broccoli, cachi_persimmon, carciofo_artichoke, cardo_cardoon, carota_carrot, castagna_chestnut, cavoletto_di_bruxelles_brussels_sprout, cavolfiore_cauliflower, cavolo_cappuccio_cabbage, cavolo_cinese_chinese_cabbage, cavolo_nero_black_kale, cavolo_rosso_red_cabbage, cavolo_verza_savoy_cabbage, cece_chickpea, cetriolo_cucumber, chinotto_chinotto, cicerchia_grass_pea, ciliegia_cherry, cima_di_rapa_turnip_greens, cipolla_estiva_summer_onion, cipolla_invernale_winter_onion, cocco_coconut, crescione_watercress, daikon_daikon, erba_cipollina_chives, fagiolino_green_bean, fagiolo_bean, farro_emmer, fava_broad_bean, fico_d_india_prickly_pear, fico_fig, finocchio_fennel, fragola_strawberry, fungo_champignon_button_mushroom, fungo_porcino_porcini_mushroom, grano_saraceno_buckwheat, indivia_belga_belgian_endive, kiwi_kiwifruit, lampone_raspberry, lattuga_da_cespo_head_lettuce, lattuga_da_taglio_leaf_lettuce, lenticchia_lentil, lime_lime, limone_lemon, mais_corn, mandarino_mandarin, mandorla_almond, mango_mango, maracuja_passion_fruit, mela_apple, mela_cotogna_quince, melanzana_eggplant, melograno_pomegranate, melone_melon, menta_mint, mirtillo_blueberry, mora_blackberry, nocciola_hazelnut, origano_oregano, orzo_barley, papaya_papaya, pastinaca_parsnip, patata_potato, peperoncino_chili_pepper, peperone_bell_pepper, pera_pear, pesca_noce_nectarine, pesca_peach, pisello_pea, pistacchio_pistachio, pompelmo_grapefruit, porro_leek, prezzemolo_parsley, radicchio_radicchio, rafano_horseradish, ravanello_radish, ribes_redcurrant, riso_rice, rosmarino_rosemary, rucola_arugula, salicornia_samphire, salvia_sage, sambuco_elderberry, scalogno_shallot, scarola_escarole, sedano_celery, sedano_rapa_celeriac, spinacio_spinach, susina_plum, taccola_snow_pea, timo_thyme, topinambur_jerusalem_artichoke, uva_table_grape, zafferano_saffron, zucca_pumpkin, zucchina_zucchini
-
-### Orto da Coltivare (Matteo Cereda) - tabelle di semina PDF + schede
-
-`ortodacoltivare` · https://www.ortodacoltivare.it/calendario/calendario-delle-raccolte/
-
-- **What it is**: Orto da Coltivare, Matteo Cereda's website and sowing tables (local PDFs for North, Centre, South).
-- **Why it is authoritative**: A widely used Italian reference for home gardens, with tables by climate area.
-- **What it offers**: Sowing, transplanting and harvest months by macro-area and growing parameters.
-- **Used for**: Growing Calendar, Plant_part_used, Seasonality, Texts, Varieties
-- **Products (109)**: aglio_garlic, agretti_saltwort, albicocca_apricot, alchechengi_cape_gooseberry, anguria_watermelon, arachide_peanut, arancia_orange, asparago_asparagus, asparago_selvatico_wild_asparagus, barbabietola_beetroot, basilico_basil, bietola_da_coste_swiss_chard, broccolo_broccoli, cachi_persimmon, carciofo_artichoke, cardo_cardoon, carota_carrot, cavoletto_di_bruxelles_brussels_sprout, cavolfiore_cauliflower, cavolo_cappuccio_cabbage, cavolo_cinese_chinese_cabbage, cavolo_nero_black_kale, cavolo_rapa_kohlrabi, cavolo_verza_savoy_cabbage, cece_chickpea, cedro_citron, cetriolo_cucumber, cicoria_da_taglio_cutting_chicory, ciliegia_cherry, cima_di_rapa_turnip_greens, cipolla_estiva_summer_onion, cipolla_invernale_winter_onion, crescione_watercress, erba_cipollina_chives, fagiolino_green_bean, fagiolo_bean, fava_broad_bean, fico_d_india_prickly_pear, fico_fig, finocchio_fennel, fragola_strawberry, gelso_mulberry, giuggiola_jujube, gombo_okra, grano_duro_durum_wheat, indivia_belga_belgian_endive, kiwi_kiwifruit, lampone_raspberry, lattuga_da_cespo_head_lettuce, lattuga_da_taglio_leaf_lettuce, lenticchia_lentil, limone_lemon, mais_corn, mandarino_mandarin, mandorla_almond, mela_apple, mela_cotogna_quince, melanzana_eggplant, melograno_pomegranate, melone_melon, menta_mint, mirtillo_blueberry, mora_blackberry, nespola_comune_medlar, nespola_loquat, nocciola_hazelnut, noce_walnut, oliva_olive, origano_oregano, pastinaca_parsnip, patata_dolce_sweet_potato, patata_potato, peperoncino_chili_pepper, peperone_bell_pepper, pera_pear, pesca_peach, pisello_pea, pistacchio_pistachio, pomodoro_tomato, pompelmo_grapefruit, porro_leek, prezzemolo_parsley, puntarelle_puntarelle, rabarbaro_rhubarb, radicchio_radicchio, rafano_horseradish, rapa_turnip, ravanello_radish, ribes_nero_blackcurrant, ribes_redcurrant, rosmarino_rosemary, rucola_arugula, salicornia_samphire, salvia_sage, scalogno_shallot, scarola_escarole, scorzonera_black_salsify, sedano_celery, sedano_rapa_celeriac, spinacio_spinach, susina_plum, timo_thyme, topinambur_jerusalem_artichoke, uva_table_grape, valerianella_corn_salad, zafferano_saffron, zucca_pumpkin, zucchina_spinosa_chayote, zucchina_zucchini
-- **Glossary entries**: italy_macro_areas, seasonality_states, sowing_transplant, varieties
 
 ### CREA Alimenti e Nutrizione - Tabelle di composizione degli alimenti (rev. 2019)
 
@@ -1306,6 +1310,17 @@ Each entry: `term`, `short` (one line for the tooltip), `text` (full explanation
 - **Products (106)**: aglio_garlic, agretti_saltwort, albicocca_apricot, amarena_sour_cherry, ananas_pineapple, anguria_watermelon, arancia_orange, asparago_asparagus, asparago_selvatico_wild_asparagus, avocado_avocado, banana_banana, barbabietola_beetroot, basilico_basil, bietola_da_coste_swiss_chard, broccolo_broccoli, broccolo_romanesco_romanesco, cachi_persimmon, carciofo_artichoke, cardoncello_king_oyster_mushroom, carota_carrot, cavoletto_di_bruxelles_brussels_sprout, cavolfiore_cauliflower, cavolo_cappuccio_cabbage, cavolo_cinese_chinese_cabbage, cavolo_nero_black_kale, cavolo_rosso_red_cabbage, cavolo_verza_savoy_cabbage, cedro_citron, cetriolo_cucumber, chinotto_chinotto, cicoria_da_taglio_cutting_chicory, ciliegia_cherry, cima_di_rapa_turnip_greens, cipolla_invernale_winter_onion, cipollotto_spring_onion, clementine_clementine, crescione_watercress, daikon_daikon, erba_cipollina_chives, fagiolino_green_bean, fagiolo_bean, fico_fig, finferlo_chanterelle, fragola_strawberry, fungo_champignon_button_mushroom, fungo_ovolo_caesars_mushroom, fungo_pleurotus_oyster_mushroom, fungo_porcino_porcini_mushroom, gelso_mulberry, indivia_belga_belgian_endive, indivia_riccia_curly_endive, kiwi_kiwifruit, lampone_raspberry, lattuga_da_cespo_head_lettuce, lattuga_da_taglio_leaf_lettuce, lime_lime, limone_lemon, mais_corn, mandarino_mandarin, mango_mango, mela_apple, melanzana_eggplant, melograno_pomegranate, melone_melon, menta_mint, mirabella_mirabelle_plum, mirtillo_blueberry, mirtillo_rosso_lingonberry, mora_blackberry, papaya_papaya, patata_dolce_sweet_potato, patata_potato, peperoncino_chili_pepper, peperone_bell_pepper, pera_pear, pesca_noce_nectarine, pesca_peach, pisello_pea, pomodoro_tomato, pompelmo_grapefruit, porro_leek, prezzemolo_parsley, puntarelle_puntarelle, radicchio_radicchio, ravanello_radish, ribes_nero_blackcurrant, ribes_redcurrant, rosmarino_rosemary, rucola_arugula, salicornia_samphire, salvia_sage, sambuco_elderberry, scalogno_shallot, scarola_escarole, sedano_celery, shiitake_shiitake, spinacio_spinach, spugnola_morel, susina_plum, taccola_snow_pea, timo_thyme, uva_spina_gooseberry, uva_table_grape, valerianella_corn_salad, zucca_pumpkin, zucchina_zucchini
 - **Glossary entries**: climacteric, ethylene, keep_away_from
 
+### USDA National Nutrient Database for Standard Reference, Release 28 (SR28, 2016) - descrizione delle parti scartate (Ref_desc)
+
+`usda_sr28` · https://www.ars.usda.gov/ARSUserFiles/80400535/DATA/SR/sr28/dnload/sr28asc.zip
+
+- **What it is**: USDA National Nutrient Database for Standard Reference, Release 28 (2016), US Department of Agriculture.
+- **Why it is authoritative**: It is the last release of the US national composition database, in the public domain; for each product it also describes the parts that are not eaten.
+- **What it offers**: The description of the parts usually discarded (Ref_desc field, e.g. peel, core, seeds).
+- **Used for**: Edible and Discarded Parts
+- **Products (104)**: aglio_garlic, albicocca_apricot, alchechengi_cape_gooseberry, amarena_sour_cherry, ananas_pineapple, anguria_watermelon, arancia_orange, asparago_asparagus, avocado_avocado, banana_banana, barbabietola_beetroot, basilico_basil, bietola_da_coste_swiss_chard, broccolo_broccoli, cachi_persimmon, carciofo_artichoke, cardo_cardoon, carota_carrot, cavoletto_di_bruxelles_brussels_sprout, cavolfiore_cauliflower, cavolo_cappuccio_cabbage, cavolo_cinese_chinese_cabbage, cavolo_rapa_kohlrabi, cavolo_rosso_red_cabbage, cavolo_verza_savoy_cabbage, cetriolo_cucumber, cicoria_da_taglio_cutting_chicory, ciliegia_cherry, cipolla_estiva_summer_onion, cipolla_invernale_winter_onion, cipollotto_spring_onion, clementine_clementine, cocco_coconut, crescione_watercress, daikon_daikon, fagiolino_green_bean, fava_broad_bean, fico_d_india_prickly_pear, fico_fig, finocchio_fennel, fragola_strawberry, fungo_champignon_button_mushroom, fungo_pleurotus_oyster_mushroom, giuggiola_jujube, gombo_okra, indivia_belga_belgian_endive, indivia_riccia_curly_endive, kiwi_kiwifruit, lampone_raspberry, lattuga_da_taglio_leaf_lettuce, lime_lime, limone_lemon, litchi_lychee, mais_corn, mandarino_mandarin, mandorla_almond, mango_mango, maracuja_passion_fruit, mela_apple, mela_cotogna_quince, melanzana_eggplant, melograno_pomegranate, mirtillo_blueberry, mora_blackberry, navone_swede, nespola_loquat, nocciola_hazelnut, noce_walnut, papaya_papaya, pastinaca_parsnip, patata_dolce_sweet_potato, patata_potato, peperoncino_chili_pepper, peperone_bell_pepper, pera_pear, pesca_noce_nectarine, pesca_peach, pisello_pea, pistacchio_pistachio, pomodoro_tomato, pompelmo_grapefruit, porro_leek, prezzemolo_parsley, rabarbaro_rhubarb, radicchio_radicchio, rapa_turnip, ravanello_radish, ribes_nero_blackcurrant, ribes_redcurrant, rosmarino_rosemary, rucola_arugula, scalogno_shallot, scarola_escarole, sedano_celery, sedano_rapa_celeriac, spinacio_spinach, susina_plum, taccola_snow_pea, timo_thyme, topinambur_jerusalem_artichoke, uva_table_grape, zucca_pumpkin, zucchina_spinosa_chayote, zucchina_zucchini
+- **Glossary entries**: edible_parts
+
 ### USDA Database for the Flavonoid Content of Selected Foods, Release 3.3 (2018)
 
 `usda_flavonoids` · https://www.ars.usda.gov/northeast-area/beltsville-md-bhnrc/beltsville-human-nutrition-research-center/methods-and-application-of-food-composition-laboratory/mafcl-site-pages/flavonoids/
@@ -1316,6 +1331,17 @@ Each entry: `term`, `short` (one line for the tooltip), `text` (full explanation
 - **Used for**: Bioactive Compounds
 - **Products (96)**: aglio_garlic, albicocca_apricot, amarena_sour_cherry, arachide_peanut, arancia_orange, asparago_asparagus, asparago_selvatico_wild_asparagus, avocado_avocado, banana_banana, bietola_da_coste_swiss_chard, broccolo_broccoli, broccolo_romanesco_romanesco, cachi_persimmon, carciofo_artichoke, cavoletto_di_bruxelles_brussels_sprout, cavolfiore_cauliflower, cavolo_nero_black_kale, cavolo_rapa_kohlrabi, cavolo_rosso_red_cabbage, cavolo_verza_savoy_cabbage, cicoria_da_taglio_cutting_chicory, ciliegia_cherry, cima_di_rapa_turnip_greens, cipolla_estiva_summer_onion, cipolla_invernale_winter_onion, cipollotto_spring_onion, clementine_clementine, crescione_watercress, erba_cipollina_chives, fagiolino_green_bean, fava_broad_bean, fico_d_india_prickly_pear, fico_fig, finocchio_fennel, fragola_strawberry, gelso_mulberry, giuggiola_jujube, gombo_okra, grano_saraceno_buckwheat, indivia_riccia_curly_endive, kiwi_kiwifruit, lampone_raspberry, lattuga_da_cespo_head_lettuce, lattuga_da_taglio_leaf_lettuce, lime_lime, limone_lemon, mandarino_mandarin, mandorla_almond, mango_mango, mela_apple, mela_cotogna_quince, melanzana_eggplant, melograno_pomegranate, melone_melon, menta_mint, mirtillo_blueberry, mirtillo_rosso_lingonberry, mora_blackberry, navone_swede, nocciola_hazelnut, noce_walnut, origano_oregano, orzo_barley, pastinaca_parsnip, patata_potato, peperoncino_chili_pepper, peperone_bell_pepper, pera_pear, pesca_noce_nectarine, pesca_peach, pistacchio_pistachio, pomodoro_tomato, pompelmo_grapefruit, porro_leek, prezzemolo_parsley, puntarelle_puntarelle, rabarbaro_rhubarb, radicchio_radicchio, ravanello_radish, ribes_nero_blackcurrant, ribes_redcurrant, rosmarino_rosemary, rucola_arugula, salvia_sage, sambuco_elderberry, scarola_escarole, sedano_celery, sedano_rapa_celeriac, spinacio_spinach, susina_plum, timo_thyme, uva_spina_gooseberry, uva_table_grape, zafferano_saffron, zucca_pumpkin, zucchina_zucchini
 - **Glossary entries**: flavonoids, polyphenols
+
+### ISTAT - Coltivazioni: superfici e produzione, dati regionali (dataflow 101_1015_DF_DCSP_COLTIVAZIONI_1)
+
+`istat_coltivazioni` · https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,Z1000AGR,1.0/AGR_CRP/DCSP_COLTIVAZIONI
+
+- **What it is**: ISTAT official crop statistics: area and production by region.
+- **Why it is authoritative**: The Italian National Institute of Statistics, the official statistical source.
+- **What it offers**: How much is produced in Italy and in which macro-areas and regions (year 2025).
+- **Used for**: Where It Is Grown
+- **Products (94)**: aglio_garlic, albicocca_apricot, amarena_sour_cherry, anguria_watermelon, arachide_peanut, arancia_orange, asparago_asparagus, avena_oat, avocado_avocado, banana_banana, barbabietola_beetroot, basilico_basil, bietola_da_coste_swiss_chard, broccolo_broccoli, cachi_persimmon, carciofo_artichoke, carota_carrot, carruba_carob, castagna_chestnut, cavoletto_di_bruxelles_brussels_sprout, cavolfiore_cauliflower, cavolo_cappuccio_cabbage, cavolo_rosso_red_cabbage, cavolo_verza_savoy_cabbage, cece_chickpea, cedro_citron, cetriolo_cucumber, chinotto_chinotto, cicoria_da_taglio_cutting_chicory, ciliegia_cherry, cima_di_rapa_turnip_greens, cipolla_estiva_summer_onion, cipolla_invernale_winter_onion, clementine_clementine, fagiolino_green_bean, fagiolo_bean, fava_broad_bean, fico_d_india_prickly_pear, fico_fig, finocchio_fennel, fragola_strawberry, grano_duro_durum_wheat, grano_saraceno_buckwheat, indivia_riccia_curly_endive, kiwi_kiwifruit, lampone_raspberry, lattuga_da_cespo_head_lettuce, lattuga_da_taglio_leaf_lettuce, lenticchia_lentil, lime_lime, limone_lemon, mandarino_mandarin, mandorla_almond, mela_apple, mela_cotogna_quince, melanzana_eggplant, melograno_pomegranate, melone_melon, mirtillo_blueberry, nespola_comune_medlar, nespola_loquat, nocciola_hazelnut, noce_walnut, oliva_olive, orzo_barley, patata_dolce_sweet_potato, patata_potato, peperone_bell_pepper, pera_pear, pesca_noce_nectarine, pesca_peach, pisello_pea, pistacchio_pistachio, pomodoro_tomato, pompelmo_grapefruit, porro_leek, prezzemolo_parsley, radicchio_radicchio, rapa_turnip, ravanello_radish, ribes_nero_blackcurrant, ribes_redcurrant, riso_rice, scalogno_shallot, scarola_escarole, sedano_celery, sedano_rapa_celeriac, spinacio_spinach, susina_plum, uva_spina_gooseberry, uva_table_grape, valerianella_corn_salad, zucca_pumpkin, zucchina_zucchini
+- **Glossary entries**: production_italy
 
 ### Phenol-Explorer 3.6 - database del contenuto di polifenoli negli alimenti (INRA)
 
@@ -1366,20 +1392,10 @@ Each entry: `term`, `short` (one line for the tooltip), `text` (full explanation
 
 - **What it is**: Fruit and vegetable calendar by Altroconsumo, the Italian consumers' association.
 - **Why it is authoritative**: An independent consumer organisation that runs tests and buying guides.
-- **What it offers**: In-season months in Italy, buying and storage tips.
-- **Used for**: Buying_guide, Plant_part_used, Seasonality, Texts, Varieties
+- **What it offers**: In-season months in Italy, buying and storage tips, days in the fridge.
+- **Used for**: Buying_guide, Home Storage, Plant_part_used, Seasonality, Texts, Varieties
 - **Products (65)**: aglio_garlic, albicocca_apricot, alchechengi_cape_gooseberry, ananas_pineapple, anguria_watermelon, arancia_orange, asparago_asparagus, avocado_avocado, banana_banana, barbabietola_beetroot, bietola_da_coste_swiss_chard, broccolo_broccoli, cachi_persimmon, carciofo_artichoke, carota_carrot, castagna_chestnut, cavolfiore_cauliflower, cavolo_cappuccio_cabbage, cavolo_nero_black_kale, cavolo_rosso_red_cabbage, cavolo_verza_savoy_cabbage, cetriolo_cucumber, ciliegia_cherry, cima_di_rapa_turnip_greens, clementine_clementine, cocco_coconut, fagiolino_green_bean, fava_broad_bean, fico_fig, finocchio_fennel, fragola_strawberry, kiwi_kiwifruit, lampone_raspberry, lattuga_da_cespo_head_lettuce, lattuga_da_taglio_leaf_lettuce, lime_lime, limone_lemon, litchi_lychee, mandarino_mandarin, mango_mango, maracuja_passion_fruit, mela_apple, melanzana_eggplant, melograno_pomegranate, melone_melon, mirtillo_blueberry, mora_blackberry, nespola_loquat, papaya_papaya, patata_potato, peperone_bell_pepper, pera_pear, pesca_peach, pisello_pea, pomodoro_tomato, pompelmo_grapefruit, porro_leek, ravanello_radish, sedano_celery, spinacio_spinach, susina_plum, topinambur_jerusalem_artichoke, uva_table_grape, zucca_pumpkin, zucchina_zucchini
 - **Glossary entries**: italy_macro_areas, seasonality_states
-
-### Unsplash API
-
-`unsplash` · https://unsplash.com/
-
-- **What it is**: Unsplash.
-- **Why it is authoritative**: An image bank under the Unsplash License.
-- **What it offers**: High-resolution photos.
-- **Used for**: Images
-- **Products (63)**: aglio_garlic, albicocca_apricot, ananas_pineapple, anguria_watermelon, arachide_peanut, arancia_orange, asparago_asparagus, avena_oat, avocado_avocado, barbabietola_beetroot, basilico_basil, bietola_da_coste_swiss_chard, cachi_persimmon, carciofo_artichoke, carota_carrot, castagna_chestnut, cavolo_nero_black_kale, cavolo_rapa_kohlrabi, cetriolo_cucumber, ciliegia_cherry, cipolla_estiva_summer_onion, clementine_clementine, fagiolino_green_bean, fagiolo_bean, farro_emmer, fava_broad_bean, fragola_strawberry, fungo_champignon_button_mushroom, fungo_pleurotus_oyster_mushroom, fungo_porcino_porcini_mushroom, lampone_raspberry, limone_lemon, litchi_lychee, mais_corn, mandarino_mandarin, maracuja_passion_fruit, mela_apple, mela_cotogna_quince, melograno_pomegranate, menta_mint, mirtillo_blueberry, mora_blackberry, orzo_barley, papaya_papaya, pastinaca_parsnip, patata_potato, peperoncino_chili_pepper, pera_pear, pesca_peach, pisello_pea, pomodoro_tomato, pompelmo_grapefruit, prezzemolo_parsley, rapa_turnip, ravanello_radish, ribes_redcurrant, riso_rice, rosmarino_rosemary, salvia_sage, spinacio_spinach, susina_plum, timo_thyme, zucchina_zucchini
 
 ### WWF Italia - Il calendario della frutta e verdura di stagione (PDF locale)
 
@@ -1403,6 +1419,26 @@ Each entry: `term`, `short` (one line for the tooltip), `text` (full explanation
 - **Products (54)**: aglio_garlic, albicocca_apricot, anguria_watermelon, arancia_orange, asparago_asparagus, barbabietola_beetroot, bietola_da_coste_swiss_chard, broccolo_broccoli, cachi_persimmon, carciofo_artichoke, carota_carrot, castagna_chestnut, cavolfiore_cauliflower, cavolo_cappuccio_cabbage, cavolo_nero_black_kale, cetriolo_cucumber, ciliegia_cherry, cima_di_rapa_turnip_greens, clementine_clementine, fagiolino_green_bean, fagiolo_bean, fava_broad_bean, fico_fig, finocchio_fennel, fragola_strawberry, kiwi_kiwifruit, lampone_raspberry, lattuga_da_cespo_head_lettuce, lattuga_da_taglio_leaf_lettuce, limone_lemon, mandarino_mandarin, mela_apple, melanzana_eggplant, melograno_pomegranate, melone_melon, mirtillo_blueberry, mora_blackberry, nespola_loquat, patata_potato, peperone_bell_pepper, pera_pear, pesca_peach, pisello_pea, pomodoro_tomato, pompelmo_grapefruit, porro_leek, ravanello_radish, sedano_celery, spinacio_spinach, susina_plum, topinambur_jerusalem_artichoke, uva_table_grape, zucca_pumpkin, zucchina_zucchini
 - **Glossary entries**: italy_macro_areas, seasonality_states
 
+### Unsplash API
+
+`unsplash` · https://unsplash.com/
+
+- **What it is**: Unsplash.
+- **Why it is authoritative**: An image bank under the Unsplash License.
+- **What it offers**: High-resolution photos.
+- **Used for**: Images
+- **Products (53)**: aglio_garlic, albicocca_apricot, ananas_pineapple, anguria_watermelon, arachide_peanut, arancia_orange, asparago_asparagus, avena_oat, avocado_avocado, barbabietola_beetroot, basilico_basil, bietola_da_coste_swiss_chard, carota_carrot, castagna_chestnut, cavolo_rapa_kohlrabi, ciliegia_cherry, cipolla_estiva_summer_onion, fagiolo_bean, farro_emmer, fava_broad_bean, fragola_strawberry, fungo_champignon_button_mushroom, fungo_pleurotus_oyster_mushroom, fungo_porcino_porcini_mushroom, lampone_raspberry, limone_lemon, litchi_lychee, mais_corn, mandarino_mandarin, mela_apple, mela_cotogna_quince, melograno_pomegranate, menta_mint, mora_blackberry, orzo_barley, papaya_papaya, pastinaca_parsnip, patata_potato, peperoncino_chili_pepper, pera_pear, pesca_peach, pisello_pea, pompelmo_grapefruit, prezzemolo_parsley, rapa_turnip, ravanello_radish, ribes_redcurrant, riso_rice, rosmarino_rosemary, salvia_sage, susina_plum, timo_thyme, zucchina_zucchini
+
+### Commissione europea, DG Agricoltura - Fruit and vegetables calendar (zone mediterranea, temperata, oceanica)
+
+`eu_commission_fv_calendar` · https://agriculture.ec.europa.eu/farming/crops/fruit-and-vegetables/calendar_en
+
+- **What it is**: Fruit and vegetables calendar of the European Commission (DG Agriculture), for three EU climate zones.
+- **Why it is authoritative**: An official page of the European Commission.
+- **What it offers**: A check of European seasonality (produce harvested by season) and a description of the climate zones.
+- **Used for**: European Seasonality
+- **Products (50)**: aglio_garlic, albicocca_apricot, anguria_watermelon, arancia_orange, asparago_asparagus, barbabietola_beetroot, bietola_da_coste_swiss_chard, broccolo_broccoli, cachi_persimmon, carciofo_artichoke, carota_carrot, cavolfiore_cauliflower, cavolo_cappuccio_cabbage, cavolo_nero_black_kale, cetriolo_cucumber, ciliegia_cherry, cipollotto_spring_onion, fagiolino_green_bean, fava_broad_bean, fico_fig, fragola_strawberry, indivia_riccia_curly_endive, kiwi_kiwifruit, lampone_raspberry, lattuga_da_cespo_head_lettuce, limone_lemon, mais_corn, mandarino_mandarin, mela_apple, melanzana_eggplant, melograno_pomegranate, melone_melon, peperone_bell_pepper, pera_pear, pesca_noce_nectarine, pesca_peach, pisello_pea, pomodoro_tomato, pompelmo_grapefruit, porro_leek, ravanello_radish, scarola_escarole, sedano_celery, sedano_rapa_celeriac, spinacio_spinach, susina_plum, uva_spina_gooseberry, uva_table_grape, zucca_pumpkin, zucchina_zucchini
+
 ### eAmbrosia - registro UE delle indicazioni geografiche
 
 `eambrosia` · https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/
@@ -1411,7 +1447,7 @@ Each entry: `term`, `short` (one line for the tooltip), `text` (full explanation
 - **Why it is authoritative**: The official legal register of PDOs and PGIs, managed by the European Commission.
 - **What it offers**: Verification of PDOs and PGIs and a link to each one's record.
 - **Used for**: PDO/PGI
-- **Products (48)**: aglio_garlic, amarena_sour_cherry, anguria_watermelon, arancia_orange, asparago_asparagus, basilico_basil, broccolo_romanesco_romanesco, carciofo_artichoke, carota_carrot, castagna_chestnut, cavolfiore_cauliflower, cedro_citron, ciliegia_cherry, cipolla_estiva_summer_onion, cipolla_invernale_winter_onion, cipollotto_spring_onion, clementine_clementine, fagiolo_bean, farro_emmer, fico_d_india_prickly_pear, fico_fig, finocchio_fennel, fungo_porcino_porcini_mushroom, kiwi_kiwifruit, lattuga_da_cespo_head_lettuce, lattuga_da_taglio_leaf_lettuce, lenticchia_lentil, limone_lemon, mela_apple, melanzana_eggplant, melone_melon, nocciola_hazelnut, noce_walnut, oliva_olive, patata_potato, peperone_bell_pepper, pera_pear, pesca_noce_nectarine, pesca_peach, pistacchio_pistachio, pomodoro_tomato, radicchio_radicchio, riso_rice, rucola_arugula, scalogno_shallot, sedano_celery, susina_plum, uva_table_grape
+- **Products (47)**: aglio_garlic, amarena_sour_cherry, anguria_watermelon, arancia_orange, asparago_asparagus, basilico_basil, carciofo_artichoke, carota_carrot, castagna_chestnut, cavolfiore_cauliflower, cedro_citron, ciliegia_cherry, cipolla_estiva_summer_onion, cipolla_invernale_winter_onion, cipollotto_spring_onion, clementine_clementine, fagiolo_bean, farro_emmer, fico_d_india_prickly_pear, fico_fig, finocchio_fennel, fungo_porcino_porcini_mushroom, kiwi_kiwifruit, lattuga_da_cespo_head_lettuce, lattuga_da_taglio_leaf_lettuce, lenticchia_lentil, limone_lemon, mela_apple, melanzana_eggplant, melone_melon, nocciola_hazelnut, noce_walnut, oliva_olive, patata_potato, peperone_bell_pepper, pera_pear, pesca_noce_nectarine, pesca_peach, pistacchio_pistachio, pomodoro_tomato, radicchio_radicchio, riso_rice, rucola_arugula, scalogno_shallot, sedano_celery, susina_plum, uva_table_grape
 - **Glossary entries**: dop_igp, varieties
 
 ### Fondazione Slow Food per la Biodiversità - Presìdi e Arca del Gusto
@@ -1421,9 +1457,19 @@ Each entry: `term`, `short` (one line for the tooltip), `text` (full explanation
 - **What it is**: Slow Food Foundation for Biodiversity: Presidia and Ark of Taste.
 - **Why it is authoritative**: A foundation that catalogues and protects endangered local varieties, with a public record for each product.
 - **What it offers**: Verification of local varieties and of Presidium status.
-- **Used for**: Seasonality, Varieties
+- **Used for**: Growing Calendar, Seasonality, Varieties
 - **Products (34)**: aglio_garlic, albicocca_apricot, avocado_avocado, banana_banana, carciofo_artichoke, cardo_cardoon, carota_carrot, carruba_carob, cavolfiore_cauliflower, cece_chickpea, cedro_citron, chinotto_chinotto, cicerchia_grass_pea, cipolla_estiva_summer_onion, cipolla_invernale_winter_onion, fagiolo_bean, farro_emmer, fava_broad_bean, giuggiola_jujube, grano_duro_durum_wheat, grano_saraceno_buckwheat, lenticchia_lentil, limone_lemon, mandarino_mandarin, melanzana_eggplant, navone_swede, nespola_comune_medlar, peperone_bell_pepper, pesca_peach, porro_leek, rapa_turnip, riso_rice, sedano_celery, zucca_pumpkin
 - **Glossary entries**: slow_food, varieties
+
+### Regione Siciliana - Disciplinare di produzione integrata, Tecniche agronomiche (Rev. 3, dicembre 2024)
+
+`regione_sicilia_dpi` · https://svilupporurale.regione.sicilia.it/storage/2024/12/Rev.3-Tecniche_agronomiche-OSS-GTA-con-Sommario.pdf
+
+- **What it is**: The Sicilian Region's integrated production specification, agronomic techniques part (revision 3, December 2024).
+- **Why it is authoritative**: An official act of the Region, with technical rules crop by crop.
+- **What it offers**: Planting and harvest periods in the South for citrus, grapes, subtropical fruit and cereals, and planting distances for avocado and mango.
+- **Used for**: Growing Calendar
+- **Products (12)**: avena_oat, avocado_avocado, castagna_chestnut, clementine_clementine, grano_duro_durum_wheat, kiwi_kiwifruit, limone_lemon, mango_mango, melograno_pomegranate, orzo_barley, pesca_peach, uva_table_grape
 
 ### GBIF Backbone Taxonomy (funghi)
 
@@ -1436,6 +1482,16 @@ Each entry: `term`, `short` (one line for the tooltip), `text` (full explanation
 - **Products (10)**: cardoncello_king_oyster_mushroom, finferlo_chanterelle, fungo_champignon_button_mushroom, fungo_ovolo_caesars_mushroom, fungo_pleurotus_oyster_mushroom, fungo_porcino_porcini_mushroom, shiitake_shiitake, spugnola_morel, tartufo_bianco_white_truffle, tartufo_nero_black_truffle
 - **Glossary entries**: scientific_name
 
+### Verbraucherzentralen (Germania) - Saisonkalender Obst und Gemüse, 6a edizione novembre 2022 (consulenza IGZ e Università di Bonn)
+
+`verbraucherzentrale_saisonkalender` · https://www.verbraucherzentrale.de/wissen/lebensmittel/gesund-ernaehren/saisonkalender-obst-und-gemuese-frisch-und-saisonal-einkaufen-17229
+
+- **What it is**: Fruit and vegetable seasonal calendar of the Verbraucherzentralen, Germany's publicly funded consumer centres.
+- **Why it is authoritative**: Prepared with scientific advice from the IGZ institute and the University of Bonn; it separates open field, protected cultivation, storage and greenhouse.
+- **What it offers**: Continental zone seasonality for products EUFIC does not list (open-field months only).
+- **Used for**: European Seasonality
+- **Products (8)**: amarena_sour_cherry, erba_cipollina_chives, mirabella_mirabelle_plum, origano_oregano, prezzemolo_parsley, rosmarino_rosemary, salvia_sage, timo_thyme
+
 ### AGRIBALYSE 3.1 (ADEME, Francia) - impatti ambientali degli alimenti
 
 `agribalyse` · https://data.ademe.fr/datasets/agribalyse-31-synthese
@@ -1447,15 +1503,55 @@ Each entry: `term`, `short` (one line for the tooltip), `text` (full explanation
 - **Products (7)**: basilico_basil, menta_mint, origano_oregano, prezzemolo_parsley, rosmarino_rosemary, salvia_sage, timo_thyme
 - **Glossary entries**: carbon_footprint
 
+### Interfel (Francia) - Les fruits et légumes frais, calendario delle stagioni nelle schede prodotto
+
+`interfel_calendrier` · https://www.lesfruitsetlegumesfrais.com/fruits-legumes/
+
+- **What it is**: Seasons calendar on the website of Interfel, the French fresh fruit and vegetable interprofession.
+- **Why it is authoritative**: An interprofessional organisation recognised by the French State; the calendar gives in-season and heart-of-season months in France.
+- **What it offers**: Atlantic zone seasonality for products EUFIC does not list and that are grown in France.
+- **Used for**: European Seasonality
+- **Products (7)**: castagna_chestnut, fico_fig, mandarino_mandarin, noce_walnut, pesca_peach, prezzemolo_parsley, uva_table_grape
+
 ### Provincia di Cuneo - Schede dei funghi commestibili
 
 `provincia_cuneo_funghi` · https://natura.provincia.cuneo.it/funghi/commestibili/amanita-caesarea/
 
 - **What it is**: Edible mushroom sheets on the nature portal of the Province of Cuneo.
 - **Why it is authoritative**: A local institutional source in one of Italy's main mushroom-gathering areas.
-- **What it offers**: The fruiting period of Caesar's mushroom (summer and early autumn).
-- **Used for**: Seasonality
-- **Products (3)**: finferlo_chanterelle, fungo_ovolo_caesars_mushroom, spugnola_morel
+- **What it offers**: The fruiting period of Caesar's mushroom, porcini and oyster mushroom.
+- **Used for**: Plant_part_used, Seasonality
+- **Products (5)**: finferlo_chanterelle, fungo_ovolo_caesars_mushroom, fungo_pleurotus_oyster_mushroom, fungo_porcino_porcini_mushroom, spugnola_morel
+
+### Regione Emilia-Romagna - Disciplinari di produzione integrata 2024, norme tecniche di coltura
+
+`regione_er_dpi` · https://agricoltura.regione.emilia-romagna.it/produzioni-agroalimentari/agricoltura-sostenibile/agricoltura-integrata/Collezione-dpi/dpi_2024
+
+- **What it is**: The Emilia-Romagna Region's 2024 integrated production specifications, technical rules by crop.
+- **Why it is authoritative**: Official acts of the Region, with sowing periods and methods for each crop.
+- **What it offers**: Sowing period and depth of cereals in the North, and the part of the plant harvested.
+- **Used for**: Growing Calendar, Plant_part_used
+- **Products (4)**: avena_oat, grano_duro_durum_wheat, orzo_barley, riso_rice
+
+### Disciplinari di produzione DOP/IGP (registro UE eAmbrosia) - epoche di raccolta per territorio
+
+`dop_igp_specifications` · https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/
+
+- **What it is**: Production specifications of PDOs and PGIs, downloaded from the EU eAmbrosia register.
+- **Why it is authoritative**: Official texts approved by the European Union, which set the harvest period in the area of the designation.
+- **What it offers**: The harvest period by macro-area, taken from a representative territory (a declared approximation).
+- **Used for**: Growing Calendar
+- **Products (4)**: arancia_orange, castagna_chestnut, farro_emmer, kiwi_kiwifruit
+
+### USDA Foreign Agricultural Service (IPAD) - Calendario colturale dell'Unione europea (edizione 2026-09)
+
+`usda_fas_ipad` · https://www.fas.usda.gov/data/production/e4
+
+- **What it is**: European Union crop calendar of the US Department of Agriculture's Foreign Agricultural Service (IPAD).
+- **Why it is authoritative**: A US government office that monitors world crop production with country analysts.
+- **What it offers**: Sowing and harvest months of rice in Italy.
+- **Used for**: Growing Calendar
+- **Products (3)**: grano_duro_durum_wheat, orzo_barley, riso_rice
 
 ### Gesundheitsportal Österreichs - Saisonkalender (Ministero della salute austriaco)
 
@@ -1476,6 +1572,38 @@ Each entry: `term`, `short` (one line for the tooltip), `text` (full explanation
 - **What it offers**: The harvest calendar by species, used as the seasonality of white and black truffles.
 - **Used for**: Seasonality
 - **Products (2)**: tartufo_bianco_white_truffle, tartufo_nero_black_truffle
+
+### EFSA/WUR - Curated crop phenology observations (BBCH), Zenodo 17658924, v2025-06-16 senza PEP725
+
+`efsa_crop_phenology` · https://zenodo.org/records/17658924
+
+- **What it is**: Field observations of crop growth stages (BBCH), collected for EFSA by Wageningen University & Research.
+- **Why it is authoritative**: A dataset published on Zenodo for the European Food Safety Authority.
+- **What it offers**: Real sowing and harvest dates in Italy for barley and potato.
+- **Used for**: Growing Calendar
+- **Products (2)**: orzo_barley, patata_potato
+- **Glossary entries**: field_phenology
+
+### JRC AGRI4CAST - Crop calendars EU28 (riso; frumento invernale tenero e duro)
+
+`jrc_agri4cast_crop_calendars` · https://agri4cast.jrc.ec.europa.eu/DataPortal/
+
+- **What it is**: European crop calendars of the Joint Research Centre (JRC) for rice, maize and wheat.
+- **Why it is authoritative**: European Commission, Joint Research Centre.
+- **What it offers**: A check of rice and wheat sowing and harvest periods in Italy.
+- **Used for**: Growing Calendar
+- **Products (2)**: grano_duro_durum_wheat, riso_rice
+
+### JRC AGRI4CAST - Statistiche colturali regionali armonizzate EU27 (2025)
+
+`jrc_agri4cast_crop_stats` · https://agri4cast.jrc.ec.europa.eu/DataPortal/
+
+- **What it is**: Harmonised EU regional crop statistics of the JRC (area, yield, production).
+- **Why it is authoritative**: European Commission, Joint Research Centre, from national statistical institutes.
+- **What it offers**: A check of the regional shares of durum wheat and barley.
+- **Used for**: Where It Is Grown
+- **Products (2)**: grano_duro_durum_wheat, orzo_barley
+- **Glossary entries**: production_italy
 
 ### iNaturalist (solo foto CC0 / CC BY / CC BY-SA)
 
@@ -1527,6 +1655,16 @@ Each entry: `term`, `short` (one line for the tooltip), `text` (full explanation
 - **What it offers**: The spring onion season (early spring).
 - **Used for**: Seasonality
 - **Products (1)**: cipollotto_spring_onion
+
+### USDA Foreign Agricultural Service - GAIN Report IT1730, Italian Rice Overview 2017
+
+`usda_fas_gain` · https://apps.fas.usda.gov/newgainapi/api/report/downloadreportbyfilename?filename=Italian+Rice+Overview+2017_Rome_Italy_6-1-2017.pdf
+
+- **What it is**: GAIN report 'Italian Rice Overview 2017' by the USDA office in Rome.
+- **Why it is authoritative**: A public report of the USDA Foreign Agricultural Service, based on Ente Nazionale Risi data.
+- **What it offers**: The regions where rice is grown in Italy (Piedmont, Lombardy, Veneto).
+- **Used for**: Growing Calendar
+- **Products (1)**: riso_rice
 
 ### ISMEA Mercati
 
@@ -1637,6 +1775,15 @@ Each entry: `term`, `short` (one line for the tooltip), `text` (full explanation
 - **Used for**: database level
 - **Glossary entries**: carbs_by_difference
 
+### FAO Rice Conference (2004) - Ferrero e Nguyen, The sustainable development of rice-based production systems in Europe
+
+`fao_rice_conference` · https://www.fao.org/4/y5682e/y5682e0g.htm
+
+- **What it is**: Paper by Ferrero and Nguyen at the FAO Rice Conference (2004) on European rice systems.
+- **Why it is authoritative**: Proceedings of the Food and Agriculture Organization of the United Nations.
+- **What it offers**: Comparison only: rice sowing and harvest periods in Western Europe.
+- **Used for**: database level
+
 ## 16. Conflicts between sources
 
 `metadata.source_conflicts`: the general cases where sources give different values, with the decision taken.
@@ -1718,6 +1865,18 @@ Each entry: `term`, `short` (one line for the tooltip), `text` (full explanation
 - **Why**: Registers use the official denomination (e.g. 'Spadona' for Spadonino, 'Detroit 2' for Detroit).
 - **Decision**: The common name is shown and the registered name is given with the country of registration.
 - **Rationale**: Readability for the user and verifiability on the register.
+
+### For the rice harvest the USDA calendar for Italy gives October-November, an FAO paper for Western Europe mid-September to late October.
+
+- **Why**: The two sources cover different areas (Italy versus Western Europe) and years (2026 versus 2004); sowing matches (April-May).
+- **Decision**: The USDA calendar, specific to Italy, is used and the other indication is given in the product note.
+- **Rationale**: The source most specific to the area prevails; no months are added by merging different areas.
+
+### In 4 cases out of 163 the European Commission calendar lists a product as harvested in a season when EUFIC has it out of season: raspberries in winter (Mediterranean zone); endive, green beans and kiwifruit in winter (temperate/continental zone).
+
+- **Why**: The Commission gives an indicative, non-exhaustive list by season for the top producing countries, and its temperate zone does not match the EUFIC continental zone; EUFIC gives months from national calendars.
+- **Decision**: The EUFIC months stay; the Commission is used only as a check and the case is noted in the product record.
+- **Rationale**: Monthly data is more precise than seasonal data; no month is added from a seasonal listing.
 
 ## 17. How the app uses it
 

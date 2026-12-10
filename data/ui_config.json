@@ -41,6 +41,15 @@
       "target": "database"
     },
     {
+      "slot": "seasonality.state.from_storage",
+      "group": "Stati stagionali (indicatore a 3 punti e calendario)",
+      "group_en": "Season states (3-dot indicator and calendar)",
+      "description": "Stato \"Da Conservazione\"",
+      "description_en": "State \"From Storage\"",
+      "icon": "svg:season/from_storage",
+      "target": "database"
+    },
+    {
       "slot": "seasonality.state.out_of_season",
       "group": "Stati stagionali (indicatore a 3 punti e calendario)",
       "group_en": "Season states (3-dot indicator and calendar)",
@@ -446,6 +455,15 @@
       "target": "app"
     },
     {
+      "slot": "detail.section.production_italy",
+      "group": "Scheda prodotto",
+      "group_en": "Product page",
+      "description": "Titolo sezione Dove Si Coltiva",
+      "description_en": "Where It Is Grown section title",
+      "icon": "svg:ui/italy_pin",
+      "target": "app"
+    },
+    {
       "slot": "detail.section.buy_store",
       "group": "Scheda prodotto",
       "group_en": "Product page",
@@ -496,7 +514,7 @@
       "group_en": "Product page",
       "description": "Titolo sezione Ricette e Note",
       "description_en": "Recipes and Notes section title",
-      "icon": "svg:ui/recipes",
+      "icon": "svg:ui/cutlery",
       "target": "app"
     },
     {
@@ -821,6 +839,24 @@
       "description": "Titoletto PAT (prodotti agroalimentari tradizionali)",
       "description_en": "PAT subtitle (traditional Italian food products)",
       "icon": "svg:ui/pat",
+      "target": "app"
+    },
+    {
+      "slot": "detail.edible_parts",
+      "group": "Scheda prodotto",
+      "group_en": "Product page",
+      "description": "Titoletto Cosa Si Mangia (parti che si mangiano e che di solito si scartano)",
+      "description_en": "What You Eat subtitle (parts that are eaten and usually discarded)",
+      "icon": "svg:ui/knife",
+      "target": "app"
+    },
+    {
+      "slot": "detail.field_phenology",
+      "group": "Scheda prodotto",
+      "group_en": "Product page",
+      "description": "Sottotitolo Fasi in Campo (Calendario dell'Orto)",
+      "description_en": "Field Growth Stages subheading (Growing Calendar)",
+      "icon": "svg:ui/growth_stages",
       "target": "app"
     },
     {

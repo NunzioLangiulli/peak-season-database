@@ -76,7 +76,7 @@ def renumber(iid, c):
     for t, lst in list(c.items()):
         if t.startswith("_"):
             continue
-        lst[:] = [h for h in lst if (OUT / h["file"]).exists()]   # voci senza file (anteprima persa): tolte
+        lst[:] = [h for h in lst if (OUT / h["file"]).exists()]   # entries without a file (preview lost): removed
         items += [(t, h) for h in lst]
     for k, (t, h) in enumerate(items):
         tmp = f"{iid}/_tmp_{k}.jpg"

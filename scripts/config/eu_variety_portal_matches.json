@@ -1,5 +1,5 @@
 {
- "_doc": "Varieta' della bozza non trovate nelle fonti testuali, cercate il 2026-11-04 nel Catalogo comune UE / EU Plant Variety Portal (https://ec.europa.eu/food/plant-variety-portal/, ricerca per denominazione 'contains'). Corrispondenza accettata solo se coincide la specie UPOV. status: Registered = iscritta oggi; Surrendered/Expired = iscritta in passato (la varieta' esiste ma oggi non e' piu' nel registro di quel Paese). match: exact = stesso nome; approx = nome registrato leggermente diverso (vedi note). Non cercabili nel portale: erbe aromatiche, funghi, mango, vite (specie non regolamentate o con registro separato).",
+ "_doc": "Draft varieties not found in the text sources, searched on 2026-11-04 in the EU Common Catalogue / EU Plant Variety Portal (https://ec.europa.eu/food/plant-variety-portal/, denomination search 'contains'). A match is accepted only if the UPOV species is the same. status: Registered = listed today; Surrendered/Expired = listed in the past (the variety exists but is no longer in that country's register). match: exact = same name; approx = slightly different registered name (see note). Not searchable in the portal: herbs, mushrooms, mango, grapevine (unregulated species or separate register).",
  "matches": [
   {
    "item": "barbabietola_beetroot",

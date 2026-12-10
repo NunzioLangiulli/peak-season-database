@@ -82,7 +82,7 @@ def main() -> None:
         if (SRC_IMG / f).exists():
             convert(SRC_IMG / f, OUT / "images" / "full" / webp_name(f), FULL_PX, FULL_Q, force)
 
-    # Rimuove WebP orfani (immagini tolte dal database)
+    # Removes orphan WebP files (images removed from the database)
     keep = {"thumb": {webp_name(f) for f in primaries}, "full": {webp_name(f) for f in gallery}}
     for sub, names in keep.items():
         for p in (OUT / "images" / sub).glob("*.webp"):

@@ -1,5 +1,5 @@
 {
-  "_doc": "Stagionalità italiana per alimenti assenti dai calendari di stagione (aggiunti il 2026-11-05), da fonti specifiche lette a mano. months: mesi (1-12) per stato: S = di stagione, p = inizio (primizie), f = fine stagione; gli altri mesi sono fuori stagione. Le fonti indicano il periodo di raccolta per tutta Italia: lo stesso calendario è applicato alle tre macro-aree. quote = frase della fonte. derive = stagionalità copiata da un altro alimento della stessa specie (derivazione dichiarata). Applicato da apply_curated_seasonality.py.",
+  "_doc": "Italian seasonality for products missing from the seasonal calendars (added on 2026-11-05), from specific sources read by hand. months: months (1-12) per state: S = in season, p = start (early produce), f = end of season; the other months are out of season. The sources give the harvest period for the whole of Italy: the same calendar is applied to the three macro-areas. quote = sentence from the source. derive = seasonality copied from another product of the same species (declared derivation). Applied by apply_curated_seasonality.py.",
   "items": {
     "erba_cipollina_chives": {
       "S": [
@@ -190,8 +190,8 @@
       "url": "https://www.ortodacoltivare.it/frutti/nocciolo/",
       "quote": "Verso metà agosto le nocciole sono mature e iniziano a cadere dalle piante.",
       "rule": [
-        "frutto fresco; secco si conserva tutto l'anno",
-        "fresh nuts; dried ones keep all year"
+        "dopo la raccolta va essiccata; secca si conserva tutto l'anno",
+        "it must be dried after harvest; dried, it keeps all year"
       ]
     },
     "mandorla_almond": {

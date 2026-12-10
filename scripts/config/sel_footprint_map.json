@@ -1,5 +1,5 @@
 {
- "_doc": "Corrispondenze con SU-EATABLE LIFE (Petersson et al. 2021, Sci Data 8:127; CC BY 4.0). Per ogni alimento: [voce carbonio, voce acqua, corrispondenza]. 'item:NOME' = voce del foglio 'for users'; 'typ:NOME' = valore della tipologia; null = nessuna voce adatta. Voci di pieno campo (openfield) per i prodotti di stagione; '(I)' = importato (frutti tropicali). greenhouse: voce in serra riscaldata '(G)' o non riscaldata '(g)' da mostrare come confronto 'fuori stagione'.",
+ "_doc": "Matches with SU-EATABLE LIFE (Petersson et al. 2021, Sci Data 8:127; CC BY 4.0). For each product: [carbon entry, water entry, match]. 'item:NAME' = entry of the 'for users' sheet; 'typ:NAME' = typology value; null = no suitable entry. Open-field entries for seasonal products; '(I)' = imported (tropical fruit). greenhouse: heated '(G)' or unheated '(g)' greenhouse entry to show as the 'out of season' comparison.",
  "items": {
   "aglio_garlic": [
    "item:GARLIC",

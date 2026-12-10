@@ -1,5 +1,5 @@
 {
-  "_doc": "Profondità di semina (cm) e sesto d'impianto (cm tra le file x cm tra le piante) trascritti a mano dalla tabella fonti_locali/odc-tabella-nord.pdf (2026-11-04). Nel PDF il testo è convertito in curve. extract_local_pdfs.py verifica che le stesse celle siano graficamente identiche nelle tabelle Centro e Sud. Controllo visivo 2026-11-04 delle righe segnalate come diverse: valori uguali tranne Arachidi (Sud 40x25).",
+  "_doc": "Sowing depth (cm) and plant spacing (cm between rows x cm between plants) transcribed by hand from the table local_sources/odc-tabella-nord.pdf (2026-11-04). In the PDF the text is converted to outlines. extract_local_pdfs.py checks that the same cells are graphically identical in the Centro and Sud tables. Visual check on 2026-11-04 of the rows flagged as different: same values except Arachidi (Sud 40x25).",
   "rows": {
     "Aglio": {"depth_cm": 3, "rows_cm": 25, "plants_cm": 10},
     "Angurie": {"depth_cm": 2.5, "rows_cm": 200, "plants_cm": 120},

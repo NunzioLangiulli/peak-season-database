@@ -1,5 +1,5 @@
 {
-  "_doc": "Schede unite ad altre (merge_items.py), conservate integre.",
+  "_doc": "Product records merged into others (merge_items.py), kept whole.",
   "items": {
     "bietola_da_taglio_leaf_beet": {
       "merged_into": "bietola_da_coste_swiss_chard",
@@ -1055,9 +1055,9 @@
         "sources_by_topic": {
           "from_user_draft": true,
           "local_files_used": [
-            "fonti_locali/odc-tabella-nord.pdf",
-            "fonti_locali/odc-tabella-centro.pdf",
-            "fonti_locali/odc-tabella-sud.pdf"
+            "local_sources/odc-tabella-nord.pdf",
+            "local_sources/odc-tabella-centro.pdf",
+            "local_sources/odc-tabella-sud.pdf"
           ],
           "nutrition_crea_url": "https://www.alimentinutrizione.it/tabelle-nutrizionali/005080",
           "nutrition_bda_ieo_url": "https://bda.ieo.it/?page_id=87",
@@ -1283,7 +1283,7 @@
                 "https://sinu.it/tabelle-larn-2014/"
               ],
               "local_files": [
-                "fonti_locali/Tabelle-riassuntive_SINU.pdf"
+                "local_sources/Tabelle-riassuntive_SINU.pdf"
               ]
             },
             {
@@ -1305,9 +1305,9 @@
               ],
               "urls": [],
               "local_files": [
-                "fonti_locali/odc-tabella-nord.pdf",
-                "fonti_locali/odc-tabella-centro.pdf",
-                "fonti_locali/odc-tabella-sud.pdf"
+                "local_sources/odc-tabella-nord.pdf",
+                "local_sources/odc-tabella-centro.pdf",
+                "local_sources/odc-tabella-sud.pdf"
               ]
             },
             {
@@ -3210,10 +3210,10 @@
         "sources_by_topic": {
           "from_user_draft": true,
           "local_files_used": [
-            "fonti_locali/odc-tabella-nord.pdf",
-            "fonti_locali/odc-tabella-centro.pdf",
-            "fonti_locali/odc-tabella-sud.pdf",
-            "fonti_locali/BioSuisse-calendariostagionale-2026-11-01.pdf"
+            "local_sources/odc-tabella-nord.pdf",
+            "local_sources/odc-tabella-centro.pdf",
+            "local_sources/odc-tabella-sud.pdf",
+            "local_sources/BioSuisse-calendariostagionale-2026-11-01.pdf"
           ],
           "nutrition_crea_url": "https://www.alimentinutrizione.it/tabelle-nutrizionali/005240",
           "nutrition_bda_ieo_url": "https://bda.ieo.it/?page_id=87",
@@ -3429,7 +3429,7 @@
                 "https://sinu.it/tabelle-larn-2014/"
               ],
               "local_files": [
-                "fonti_locali/Tabelle-riassuntive_SINU.pdf"
+                "local_sources/Tabelle-riassuntive_SINU.pdf"
               ]
             },
             {
@@ -3440,7 +3440,7 @@
               ],
               "urls": [],
               "local_files": [
-                "fonti_locali/BioSuisse-calendariostagionale-2026-11-01.pdf"
+                "local_sources/BioSuisse-calendariostagionale-2026-11-01.pdf"
               ]
             },
             {
@@ -3462,9 +3462,9 @@
               ],
               "urls": [],
               "local_files": [
-                "fonti_locali/odc-tabella-nord.pdf",
-                "fonti_locali/odc-tabella-centro.pdf",
-                "fonti_locali/odc-tabella-sud.pdf"
+                "local_sources/odc-tabella-nord.pdf",
+                "local_sources/odc-tabella-centro.pdf",
+                "local_sources/odc-tabella-sud.pdf"
               ]
             },
             {
