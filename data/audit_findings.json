@@ -84,13 +84,6 @@
     "msg": "group 1B at 0-2 °C but chill-sensitive below 5 °C"
   },
   {
-    "item": "albicocca_apricot",
-    "area": "storage",
-    "field": "perishability",
-    "severity": "E",
-    "msg": "perishability level differs from the respiration class"
-  },
-  {
     "item": "lampone_raspberry",
     "area": "ethylene",
     "field": "ripening_type",
@@ -110,20 +103,6 @@
     "field": "storage_instructions",
     "severity": "I",
     "msg": "the text cites 10-10 days in the fridge, FoodKeeper [28, 42]"
-  },
-  {
-    "item": "pera_pear",
-    "area": "storage",
-    "field": "perishability",
-    "severity": "E",
-    "msg": "perishability level differs from the respiration class"
-  },
-  {
-    "item": "susina_plum",
-    "area": "storage",
-    "field": "perishability",
-    "severity": "E",
-    "msg": "perishability level differs from the respiration class"
   },
   {
     "item": "avocado_avocado",

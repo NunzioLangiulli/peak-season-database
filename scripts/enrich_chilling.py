@@ -48,7 +48,7 @@ def main():
                 add_discrepancy(it, f"{C}.susceptible", False, True, f"{SRC}, Tab. 1 riga '{row['row']}'")
             note_it = f" ({row['note']})" if row.get("note") else ""
             ci.update({"susceptible": True, "critical_temperature_c": hi, "lowest_safe_range_c": {"min": lo, "max": hi},
-                       "symptoms": {"it": row["sym_it"] + note_it, "en": row["sym_en"]}})
+                       "symptoms": {"it": row["sym_it"] + note_it, "en": row["sym_en"] + (f" ({row['note_en']})" if row.get("note_en") else "")}})
             enr += [f"{C}.susceptible", f"{C}.critical_temperature_c", f"{C}.lowest_safe_range_c", f"{C}.symptoms"]
             if row["match"] != "exact":
                 it["data_completeness"]["notes"] += f" Danno da freddo: riga HB66 '{row['row']}' (prodotto affine)."

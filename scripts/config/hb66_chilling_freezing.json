@@ -121,7 +121,8 @@
    "sym_en": "Pitting, surface decay",
    "sym_it": "Butteratura, marciume superficiale",
    "match": "approx",
-   "note": "riga Cantaloupe (melone retato); i meloni lisci tipo Honeydew/d'inverno hanno soglia 7-10 °C"
+   "note": "riga Cantaloupe (melone retato); i meloni lisci tipo Honeydew/d'inverno hanno soglia 7-10 °C",
+   "note_en": "Cantaloupe row (netted melon); smooth melons such as honeydew and winter types have a 7-10 °C threshold"
   },
   "arancia_orange": {
    "row": "Oranges",
@@ -212,7 +213,8 @@
    "sym_en": "Water soaking and softening, decay",
    "sym_it": "Aspetto acquoso e rammollimento, marciume",
    "match": "exact",
-   "note": "pomodori verdi maturi (mature-green): 13 °C, colore scarso a maturazione e marciume da Alternaria"
+   "note": "pomodori verdi maturi (mature-green): 13 °C, colore scarso a maturazione e marciume da Alternaria",
+   "note_en": "mature-green tomatoes: 13 °C, poor colour when ripe and Alternaria rot"
   },
   "anguria_watermelon": {
    "row": "Watermelons",

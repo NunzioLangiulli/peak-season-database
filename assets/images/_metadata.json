@@ -8040,8 +8040,8 @@
   "sedano_celery_06.jpg": {
     "filename": "sedano_celery_06.jpg",
     "author": "Unknown",
-    "license": "CC BY 3.0",
-    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
     "source_url": "https://commons.wikimedia.org/wiki/File:C%C3%A9leri.jpg",
     "provider": "wikimedia_commons",
     "width": 1686,
@@ -8399,17 +8399,6 @@
     "width": 1920,
     "height": 1280,
     "view_type": "full_frame"
-  },
-  "erba_cipollina_chives_07.jpg": {
-    "filename": "erba_cipollina_chives_07.jpg",
-    "author": "Ayotte, Gilles, 1948-",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source_url": "https://commons.wikimedia.org/wiki/File:Allium_schoenoprasum_15-p.bot-lilia.alliu-068.jpg",
-    "provider": "wikimedia_commons",
-    "width": 1920,
-    "height": 1280,
-    "view_type": "plant_in_field"
   },
   "zafferano_saffron_07.jpg": {
     "filename": "zafferano_saffron_07.jpg",

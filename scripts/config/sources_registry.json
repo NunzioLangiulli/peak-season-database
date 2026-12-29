@@ -22,7 +22,7 @@
         "edible_portion"
       ],
       "access": "static HTML",
-      "license_note": null
+      "license_note": "CREA site: CC BY 3.0 unless stated otherwise (crea.gov.it legal notes); the tables site declares no licence of its own"
     },
     {
       "key": "my_personaltrainer",
@@ -46,7 +46,7 @@
         "nutrition_claims"
       ],
       "access": "legal text",
-      "license_note": null
+      "license_note": "© European Union; reuse allowed with the source cited (Commission Decision 2011/833/EU)"
     },
     {
       "key": "reg_1169_2011",
@@ -58,18 +58,18 @@
         "percent_nrv"
       ],
       "access": "legal text",
-      "license_note": null
+      "license_note": "© European Union; reuse allowed with the source cited (Commission Decision 2011/833/EU)"
     },
     {
       "key": "larn_sinu",
       "number": "4",
-      "name": "LARN - SINU (tabelle riassuntive, PDF locale)",
-      "url": "https://sinu.it/tabelle-larn-2014/",
+      "name": "LARN - SINU, V revisione 2024 (tabelle riassuntive, PDF locale)",
+      "url": "https://sinu.it/larn/",
       "topics": [
         "reference_intakes"
       ],
       "access": "local_sources/Tabelle-riassuntive_SINU.pdf",
-      "license_note": null
+      "license_note": "© SINU, all rights reserved: only the reference values are used"
     },
     {
       "key": "altroconsumo",
@@ -94,7 +94,7 @@
         "waste_reduction"
       ],
       "access": "local_sources/calendario-frutta-e-verdura-di-stagione_greenpeace.pdf",
-      "license_note": null
+      "license_note": "Greenpeace Italy site: CC BY unless stated otherwise; only the months are used"
     },
     {
       "key": "wwf",
@@ -105,7 +105,7 @@
         "seasonality"
       ],
       "access": "local_sources/Calendario-della-Frutta-e-Verdura-di-Stagione.pdf",
-      "license_note": null
+      "license_note": "© WWF Italia, personal and non-commercial use only: only the months are used"
     },
     {
       "key": "biosuisse",
@@ -116,7 +116,7 @@
         "seasonality_mountain_reference"
       ],
       "access": "local_sources/BioSuisse-calendariostagionale-2026-11-01.pdf",
-      "license_note": null
+      "license_note": "No licence declared on the site: only the months are used"
     },
     {
       "key": "uc_davis",
@@ -129,7 +129,7 @@
         "chilling_injury"
       ],
       "access": "browser only (Cloudflare)",
-      "license_note": null
+      "license_note": "© Regents of the University of California: used only as a source of facts, rewritten"
     },
     {
       "key": "usda_hb66",
@@ -157,18 +157,6 @@
       "license_note": "Data redrawn graphically in the app (owner's decision)"
     },
     {
-      "key": "ismea",
-      "number": "11",
-      "name": "ISMEA Mercati",
-      "url": "https://www.ismeamercati.it/",
-      "topics": [
-        "harvest_periods",
-        "varieties"
-      ],
-      "access": "HTML per supply chain",
-      "license_note": null
-    },
-    {
       "key": "regional",
       "number": "12",
       "name": "Servizi agricoli regionali (Veneto Agricoltura, ERSA FVG, ARSIAL)",
@@ -178,7 +166,7 @@
         "harvest_periods"
       ],
       "access": "HTML",
-      "license_note": null
+      "license_note": "No data taken (context only)"
     },
     {
       "key": "eufic_map",
@@ -189,7 +177,7 @@
         "seasonality_europe"
       ],
       "access": "data: https://www.eufic.org/en/global/ajax-map",
-      "license_note": null
+      "license_note": "© EUFIC, all rights reserved: only the months are used"
     },
     {
       "key": "eufic_national",
@@ -200,7 +188,7 @@
         "seasonality_europe"
       ],
       "access": "HTML",
-      "license_note": null
+      "license_note": "© EUFIC, all rights reserved: used only as a list of links"
     },
     {
       "key": "eufic_article",
@@ -211,7 +199,7 @@
         "sustainability"
       ],
       "access": "HTML",
-      "license_note": null
+      "license_note": "© EUFIC, all rights reserved: used only as a source of facts, rewritten"
     },
     {
       "key": "eppo",
@@ -222,7 +210,7 @@
         "botany"
       ],
       "access": "API v2 (token in .env)",
-      "license_note": null
+      "license_note": "EPPO Open Data Licence (accepted with the free account of data.eppo.int): only codes and names are used"
     },
     {
       "key": "wfo",
@@ -255,7 +243,7 @@
         "dop_igp"
       ],
       "access": "public API POST /eambrosia-public-api/api/gi-applications/filter (scripts/fetch_eambrosia.py)",
-      "license_note": null
+      "license_note": "© European Union; reuse allowed with the source cited (Commission Decision 2011/833/EU)"
     },
     {
       "key": "wikimedia",
@@ -267,17 +255,6 @@
       ],
       "access": "API",
       "license_note": "PD, CC0, CC BY, CC BY-SA only"
-    },
-    {
-      "key": "usda_ars_images",
-      "number": "19",
-      "name": "USDA ARS Image Gallery",
-      "url": "https://www.ars.usda.gov/oc/images/image-gallery/",
-      "topics": [
-        "images"
-      ],
-      "access": "HTML",
-      "license_note": "Public domain"
     },
     {
       "key": "inaturalist",
@@ -322,7 +299,7 @@
         "varieties"
       ],
       "access": "XML sitemaps of the Presidia and the Ark of Taste",
-      "license_note": null
+      "license_note": "All rights reserved: used only as a source of facts, rewritten"
     },
     {
       "key": "unsplash",
@@ -388,7 +365,7 @@
         "reference_portion"
       ],
       "access": "PDF (copy in data/raw/portions/)",
-      "license_note": null
+      "license_note": "© IEO: only the portion sizes are used"
     },
     {
       "key": "su_eatable_life",
@@ -410,7 +387,7 @@
         "traditional_products"
       ],
       "access": "xlsx table by region and category",
-      "license_note": null
+      "license_note": "Annex to a ministerial decree (official act); no licence declared on the page"
     },
     {
       "key": "agribalyse",
@@ -432,18 +409,18 @@
         "seasonality_europe"
       ],
       "access": "web page read with the browser",
-      "license_note": null
+      "license_note": "© Austrian Federal Ministry of Health: only the months are used"
     },
     {
       "key": "uc_davis_storing_guide",
       "number": "agg.",
       "name": "UC Davis / Kader - Storing Fresh Fruits and Vegetables for Better Taste (UC ANR Pub. 21590)",
-      "url": "https://homeorchard.ucanr.edu/files/115275.pdf",
+      "url": "https://ucanr.edu/sites/default/files/2011-07/115275.pdf",
       "topics": [
         "home_storage"
       ],
       "access": "PDF (copy in data/raw/ucdavis_storing/)",
-      "license_note": null
+      "license_note": "© Regents of the University of California: used only as a source of facts, rewritten"
     },
     {
       "key": "iss_istisan_09_47",
@@ -454,7 +431,7 @@
         "health_notes"
       ],
       "access": "PDF",
-      "license_note": null
+      "license_note": "CC BY 4.0 unless stated otherwise (ISS legal notes)"
     },
     {
       "key": "legge_752_1985",
@@ -476,7 +453,7 @@
         "seasonality"
       ],
       "access": "web page (copy in data/raw/national_calendars/)",
-      "license_note": null
+      "license_note": "© Provincia di Cuneo: used only as a source of facts"
     },
     {
       "key": "bur_emilia_romagna_amarene",
@@ -498,7 +475,7 @@
         "seasonality"
       ],
       "access": "PDF (copy in data/raw/seasonality_sources/)",
-      "license_note": null
+      "license_note": "No licence found on the site: used only as a source of facts"
     },
     {
       "key": "naturasi",
@@ -509,7 +486,7 @@
         "seasonality"
       ],
       "access": "web page read with the browser (extract in data/raw/seasonality_sources/)",
-      "license_note": null
+      "license_note": "No licence found on the site: used only as a source of facts"
     },
     {
       "key": "eea_biogeo",
@@ -531,7 +508,7 @@
         "nutrition"
       ],
       "access": "web page (FAO report)",
-      "license_note": null
+      "license_note": "© FAO: reuse allowed for non-commercial purposes with acknowledgement (FAO terms)"
     },
     {
       "key": "reg_1169_2011_energy",
@@ -553,7 +530,7 @@
         "nutrition"
       ],
       "access": "scientific article (DOI)",
-      "license_note": null
+      "license_note": "CC BY-NC 4.0 (journal licence): one measured value is cited"
     },
     {
       "key": "englyst_1994_nsp",
@@ -564,7 +541,7 @@
         "nutrition"
       ],
       "access": "scientific article (DOI)",
-      "license_note": null
+      "license_note": "Copyrighted journal article: one measured value is cited"
     },
     {
       "key": "usda_sr_legacy_doc",
@@ -629,8 +606,8 @@
       "topics": [
         "agricultural_calendar"
       ],
-      "access": "grafico PNG del calendario colturale UE, letto a mano sulla griglia mensile",
-      "license_note": "Dominio pubblico USA"
+      "access": "PNG chart of the EU crop calendar, read by hand on the monthly grid",
+      "license_note": "US public domain"
     },
     {
       "key": "usda_fas_gain",
@@ -640,8 +617,8 @@
       "topics": [
         "agricultural_calendar"
       ],
-      "access": "PDF del rapporto",
-      "license_note": "Dominio pubblico USA"
+      "access": "PDF of the report",
+      "license_note": "US public domain"
     },
     {
       "key": "fao_rice_conference",
@@ -651,8 +628,8 @@
       "topics": [
         "agricultural_calendar"
       ],
-      "access": "pagina web; usata solo come confronto (conflitto rice_harvest_italy)",
-      "license_note": null
+      "access": "web page; used only for comparison (conflict rice_harvest_italy)",
+      "license_note": "© FAO: reuse allowed for non-commercial purposes with acknowledgement (FAO terms)"
     },
     {
       "key": "eu_commission_fv_calendar",
@@ -662,8 +639,8 @@
       "topics": [
         "seasonality_europe"
       ],
-      "access": "pagina web letta dal browser; usata solo come controllo delle zone EUFIC",
-      "license_note": "Commissione europea, riuso consentito con citazione"
+      "access": "web page read with the browser; used only to check the EUFIC zones",
+      "license_note": "European Commission, reuse allowed with citation"
     },
     {
       "key": "istat_coltivazioni",
@@ -673,7 +650,7 @@
       "topics": [
         "production_italy"
       ],
-      "access": "API SDMX ISTAT, export CSV in data/raw/istat_coltivazioni",
+      "access": "ISTAT SDMX API, CSV export in data/raw/istat_coltivazioni",
       "license_note": "ISTAT, Creative Commons BY 4.0"
     },
     {
@@ -684,7 +661,7 @@
       "topics": [
         "agricultural_calendar"
       ],
-      "access": "database SQLite scaricato dall'utente in data/raw/efsa_bbch_zenodo; usate le osservazioni italiane C2D2",
+      "access": "SQLite database downloaded by the owner to data/raw/efsa_bbch_zenodo; the Italian C2D2 observations are used",
       "license_note": "C2D2: CC BY-SA 4.0"
     },
     {
@@ -695,7 +672,7 @@
       "topics": [
         "agricultural_calendar"
       ],
-      "access": "PDF scaricati dall'utente con EU Login in data/raw/eu_jrc_agri4cast/crop_calendars; usati solo come controllo",
+      "access": "PDFs downloaded by the owner with EU Login to data/raw/eu_jrc_agri4cast/crop_calendars; used only as a check",
       "license_note": "Copyright EC-JRC-IES"
     },
     {
@@ -706,19 +683,19 @@
       "topics": [
         "production_italy"
       ],
-      "access": "CSV scaricato dall'utente con EU Login in data/raw/eu_jrc_agri4cast/crop_stats_2025; usato solo come controllo",
-      "license_note": "Commissione europea, JRC"
+      "access": "CSV downloaded by the owner with EU Login to data/raw/eu_jrc_agri4cast/crop_stats_2025; used only as a check",
+      "license_note": "European Commission, JRC"
     },
     {
       "key": "verbraucherzentrale_saisonkalender",
       "number": "agg.",
       "name": "Verbraucherzentralen (Germania) - Saisonkalender Obst und Gemüse, 6a edizione novembre 2022 (consulenza IGZ e Università di Bonn)",
-      "url": "https://www.verbraucherzentrale.de/wissen/lebensmittel/gesund-ernaehren/saisonkalender-obst-und-gemuese-frisch-und-saisonal-einkaufen-17229",
+      "url": "https://www.verbraucherzentrale.de/wissen/lebensmittel/gesund-ernaehren/saisonkalender-obst-und-gemuese-frisch-und-regional-einkaufen-17229",
       "topics": [
         "seasonality_europe"
       ],
-      "access": "PDF vettoriale letto casella per casella (copia in data/raw/national_calendars/germany_vz)",
-      "license_note": "© Verbraucherzentrale NRW; usati solo i mesi"
+      "access": "vector PDF read cell by cell (copy in data/raw/national_calendars/germany_vz)",
+      "license_note": "© Verbraucherzentrale NRW; only the months are used"
     },
     {
       "key": "interfel_calendrier",
@@ -728,8 +705,41 @@
       "topics": [
         "seasonality_europe"
       ],
-      "access": "schede prodotto lette dal sito (copia in data/raw/national_calendars/france_interfel)",
-      "license_note": "© Interfel; usati solo i mesi"
+      "access": "product pages read from the site (copy in data/raw/national_calendars/france_interfel)",
+      "license_note": "© Interfel; only the months are used"
+    },
+    {
+      "key": "dm_cam_2020",
+      "number": "agg.",
+      "name": "Ministero dell'Ambiente - D.M. 10 marzo 2020 (CAM ristorazione collettiva), Allegato 1, calendario di stagionalità (G.U. n. 90 del 4 aprile 2020)",
+      "url": "https://www.mase.gov.it/sites/default/files/archivio/comunicati/allegato_1_cam_ristorazione.pdf",
+      "topics": [
+        "seasonality"
+      ],
+      "access": "official PDF, transcribed in scripts/config/cam_calendar_2020.json",
+      "license_note": "Official act (L. 633/1941, art. 5)"
+    },
+    {
+      "key": "mapa_calendario",
+      "number": "agg.",
+      "name": "MAPA (Spagna) - Calendario de siembra, recolección y comercialización, 2014-2016",
+      "url": "https://www.mapa.gob.es/es/estadistica/temas/estadisticas-agrarias/agricultura/calendarios-siembras-recoleccion",
+      "topics": [
+        "seasonality_europe"
+      ],
+      "access": "official xlsx files (copy in data/raw/national_calendars/spain_mapa)",
+      "license_note": "Reuse allowed with the source cited (MAPA legal notice, Law 37/2007)"
+    },
+    {
+      "key": "rivista_di_agraria",
+      "number": "agg.",
+      "name": "Rivista di Agraria (2007) - Il cardoncello",
+      "url": "https://www.rivistadiagraria.org/articoli/anno-2007/il-cardoncello/",
+      "topics": [
+        "seasonality"
+      ],
+      "access": "web page",
+      "license_note": "© Rivista di Agraria: used only as a source of facts"
     }
   ]
 }

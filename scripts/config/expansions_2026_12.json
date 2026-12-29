@@ -1,0 +1,1538 @@
+{
+ "_doc": "Expansions of the database review of 2026-12-29 (apply_expansions.py). harvest_evidence = second Italian harvest source, one record per designation or regional crop sheet: months and verbatim quote, checked by apply_expansions.py --check-quotes against data/raw/. calendar = new growing-calendar months (same format as pending_verification_curated.json; by_area = only the macro-area of the source). season = new or corrected Italian season (S = months; add = months of the ministerial calendar next to a single-source season). cam_entries = product -> words used in cam_calendar_2020.json.",
+ "harvest_evidence": {
+  "asparago_asparagus": [
+   {
+    "source": "dop_igp_specifications",
+    "designation": "Asparago Bianco di Bassano DOP",
+    "macro_area": "nord",
+    "region": "Veneto",
+    "months": [
+     3,
+     4,
+     5,
+     6
+    ],
+    "quote": "Il periodo di raccolta deve essere compreso tra il 1 marzo ed il 15 giugno.",
+    "document": "Official Journal C 321, 29.12.2006",
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/details/EUGI00000013707"
+   },
+   {
+    "source": "dop_igp_specifications",
+    "designation": "Asparago bianco di Cimadolmo IGP",
+    "macro_area": "nord",
+    "region": "Veneto",
+    "months": [
+     3,
+     4,
+     5
+    ],
+    "quote": "I primi turioni si raccolgono in marzo [...] Il periodo di raccolta non deve in ogni caso protrarsi oltre il 30 maggio.",
+    "document": "IT_0005_0135_SPE_IT_O.pdf",
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/details/EUGI00000013584"
+   },
+   {
+    "source": "dop_igp_specifications",
+    "designation": "Asparago di Badoere IGP",
+    "macro_area": "nord",
+    "region": "Veneto",
+    "months": [
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "quote": "La raccolta dell’«Asparago di Badoere» dovrà avvenire — conclusa la fase di rafforzamento — tra l’1 febbraio e il 30 giugno di ogni anno.",
+    "document": "Official Journal C 102, 24.03.2021",
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/details/EUGI00000013804"
+   },
+   {
+    "source": "regione_sicilia_dpi",
+    "designation": "Asparago",
+    "macro_area": "sud_isole",
+    "region": "Sicilia",
+    "months": [
+     4,
+     5
+    ],
+    "quote": "di solito nel periodo primaverile da aprile a maggio",
+    "document": "Tecniche agronomiche, Rev. 3 (2024), p. 281",
+    "url": "https://svilupporurale.regione.sicilia.it/storage/2024/12/Rev.3-Tecniche_agronomiche-OSS-GTA-con-Sommario.pdf#page=281"
+   }
+  ],
+  "carciofo_artichoke": [
+   {
+    "source": "dop_igp_specifications",
+    "designation": "Carciofo Romanesco del Lazio IGP",
+    "macro_area": "centro",
+    "region": "Lazio",
+    "months": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "quote": "La raccolta inizia in gennaio e può protrarsi fino a maggio, secondo le condizioni climatiche.",
+    "document": "Official Journal C 51, 26.02.2002",
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/details/EUGI00000013498"
+   },
+   {
+    "source": "dop_igp_specifications",
+    "designation": "Carciofo di Paestum IGP",
+    "macro_area": "sud_isole",
+    "region": "Campania",
+    "months": [
+     2,
+     3,
+     4,
+     5
+    ],
+    "quote": "La raccolta va effettuata nel periodo compreso tra il 1o febbraio ed il 20 maggio.",
+    "document": "Official Journal C 153, 01.07.2003",
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/details/EUGI00000013533"
+   },
+   {
+    "source": "regione_sicilia_dpi",
+    "designation": "Carciofo",
+    "macro_area": "sud_isole",
+    "region": "Sicilia",
+    "months": [
+     11,
+     12,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "quote": "Il periodo per la raccolta va da novembre a maggio",
+    "document": "Tecniche agronomiche, Rev. 3 (2024), p. 291",
+    "url": "https://svilupporurale.regione.sicilia.it/storage/2024/12/Rev.3-Tecniche_agronomiche-OSS-GTA-con-Sommario.pdf#page=291"
+   }
+  ],
+  "carota_carrot": [
+   {
+    "source": "dop_igp_specifications",
+    "designation": "Carota Novella di Ispica IGP",
+    "macro_area": "sud_isole",
+    "region": "Sicilia",
+    "months": [
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "quote": "La raccolta, effettuata giornalmente, sarà eseguita a partire dal 1o febbraio e fino al 15 di giugno.",
+    "document": "Official Journal C 107, 23.3.2023",
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/details/EUGI00000013829"
+   },
+   {
+    "source": "dop_igp_specifications",
+    "designation": "Carota dell'Altopiano del Fucino IGP",
+    "macro_area": "centro",
+    "region": "Abruzzo",
+    "months": [
+     7,
+     8,
+     9,
+     10
+    ],
+    "quote": "inizia dal mese di luglio, eccezionalmente, secondo le condizioni climatiche, essa è possibile già dal mese di giugno, e si protrae periodicamente fino a settembre-ottobre",
+    "document": "IT_0005_0270_SPE_IT_O.pdf",
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/details/EUGI00000013615"
+   }
+  ],
+  "castagna_chestnut": [
+   {
+    "source": "dop_igp_specifications",
+    "designation": "Castagna Cuneo IGP",
+    "macro_area": "nord",
+    "region": "Piemonte",
+    "months": [
+     9,
+     10,
+     11
+    ],
+    "quote": "Il periodo di raccolta ha inizio ai primi di settembre per concludersi in novembre.",
+    "document": "Official Journal C 321, 29.12.2006",
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/details/EUGI00000013709"
+   },
+   {
+    "source": "dop_igp_specifications",
+    "designation": "Castagna del Monte Amiata IGP",
+    "macro_area": "centro",
+    "region": "Toscana",
+    "months": [
+     9,
+     10,
+     11
+    ],
+    "quote": "La raccolta del frutto deve avvenire tra il 15 (quindici) settembre e il 15 (quindici) novembre di ogni anno.",
+    "document": "IT_0005_0084_SUM_IT_O.pdf",
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/details/EUGI00000013298"
+   },
+   {
+    "source": "dop_igp_specifications",
+    "designation": "Castagna di Vallerano DOP",
+    "macro_area": "centro",
+    "region": "Lazio",
+    "months": [
+     9,
+     10,
+     11
+    ],
+    "quote": "tra il 20 settembre e il 10 novembre di ogni anno",
+    "document": "Official Journal C 190, 29.07.2008",
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/details/EUGI00000013758"
+   },
+   {
+    "source": "regione_sicilia_dpi",
+    "designation": "Castagno da frutto",
+    "macro_area": "sud_isole",
+    "region": "Sicilia",
+    "months": [
+     8,
+     9,
+     10
+    ],
+    "quote": "comincia dalla fine agosto con gli ibridi euro-giapponesi e prosegue con le varietà di marrone locale fino alla seconda decade di ottobre",
+    "document": "Tecniche agronomiche, Rev. 3 (2024), p. 186",
+    "url": "https://svilupporurale.regione.sicilia.it/storage/2024/12/Rev.3-Tecniche_agronomiche-OSS-GTA-con-Sommario.pdf#page=186"
+   }
+  ],
+  "cipolla_estiva_summer_onion": [
+   {
+    "source": "dop_igp_specifications",
+    "designation": "Cipolla bianca di Margherita IGP",
+    "macro_area": "sud_isole",
+    "region": "Puglia",
+    "months": [
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "quote": "epoca di raccolta a partire da metà marzo [...] epoca di raccolta maggio [...] epoca di raccolta giugno-metà luglio",
+    "document": "Official Journal C 189, 06.06.2015",
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/details/EUGI00000014564"
+   }
+  ],
+  "fico_d_india_prickly_pear": [
+   {
+    "source": "dop_igp_specifications",
+    "designation": "Ficodindia dell'Etna DOP",
+    "macro_area": "sud_isole",
+    "region": "Sicilia",
+    "months": [
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "quote": "si svolgono dalla seconda decade di agosto per i frutti di prima fioritura (\"Agostani\"), da settembre a dicembre per i frutti di seconda fioritura",
+    "document": "Official Journal C 275, 12.11.2002",
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/details/EUGI00000013548"
+   },
+   {
+    "source": "dop_igp_specifications",
+    "designation": "Ficodindia di San Cono DOP",
+    "macro_area": "sud_isole",
+    "region": "Sicilia",
+    "months": [
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "quote": "si svolgono dal 20 agosto al 30 settembre per i frutti di prima fioritura (agostani) e dal 10 settembre al 31 dicembre per i frutti di seconda fioritura",
+    "document": "Official Journal C 150, 26.05.2012",
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/details/EUGI00000013965"
+   },
+   {
+    "source": "regione_sicilia_dpi",
+    "designation": "Ficodindia",
+    "macro_area": "sud_isole",
+    "region": "Sicilia",
+    "months": [
+     8,
+     9,
+     10,
+     11
+    ],
+    "quote": "La raccolta viene eseguita dalla seconda decade di agosto per i frutti di prima fioritura “Agostani” e da fine settembre a novembre per i frutti di seconda fioritura “Bastardoni”.",
+    "document": "Tecniche agronomiche, Rev. 3 (2024), p. 138",
+    "url": "https://svilupporurale.regione.sicilia.it/storage/2024/12/Rev.3-Tecniche_agronomiche-OSS-GTA-con-Sommario.pdf#page=138"
+   }
+  ],
+  "finocchio_fennel": [
+   {
+    "source": "dop_igp_specifications",
+    "designation": "Finocchio di Isola Capo Rizzuto IGP",
+    "macro_area": "sud_isole",
+    "region": "Calabria",
+    "months": [
+     10,
+     11,
+     12,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "quote": "epoca di raccolta: dalla seconda decade di ottobre a metà marzo [...] epoca di raccolta: da inizio marzo a metà giugno",
+    "document": "Official Journal C, C/2025/4677, 22.8.2025",
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/details/EUGI00000017967"
+   }
+  ],
+  "fragola_strawberry": [
+   {
+    "source": "dop_igp_specifications",
+    "designation": "Fragola della Basilicata IGP",
+    "macro_area": "sud_isole",
+    "region": "Basilicata",
+    "months": [
+     11,
+     12,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "quote": "distinta per una produzione a partire da novembre fino a tutto giugno",
+    "document": "Official Journal C, C/2025/3671, 7.7.2025",
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/details/EUGI00000020451"
+   }
+  ],
+  "fungo_porcino_porcini_mushroom": [
+   {
+    "source": "dop_igp_specifications",
+    "designation": "Fungo di Borgotaro IGP",
+    "macro_area": "nord",
+    "region": "Emilia-Romagna",
+    "months": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    "quote": "nel periodo segnalato dal 1 o aprile al 30 novembre",
+    "document": "Official Journal C 122, 25.04.2014",
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/details/EUGI00000013128"
+   }
+  ],
+  "kiwi_kiwifruit": [
+   {
+    "source": "dop_igp_specifications",
+    "designation": "Kiwi Latina IGP",
+    "macro_area": "centro",
+    "region": "Lazio",
+    "months": [
+     10,
+     11
+    ],
+    "quote": "La raccolta del frutto, senza il peduncolo, avviene tra la fine di ottobre e l'inizio di novembre.",
+    "document": "Official Journal C 71, 24.02.2018",
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/details/EUGI00000013457"
+   },
+   {
+    "source": "regione_sicilia_dpi",
+    "designation": "Actinidia",
+    "macro_area": "sud_isole",
+    "region": "Sicilia",
+    "months": [
+     9,
+     10
+    ],
+    "quote": "(settembre-ottobre)",
+    "document": "Tecniche agronomiche, Rev. 3 (2024), p. 117",
+    "url": "https://svilupporurale.regione.sicilia.it/storage/2024/12/Rev.3-Tecniche_agronomiche-OSS-GTA-con-Sommario.pdf#page=117"
+   }
+  ],
+  "lenticchia_lentil": [
+   {
+    "source": "dop_igp_specifications",
+    "designation": "Lenticchia di Castelluccio di Norcia IGP",
+    "macro_area": "centro",
+    "region": "Umbria",
+    "months": [
+     8
+    ],
+    "quote": "lo sfalcio e la trebbiatura avvengono in agosto",
+    "document": "IT_0017_1557_SUM_IT_O.pdf",
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/details/EUGI00000013336"
+   }
+  ],
+  "limone_lemon": [
+   {
+    "source": "dop_igp_specifications",
+    "designation": "Limone Costa d'Amalfi IGP",
+    "macro_area": "sud_isole",
+    "region": "Campania",
+    "months": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "quote": "Febbraio al 31 Ottobre, in funzione del conseguimento delle caratteristiche qualitative",
+    "document": "IT_0005_0116_SPE_IT_O.pdf",
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/details/EUGI00000013569"
+   },
+   {
+    "source": "dop_igp_specifications",
+    "designation": "Limone Interdonato Messina IGP",
+    "macro_area": "sud_isole",
+    "region": "Sicilia",
+    "months": [
+     9,
+     10,
+     11,
+     12,
+     1,
+     2,
+     3,
+     4
+    ],
+    "quote": "avviene dal 1 o settembre al 15 aprile",
+    "document": "Official Journal C 74, 28.03.2009",
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/details/EUGI00000013637"
+   },
+   {
+    "source": "dop_igp_specifications",
+    "designation": "Limone di Siracusa IGP",
+    "macro_area": "sud_isole",
+    "region": "Sicilia",
+    "months": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "quote": "sono i frutti raccolti a partire dal 1 o ottobre fino al 14 aprile [...] sono i frutti raccolti dal 15 aprile al 30 giugno [...] sono i frutti raccolti dall’1 luglio al 30 settembre",
+    "document": "Official Journal C 135, 26.05.2010",
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/details/EUGI00000013834"
+   }
+  ],
+  "clementine_clementine": [
+   {
+    "source": "regione_sicilia_dpi",
+    "designation": "Clementino",
+    "macro_area": "sud_isole",
+    "region": "Sicilia",
+    "months": [
+     10,
+     11,
+     12,
+     1,
+     2
+    ],
+    "quote": "Il periodo di raccolta va da fine ottobre a fine febbraio",
+    "document": "Tecniche agronomiche, Rev. 3 (2024), p. 77",
+    "url": "https://svilupporurale.regione.sicilia.it/storage/2024/12/Rev.3-Tecniche_agronomiche-OSS-GTA-con-Sommario.pdf#page=77"
+   }
+  ],
+  "cedro_citron": [
+   {
+    "source": "regione_sicilia_dpi",
+    "designation": "Cedro",
+    "macro_area": "sud_isole",
+    "region": "Sicilia",
+    "months": [
+     10,
+     11,
+     12,
+     1,
+     2
+    ],
+    "quote": "Il periodo di raccolta va da fine ottobre a fine febbraio",
+    "document": "Tecniche agronomiche, Rev. 3 (2024), p. 73",
+    "url": "https://svilupporurale.regione.sicilia.it/storage/2024/12/Rev.3-Tecniche_agronomiche-OSS-GTA-con-Sommario.pdf#page=73"
+   }
+  ],
+  "pompelmo_grapefruit": [
+   {
+    "source": "regione_sicilia_dpi",
+    "designation": "Pompelmo",
+    "macro_area": "sud_isole",
+    "region": "Sicilia",
+    "months": [
+     11,
+     12,
+     1,
+     2
+    ],
+    "quote": "Il periodo di raccolta va da fine novembre a fine febbraio",
+    "document": "Tecniche agronomiche, Rev. 3 (2024), p. 91",
+    "url": "https://svilupporurale.regione.sicilia.it/storage/2024/12/Rev.3-Tecniche_agronomiche-OSS-GTA-con-Sommario.pdf#page=91"
+   }
+  ],
+  "arancia_orange": [
+   {
+    "source": "dop_igp_specifications",
+    "designation": "Arancia Rossa di Sicilia IGP",
+    "macro_area": "sud_isole",
+    "region": "Sicilia",
+    "months": [
+     12,
+     1,
+     2,
+     3,
+     4
+    ],
+    "quote": "Raggiunge la maturazione dalla metà di dicembre nelle aree di coltivazione più precoci sino ad aprile per quelle più tardive.",
+    "document": "IT_0017_0317_SPE_IT_O.pdf",
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/details/EUGI00000013138"
+   },
+   {
+    "source": "dop_igp_specifications",
+    "designation": "Arancia del Gargano IGP",
+    "macro_area": "sud_isole",
+    "region": "Puglia",
+    "months": [
+     12,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "quote": "dal 15 aprile a fine agosto per il «Biondo comune del Gargano» ; dal 1 o dicembre al 30 aprile per la «Duretta del Gargano»",
+    "document": "Official Journal C 258, 26.10.2006",
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/details/EUGI00000013458"
+   }
+  ],
+  "mela_apple": [
+   {
+    "source": "dop_igp_specifications",
+    "designation": "Mela Val di Non DOP",
+    "macro_area": "nord",
+    "region": "Trentino-Alto Adige",
+    "months": [
+     8,
+     9,
+     10,
+     11
+    ],
+    "quote": "deve effettuarsi nei mesi di agosto, settembre, ottobre e prima quindicina di novembre",
+    "document": "Official Journal C 30, 8.2.2003",
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/details/EUGI00000013508"
+   }
+  ],
+  "mandorla_almond": [
+   {
+    "source": "regione_sicilia_dpi",
+    "designation": "Mandorlo",
+    "macro_area": "sud_isole",
+    "region": "Sicilia",
+    "months": [
+     8
+    ],
+    "quote": "Si effettua quando il mallo esterno si apre, generalmente a fine agosto.",
+    "document": "Tecniche agronomiche, Rev. 3 (2024), p. 192",
+    "url": "https://svilupporurale.regione.sicilia.it/storage/2024/12/Rev.3-Tecniche_agronomiche-OSS-GTA-con-Sommario.pdf#page=192"
+   }
+  ],
+  "nocciola_hazelnut": [
+   {
+    "source": "regione_sicilia_dpi",
+    "designation": "Nocciolo",
+    "macro_area": "sud_isole",
+    "region": "Sicilia",
+    "months": [
+     8,
+     9
+    ],
+    "quote": "cadono sul terreno a partire dalla seconda metà di agosto. La caduta procede scalarmente e si conclude in 20-30 giorni.",
+    "document": "Tecniche agronomiche, Rev. 3 (2024), p. 202",
+    "url": "https://svilupporurale.regione.sicilia.it/storage/2024/12/Rev.3-Tecniche_agronomiche-OSS-GTA-con-Sommario.pdf#page=202"
+   }
+  ],
+  "pistacchio_pistachio": [
+   {
+    "source": "dop_igp_specifications",
+    "designation": "Pistacchio Verde di Bronte DOP",
+    "macro_area": "sud_isole",
+    "region": "Sicilia",
+    "months": [
+     8,
+     9,
+     10
+    ],
+    "quote": "si svolgono dalla seconda decade di agosto alla prima decade di ottobre",
+    "document": "Official Journal C 130, 09.06.2009",
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/details/EUGI00000013654"
+   },
+   {
+    "source": "regione_sicilia_dpi",
+    "designation": "Pistacchio",
+    "macro_area": "sud_isole",
+    "region": "Sicilia",
+    "months": [
+     8,
+     9,
+     10
+    ],
+    "quote": "La maturazione è scalare e comincia dalla fine agosto fino alla prima decade di ottobre.",
+    "document": "Tecniche agronomiche, Rev. 3 (2024), p. 207",
+    "url": "https://svilupporurale.regione.sicilia.it/storage/2024/12/Rev.3-Tecniche_agronomiche-OSS-GTA-con-Sommario.pdf#page=207"
+   }
+  ],
+  "oliva_olive": [
+   {
+    "source": "dop_igp_specifications",
+    "designation": "Oliva Ascolana del Piceno DOP",
+    "macro_area": "centro",
+    "region": "Marche",
+    "months": [
+     9,
+     10
+    ],
+    "quote": "la raccolta va effettuata tra il 10 Settembre ed il 20 Ottobre",
+    "document": "IT_0005_0331_SPE_IT_O.pdf",
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/details/EUGI00000013702"
+   }
+  ],
+  "patata_potato": [
+   {
+    "source": "dop_igp_specifications",
+    "designation": "Patata della Sila IGP",
+    "macro_area": "sud_isole",
+    "region": "Calabria",
+    "months": [
+     8,
+     9,
+     10,
+     11
+    ],
+    "quote": "La raccolta avviene dal 20 agosto fino al 30 di novembre",
+    "document": "Official Journal C, C/2024/4538, 18.7.2024",
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/details/EUGI00000013924"
+   }
+  ],
+  "pesca_peach": [
+   {
+    "source": "dop_igp_specifications",
+    "designation": "Pesca di Delia IGP",
+    "macro_area": "sud_isole",
+    "region": "Sicilia",
+    "months": [
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "quote": "va dal 10 giugno al 15 luglio per le varietà precoci, dal 16 luglio al 20 agosto per le varietà di media epoca e dal 21 agosto al 10 ottobre per le varietà tardive",
+    "document": "Official Journal C 18, 18.01.2021",
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/details/EUGI00000016868"
+   },
+   {
+    "source": "dop_igp_specifications",
+    "designation": "Pesca di Leonforte IGP",
+    "macro_area": "sud_isole",
+    "region": "Sicilia",
+    "months": [
+     8,
+     9,
+     10,
+     11
+    ],
+    "quote": "La raccolta avviene a partire dalla prima decade di agosto fino alla prima decade di novembre.",
+    "document": "Official Journal C/2024/900, 18.01.2024",
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/details/EUGI00000013905"
+   },
+   {
+    "source": "dop_igp_specifications",
+    "designation": "Pescabivona IGP",
+    "macro_area": "sud_isole",
+    "region": "Sicilia",
+    "months": [
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "quote": "parte dalla prima metà di giugno spingendosi fino alla fine di ottobre",
+    "document": "Official Journal C 103, 08.04.2014",
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/details/EUGI00000014360"
+   },
+   {
+    "source": "regione_sicilia_dpi",
+    "designation": "Pesco",
+    "macro_area": "sud_isole",
+    "region": "Sicilia",
+    "months": [
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "quote": "dalla prima decade di maggio alla terza decade di ottobre",
+    "document": "Tecniche agronomiche, Rev. 3 (2024), p. 175",
+    "url": "https://svilupporurale.regione.sicilia.it/storage/2024/12/Rev.3-Tecniche_agronomiche-OSS-GTA-con-Sommario.pdf#page=175"
+   }
+  ],
+  "pomodoro_tomato": [
+   {
+    "source": "dop_igp_specifications",
+    "designation": "Pomodoro San Marzano dell'Agro Sarnese-Nocerino DOP",
+    "macro_area": "sud_isole",
+    "region": "Campania",
+    "months": [
+     7,
+     8,
+     9
+    ],
+    "quote": "La raccolta dei frutti è compresa tra il 30 luglio ed il 30 settembre",
+    "document": "Official Journal C 73, 23.03.2010",
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/details/EUGI00000013401"
+   }
+  ],
+  "radicchio_radicchio": [
+   {
+    "source": "dop_igp_specifications",
+    "designation": "Radicchio di Chioggia IGP",
+    "macro_area": "nord",
+    "region": "Veneto",
+    "months": [
+     9,
+     10,
+     11,
+     12,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "quote": "Le operazioni di raccolta si effettuano dal 1 o aprile al 15 luglio [...] Il prodotto che viene raccolto da settembre a marzo",
+    "document": "Official Journal C 41, 15.02.2008",
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/details/EUGI00000013742"
+   }
+  ],
+  "uva_table_grape": [
+   {
+    "source": "dop_igp_specifications",
+    "designation": "Uva da tavola di Canicattì IGP",
+    "macro_area": "sud_isole",
+    "region": "Sicilia",
+    "months": [
+     8,
+     9,
+     10,
+     11,
+     12,
+     1
+    ],
+    "quote": "La raccolta si effettua dalla terza decade di agosto alla seconda decade di gennaio dell'anno successivo.",
+    "document": "IT_0017_1537_SPE_IT_O.pdf",
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/details/EUGI00000013321"
+   },
+   {
+    "source": "dop_igp_specifications",
+    "designation": "Uva da tavola di Mazzarrone IGP",
+    "macro_area": "sud_isole",
+    "region": "Sicilia",
+    "months": [
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "quote": "anticipare la maturazione a giugno che posticipare la raccolta fino alla fine di dicembre",
+    "document": "Official Journal C 186, 06.08.2002",
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/details/EUGI00000013486"
+   },
+   {
+    "source": "regione_sicilia_dpi",
+    "designation": "Vite da tavola",
+    "macro_area": "sud_isole",
+    "region": "Sicilia",
+    "months": [
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "quote": "epoca di maturazione (maggio-dicembre)",
+    "document": "Tecniche agronomiche, Rev. 3 (2024), p. 101",
+    "url": "https://svilupporurale.regione.sicilia.it/storage/2024/12/Rev.3-Tecniche_agronomiche-OSS-GTA-con-Sommario.pdf#page=101"
+   }
+  ],
+  "melone_melon": [
+   {
+    "source": "regione_sicilia_dpi",
+    "designation": "Melone (cantalupo)",
+    "macro_area": "sud_isole",
+    "region": "Sicilia",
+    "months": [
+     4,
+     5,
+     6,
+     7
+    ],
+    "quote": "Il periodo per la raccolta va da aprile a luglio",
+    "document": "Tecniche agronomiche, Rev. 3 (2024), p. 359",
+    "url": "https://svilupporurale.regione.sicilia.it/storage/2024/12/Rev.3-Tecniche_agronomiche-OSS-GTA-con-Sommario.pdf#page=359"
+   }
+  ],
+  "aglio_garlic": [
+   {
+    "source": "regione_sicilia_dpi",
+    "designation": "Aglio",
+    "macro_area": "sud_isole",
+    "region": "Sicilia",
+    "months": [
+     5,
+     6
+    ],
+    "quote": "Il periodo per la raccolta va da fine maggio a giugno",
+    "document": "Tecniche agronomiche, Rev. 3 (2024), p. 270",
+    "url": "https://svilupporurale.regione.sicilia.it/storage/2024/12/Rev.3-Tecniche_agronomiche-OSS-GTA-con-Sommario.pdf#page=270"
+   }
+  ],
+  "avena_oat": [
+   {
+    "source": "regione_sicilia_dpi",
+    "designation": "Avena",
+    "macro_area": "sud_isole",
+    "region": "Sicilia",
+    "months": [
+     6,
+     7
+    ],
+    "quote": "si effettuano mediamente nel periodo giugno-luglio",
+    "document": "Tecniche agronomiche, Rev. 3 (2024), p. 211",
+    "url": "https://svilupporurale.regione.sicilia.it/storage/2024/12/Rev.3-Tecniche_agronomiche-OSS-GTA-con-Sommario.pdf#page=211"
+   }
+  ],
+  "grano_duro_durum_wheat": [
+   {
+    "source": "regione_sicilia_dpi",
+    "designation": "Frumento duro",
+    "macro_area": "sud_isole",
+    "region": "Sicilia",
+    "months": [
+     6,
+     7
+    ],
+    "quote": "si effettuano mediamente nel periodo giugno-luglio",
+    "document": "Tecniche agronomiche, Rev. 3 (2024), p. 230",
+    "url": "https://svilupporurale.regione.sicilia.it/storage/2024/12/Rev.3-Tecniche_agronomiche-OSS-GTA-con-Sommario.pdf#page=230"
+   }
+  ],
+  "orzo_barley": [
+   {
+    "source": "regione_sicilia_dpi",
+    "designation": "Orzo",
+    "macro_area": "sud_isole",
+    "region": "Sicilia",
+    "months": [
+     6,
+     7
+    ],
+    "quote": "si effettuano mediamente nel periodo giugno-luglio",
+    "document": "Tecniche agronomiche, Rev. 3 (2024), p. 252",
+    "url": "https://svilupporurale.regione.sicilia.it/storage/2024/12/Rev.3-Tecniche_agronomiche-OSS-GTA-con-Sommario.pdf#page=252"
+   }
+  ]
+ },
+ "calendar": {
+  "navone_swede": {
+   "by_area": {
+    "nord": {
+     "harvest": [
+      10,
+      11
+     ]
+    }
+   },
+   "refs": [
+    [
+     "slow_food",
+     "https://www.fondazioneslowfood.com/it/arca-del-gusto-slow-food/cavolo-navone-di-calizzano/",
+     "Il cavolo navone viene raccolto in autunno e poi [...] vengono sotterrate (Cavolo navone di Calizzano, Arca del Gusto)."
+    ]
+   ]
+  },
+  "lampascioni_tassel_hyacinth": {
+   "by_area": {
+    "sud_isole": {
+     "harvest": [
+      1,
+      2,
+      3
+     ]
+    }
+   },
+   "refs": [
+    [
+     "biblioteca_bertoliana",
+     "https://www.bibliotecabertoliana.it/file/4959-lampascione.pdf",
+     "I bulbi vanno estratti da gennaio a marzo."
+    ]
+   ]
+  },
+  "cicerchia_grass_pea": {
+   "by_area": {
+    "centro": {
+     "harvest": [
+      7
+     ]
+    }
+   },
+   "refs": [
+    [
+     "slow_food",
+     "https://www.fondazioneslowfood.com/it/presidi-slow-food/cicerchia-di-serra-de-conti/",
+     "La raccolta avviene a fine luglio ma si trova essiccata tutto l'anno (Presidio Slow Food Cicerchia di Serra de' Conti)."
+    ]
+   ]
+  },
+  "amarena_sour_cherry": {
+   "by_area": {
+    "nord": {
+     "harvest": [
+      5,
+      6,
+      7
+     ]
+    }
+   },
+   "refs": [
+    [
+     "bur_emilia_romagna_amarene",
+     "https://bur.regione.emilia-romagna.it/area-bollettini/bollettini-pubblicati/2012/marzo-periodico-parte-seconda-1a-quindicina/richiesta-di-modifica-del-disciplinare-della-denominazione-amarene-brusche-di-modena/allegato.pdf",
+     "La raccolta viene effettuata nel periodo compreso dal 20 maggio al 31 luglio (disciplinare IGP Amarene Brusche di Modena)."
+    ]
+   ]
+  },
+  "chinotto_chinotto": {
+   "by_area": {
+    "nord": {
+     "harvest": [
+      9,
+      10,
+      11
+     ]
+    }
+   },
+   "refs": [
+    [
+     "slow_food",
+     "https://www.fondazioneslowfood.com/it/presidi-slow-food/chinotto-di-savona/",
+     "I chinotti si raccolgono da metà settembre fino alla fine di novembre (Presidio Slow Food Chinotto di Savona)."
+    ]
+   ]
+  },
+  "carruba_carob": {
+   "by_area": {
+    "sud_isole": {
+     "harvest": [
+      8,
+      9
+     ]
+    }
+   },
+   "refs": [
+    [
+     "slow_food",
+     "https://www.fondazioneslowfood.com/it/arca-del-gusto-slow-food/carrubo-di-ragusa/",
+     "La raccolta avviene tra fine agosto e primi di settembre (Carrubo di Ragusa, Arca del Gusto)."
+    ]
+   ]
+  },
+  "asparago_selvatico_wild_asparagus": {
+   "national": {
+    "harvest": [
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   "refs": [
+    [
+     "ortodacoltivare",
+     "https://www.ortodacoltivare.it/erbe/asparago-selvatico/",
+     "I turioni di asparago selvatico spuntano in primavera, possiamo cominciare a trovarli a marzo, in zone a clima mite, ad aprile nella maggior parte delle zone Italiane. La raccolta dura fino a giugno compreso."
+    ]
+   ]
+  },
+  "cedro_citron": {
+   "by_area": {
+    "sud_isole": {
+     "harvest": [
+      10,
+      11,
+      12,
+      1,
+      2
+     ],
+     "transplant": [
+      4,
+      5,
+      6,
+      9,
+      10
+     ]
+    }
+   },
+   "agronomic": {
+    "rows": 500,
+    "plants": 400,
+    "sun": 3
+   },
+   "refs": [
+    [
+     "ortodacoltivare",
+     "https://www.ortodacoltivare.it/frutti/cedro/",
+     "Distanza di trapianto 500x400 cm; Esposizione solare 3/5; Trapianto in orto da Aprile a Giugno da Settembre a Ottobre; Raccolta da Dicembre a Marzo."
+    ],
+    [
+     "slow_food",
+     "https://www.fondazioneslowfood.com/it/arca-del-gusto-slow-food/cedro-liscio-di-diamante/",
+     "Fiorisce tutto l'anno e la raccolta avviene da ottobre a dicembre (Cedro liscio di Diamante, Arca del Gusto)."
+    ]
+   ]
+  },
+  "pompelmo_grapefruit": {
+   "by_area": {
+    "sud_isole": {
+     "harvest": [
+      11,
+      12,
+      1,
+      2
+     ],
+     "transplant": [
+      4,
+      5,
+      6
+     ]
+    }
+   },
+   "agronomic": {
+    "rows": 500,
+    "plants": 500,
+    "sun": 5
+   },
+   "refs": [
+    [
+     "ortodacoltivare",
+     "https://www.ortodacoltivare.it/frutti/pompelmo/",
+     "Distanza di trapianto 500x500 cm; Esposizione solare 5/5; Trapianto in orto da Aprile a Giugno; Raccolta da Gennaio a Marzo."
+    ]
+   ]
+  },
+  "nespola_loquat": {
+   "national": {
+    "harvest": [
+     5,
+     6
+    ],
+    "transplant": [
+     9,
+     10,
+     11,
+     12
+    ]
+   },
+   "agronomic": {
+    "rows": 600,
+    "plants": 600,
+    "sun": 4
+   },
+   "refs": [
+    [
+     "ortodacoltivare",
+     "https://www.ortodacoltivare.it/frutti/nespolo-giapponese/",
+     "Distanza di trapianto 600x600 cm; Esposizione solare 4/5; Trapianto in orto da Settembre a Dicembre; Raccolta da Maggio a Giugno."
+    ]
+   ]
+  },
+  "indivia_belga_belgian_endive": {
+   "national": {
+    "direct": [
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "harvest": [
+     9,
+     10
+    ]
+   },
+   "agronomic": {
+    "rows": 20,
+    "plants": 15,
+    "sun": 2
+   },
+   "note": [
+    "Dopo la raccolta le radici si forzano al buio per circa un mese per ottenere i germogli bianchi.",
+    "After harvest the roots are forced in the dark for about a month to obtain the white heads."
+   ],
+   "refs": [
+    [
+     "ortodacoltivare",
+     "https://www.ortodacoltivare.it/ortaggi/insalata-belga/",
+     "Distanza di trapianto 20x15 cm; Esposizione solare 2/5; Semina in orto da Marzo a Luglio; Raccolta da Settembre a Ottobre."
+    ]
+   ]
+  },
+  "fico_d_india_prickly_pear": {
+   "by_area": {
+    "sud_isole": {
+     "harvest": [
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    }
+   },
+   "refs": []
+  },
+  "avena_oat": {
+   "by_area": {
+    "sud_isole": {
+     "harvest": [
+      6,
+      7
+     ]
+    }
+   },
+   "refs": []
+  }
+ },
+ "season": {
+  "scarola_escarole": {
+   "S": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "source": "dm_cam_2020",
+   "url": "https://www.mase.gov.it/sites/default/files/archivio/comunicati/allegato_1_cam_ristorazione.pdf",
+   "quote": "scarola (tutti i mesi)"
+  },
+  "indivia_riccia_curly_endive": {
+   "S": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "source": "dm_cam_2020",
+   "url": "https://www.mase.gov.it/sites/default/files/archivio/comunicati/allegato_1_cam_ristorazione.pdf",
+   "quote": "indivia (tutti i mesi)",
+   "rule": [
+    "il calendario scrive solo «indivia», senza distinguere la riccia",
+    "the calendar only says \"indivia\" (endive), without naming the curly type"
+   ]
+  },
+  "uva_spina_gooseberry": {
+   "S": [
+    7,
+    8,
+    9
+   ],
+   "source": "dm_cam_2020",
+   "url": "https://www.mase.gov.it/sites/default/files/archivio/comunicati/allegato_1_cam_ristorazione.pdf",
+   "quote": "uva spina (luglio, agosto, settembre)"
+  },
+  "indivia_belga_belgian_endive": {
+   "S": [
+    10,
+    11
+   ],
+   "source": "ortodacoltivare",
+   "url": "https://www.ortodacoltivare.it/ortaggi/insalata-belga/",
+   "quote": "A fine settembre o comunque con l’arrivo del primo freddo invernale le piante di insalata belga vanno tagliate",
+   "rule": [
+    "raccolta nell'orto a settembre-ottobre, poi circa un mese di forzatura: germogli pronti a ottobre-novembre",
+    "garden harvest in September-October, then about a month of forcing: heads ready in October-November"
+   ]
+  },
+  "cardoncello_king_oyster_mushroom": {
+   "S": [
+    10,
+    11,
+    12
+   ],
+   "areas": [
+    "sud_isole"
+   ],
+   "source": "rivista_di_agraria",
+   "url": "https://www.rivistadiagraria.org/articoli/anno-2007/il-cardoncello/",
+   "quote": "Da ottobre fino a dicembre normalmente",
+   "rule": [
+    "fungo spontaneo in Puglia; coltivato si trova anche in altri mesi",
+    "wild mushroom in Apulia; the cultivated one is also found in other months"
+   ]
+  },
+  "nespola_loquat": {
+   "S": [
+    4,
+    5,
+    6
+   ],
+   "source": null,
+   "url": null,
+   "quote": null
+  },
+  "fico_d_india_prickly_pear": {
+   "S": [
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "areas": [
+    "sud_isole"
+   ],
+   "source": "dop_igp_specifications",
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/details/EUGI00000013548",
+   "quote": "si svolgono dalla seconda decade di agosto per i frutti di prima fioritura (\"Agostani\"), da settembre a dicembre per i frutti di seconda fioritura"
+  },
+  "cedro_citron": {
+   "S": [
+    10,
+    11,
+    12,
+    1,
+    2
+   ],
+   "source": "regione_sicilia_dpi",
+   "url": "https://svilupporurale.regione.sicilia.it/storage/2024/12/Rev.3-Tecniche_agronomiche-OSS-GTA-con-Sommario.pdf#page=73",
+   "quote": "Il periodo di raccolta va da fine ottobre a fine febbraio"
+  },
+  "agretti_saltwort": {
+   "add": [
+    3
+   ]
+  },
+  "crescione_watercress": {
+   "add": [
+    7
+   ]
+  }
+ },
+ "cam_entries": {
+  "aglio_garlic": [
+   "aglio fresco"
+  ],
+  "agretti_saltwort": [
+   "agretti"
+  ],
+  "albicocca_apricot": [
+   "albicocche"
+  ],
+  "amarena_sour_cherry": [
+   "amarene"
+  ],
+  "anguria_watermelon": [
+   "anguria"
+  ],
+  "arancia_orange": [
+   "arance"
+  ],
+  "asparago_asparagus": [
+   "asparagi"
+  ],
+  "basilico_basil": [
+   "basilico"
+  ],
+  "bietola_da_coste_swiss_chard": [
+   "bieta"
+  ],
+  "broccolo_broccoli": [
+   "broccoli"
+  ],
+  "cachi_persimmon": [
+   "cachi"
+  ],
+  "carciofo_artichoke": [
+   "carciofi"
+  ],
+  "cardo_cardoon": [
+   "cardi"
+  ],
+  "carota_carrot": [
+   "carote"
+  ],
+  "castagna_chestnut": [
+   "castagne"
+  ],
+  "cavolfiore_cauliflower": [
+   "cavolfiore"
+  ],
+  "cavolo_cappuccio_cabbage": [
+   "cavolo cappuccio"
+  ],
+  "cavolo_nero_black_kale": [
+   "cavolo nero"
+  ],
+  "broccolo_romanesco_romanesco": [
+   "cavolo romanesco",
+   "romanesco"
+  ],
+  "cavolo_verza_savoy_cabbage": [
+   "cavolo verza"
+  ],
+  "cedro_citron": [
+   "cedro"
+  ],
+  "cetriolo_cucumber": [
+   "cetrioli"
+  ],
+  "puntarelle_puntarelle": [
+   "cicoria catalogna (puntarelle)"
+  ],
+  "cicoria_da_taglio_cutting_chicory": [
+   "cicorie"
+  ],
+  "ciliegia_cherry": [
+   "ciliege"
+  ],
+  "cima_di_rapa_turnip_greens": [
+   "cime di rapa (broccoletti)"
+  ],
+  "cipolla_estiva_summer_onion": [
+   "cipolle"
+  ],
+  "cipolla_invernale_winter_onion": [
+   "cipolle"
+  ],
+  "cipollotto_spring_onion": [
+   "cipollotti"
+  ],
+  "crescione_watercress": [
+   "crescione"
+  ],
+  "fagiolo_bean": [
+   "fagioli"
+  ],
+  "fagiolino_green_bean": [
+   "fagiolini"
+  ],
+  "fava_broad_bean": [
+   "fave"
+  ],
+  "fico_fig": [
+   "fichi"
+  ],
+  "fico_d_india_prickly_pear": [
+   "fichi d'india"
+  ],
+  "finocchio_fennel": [
+   "finocchi"
+  ],
+  "fragola_strawberry": [
+   "fragole"
+  ],
+  "indivia_riccia_curly_endive": [
+   "indivia"
+  ],
+  "scarola_escarole": [
+   "scarola"
+  ],
+  "kiwi_kiwifruit": [
+   "kiwi"
+  ],
+  "lampone_raspberry": [
+   "lampone"
+  ],
+  "lattuga_da_cespo_head_lettuce": [
+   "lattuga",
+   "lattuga romana",
+   "lattuga batavia"
+  ],
+  "lattuga_da_taglio_leaf_lettuce": [
+   "lollo",
+   "insalate"
+  ],
+  "lenticchia_lentil": [
+   "lenticchie"
+  ],
+  "limone_lemon": [
+   "limone",
+   "limoni"
+  ],
+  "mais_corn": [
+   "mais"
+  ],
+  "clementine_clementine": [
+   "mandarancio"
+  ],
+  "mandarino_mandarin": [
+   "mandarini",
+   "mandarino"
+  ],
+  "mandorla_almond": [
+   "mandorle"
+  ],
+  "melanzana_eggplant": [
+   "melanzane"
+  ],
+  "mela_apple": [
+   "mele"
+  ],
+  "melograno_pomegranate": [
+   "melograno"
+  ],
+  "melone_melon": [
+   "melone"
+  ],
+  "mirtillo_blueberry": [
+   "mirtillo"
+  ],
+  "mora_blackberry": [
+   "mora",
+   "more"
+  ],
+  "nespola_loquat": [
+   "nespole"
+  ],
+  "nocciola_hazelnut": [
+   "nocciole"
+  ],
+  "noce_walnut": [
+   "noci"
+  ],
+  "oliva_olive": [
+   "olive grandi da mensa"
+  ],
+  "pastinaca_parsnip": [
+   "pastinaca"
+  ],
+  "patata_potato": [
+   "patate",
+   "patate novelle"
+  ],
+  "peperone_bell_pepper": [
+   "peperoni"
+  ],
+  "pera_pear": [
+   "pere"
+  ],
+  "pesca_peach": [
+   "pesche"
+  ],
+  "pisello_pea": [
+   "piselli"
+  ],
+  "pomodoro_tomato": [
+   "pomodori"
+  ],
+  "pompelmo_grapefruit": [
+   "pompelmi"
+  ],
+  "porro_leek": [
+   "porri"
+  ],
+  "radicchio_radicchio": [
+   "radicchio"
+  ],
+  "ravanello_radish": [
+   "ravanelli"
+  ],
+  "ribes_redcurrant": [
+   "ribes"
+  ],
+  "rucola_arugula": [
+   "rucola"
+  ],
+  "sedano_celery": [
+   "sedano"
+  ],
+  "spinacio_spinach": [
+   "spinaci"
+  ],
+  "susina_plum": [
+   "prugne",
+   "susine"
+  ],
+  "taccola_snow_pea": [
+   "taccole"
+  ],
+  "topinambur_jerusalem_artichoke": [
+   "topinambur"
+  ],
+  "uva_table_grape": [
+   "uva"
+  ],
+  "uva_spina_gooseberry": [
+   "uva spina"
+  ],
+  "zucca_pumpkin": [
+   "zucca"
+  ],
+  "zucchina_zucchini": [
+   "zucchine"
+  ]
+ }
+}

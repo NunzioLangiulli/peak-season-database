@@ -234,6 +234,10 @@
                 "eufic_climatic_zones": { "type": "object", "additionalProperties": { "type": "object", "required": ["months", "from"], "additionalProperties": false, "properties": { "months": { "$ref": "#/$defs/Months12OrNull" }, "from": { "type": "string" } } } },
                 "italy_macro_areas": { "type": "object", "additionalProperties": { "type": "object", "required": ["months", "from"], "additionalProperties": false, "properties": { "months": { "$ref": "#/$defs/Months12OrNull" }, "from": { "type": "string" } } } },
                 "not_grown": { "type": "array", "items": { "enum": ["mediterranean", "continental", "atlantic", "boreal", "mountain", "pannonian"] }, "description": "Zone senza dato per un frutto esotico: 'Non coltivato qui'" } } },
+            "italy_crosscheck": { "type": "object", "description": "Months of the Italian ministerial seasonality calendar (D.M. 10 March 2020), a check only: months_not_in_database = months off season in all three macro-areas",
+              "required": ["source", "url", "entries", "months", "months_not_in_database"], "additionalProperties": false,
+              "properties": { "source": { "type": "string" }, "url": { "$ref": "#/$defs/Url" }, "entries": { "type": "array", "items": { "type": "string" } },
+                "months": { "$ref": "#/$defs/MonthNumbersOrNull" }, "months_not_in_database": { "$ref": "#/$defs/MonthNumbersOrNull" } } },
             "italy_source": { "type": "object", "description": "Solo per gli alimenti assenti dai calendari di stagione: fonte specifica della stagionalità italiana (es. Legge 752/1985 per i tartufi)", "required": ["source"], "additionalProperties": false, "properties": { "source": { "type": "string" }, "url": { "type": ["string", "null"] } } },
             "eufic_climatic_zones": {
               "type": "object", "additionalProperties": false,
@@ -286,7 +290,14 @@
                 { "type": "null" }
               ]
             },
-            "cultivation_notes": { "$ref": "#/$defs/BilingualOrNull" }
+            "cultivation_notes": { "$ref": "#/$defs/BilingualOrNull" },
+            "harvest_evidence": {
+              "description": "Second Italian harvest source (apply_expansions.py): PDO/PGI specifications and regional rules, with verbatim quote. months_not_in_database = months outside harvest_months of that macro-area (null if it has none)",
+              "type": "array", "items": { "type": "object", "additionalProperties": false,
+                "required": ["source", "designation", "macro_area", "region", "months", "quote", "document", "url", "months_not_in_database"],
+                "properties": { "source": { "type": "string" }, "designation": { "type": "string" }, "macro_area": { "enum": ["nord", "centro", "sud_isole"] },
+                  "region": { "type": "string" }, "months": { "$ref": "#/$defs/MonthNumbersOrNull" }, "quote": { "type": "string" },
+                  "document": { "type": "string" }, "url": { "$ref": "#/$defs/Url" }, "months_not_in_database": { "$ref": "#/$defs/MonthNumbersOrNull" } } } }
           }
         },
         "production_italy": {

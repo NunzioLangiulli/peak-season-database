@@ -157,17 +157,6 @@
    },
    "logo_search": "Orto da Coltivare logo png"
   },
-  "ismea": {
-   "publisher": {
-    "it": "ISMEA",
-    "en": "ISMEA"
-   },
-   "title": {
-    "it": "ISMEA Mercati",
-    "en": "ISMEA Markets"
-   },
-   "logo_search": "ISMEA Mercati logo png"
-  },
   "regional": {
    "publisher": {
     "it": "Servizi Agricoli Regionali",
@@ -268,18 +257,6 @@
     "en": "Free Media Repository"
    },
    "logo_search": "Wikimedia Commons logo png"
-  },
-  "usda_ars_images": {
-   "publisher": {
-    "it": "USDA ARS",
-    "en": "USDA ARS"
-   },
-   "title": {
-    "it": "Archivio Immagini",
-    "en": "Image Gallery"
-   },
-   "logo_alias": "usda_hb66",
-   "logo_search": "USDA ARS logo png"
   },
   "inaturalist": {
    "publisher": {
@@ -731,6 +708,39 @@
     "en": "Seasons Calendar"
    },
    "logo_search": "Interfel logo png"
+  },
+  "dm_cam_2020": {
+   "publisher": {
+    "it": "Ministero dell'Ambiente",
+    "en": "Italian Ministry of the Environment"
+   },
+   "title": {
+    "it": "Calendario di Stagionalità (D.M. 10 Marzo 2020)",
+    "en": "Seasonality Calendar (Decree of 10 March 2020)"
+   },
+   "logo_search": "Ministero dell'Ambiente e della Sicurezza Energetica logo png"
+  },
+  "mapa_calendario": {
+   "publisher": {
+    "it": "Ministero dell'Agricoltura (Spagna)",
+    "en": "Ministry of Agriculture (Spain)"
+   },
+   "title": {
+    "it": "Calendario di Semina e Raccolta",
+    "en": "Sowing and Harvesting Calendar"
+   },
+   "logo_search": "MAPA ministerio agricultura logo png"
+  },
+  "rivista_di_agraria": {
+   "publisher": {
+    "it": "Rivista di Agraria",
+    "en": "Rivista di Agraria"
+   },
+   "title": {
+    "it": "Il Cardoncello",
+    "en": "The King Oyster Mushroom"
+   },
+   "logo_search": "Rivista di Agraria logo png"
   }
  }
 }

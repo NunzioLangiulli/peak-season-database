@@ -355,6 +355,107 @@
         "Il dato per mese è più preciso di quello per stagione; nessun mese aggiunto da un dato per stagione.",
         "Monthly data is more precise than seasonal data; no month is added from a seasonal listing."
       ]
+    },
+    {
+      "id": "shallot_vitamin_a",
+      "topic": "nutrition",
+      "sources": [
+        "bda_ieo",
+        "usda_fdc"
+      ],
+      "issue": [
+        "Per lo scalogno BDA-IEO riporta 445 µg di vitamina A per 100 g, USDA quasi zero.",
+        "For shallot, BDA-IEO gives 445 µg of vitamin A per 100 g, USDA almost none."
+      ],
+      "why": [
+        "Il valore di BDA-IEO deriva da una vecchia voce USDA del 1992, che USDA stessa ha poi corretto; un bulbo chiaro non contiene caroteni in quantità simili a quelle delle verdure a foglia.",
+        "The BDA-IEO value comes from an old USDA entry of 1992, which USDA itself later corrected; a pale bulb does not contain carotenes at the level of leafy vegetables."
+      ],
+      "decision": [
+        "La vitamina A dello scalogno non viene mostrata.",
+        "Vitamin A is not shown for shallot."
+      ],
+      "rationale": [
+        "Un valore smentito dalla sua stessa fonte originaria non è affidabile.",
+        "A value withdrawn by its own original source is not reliable."
+      ]
+    },
+    {
+      "id": "prickly_pear_harvest",
+      "topic": "seasonality",
+      "sources": [
+        "ortodacoltivare",
+        "dop_igp_specifications",
+        "regione_sicilia_dpi"
+      ],
+      "issue": [
+        "Per il fico d'india Orto da Coltivare indica la raccolta ad agosto e settembre; i disciplinari DOP siciliani arrivano a dicembre.",
+        "For prickly pear Orto da Coltivare gives the harvest in August and September; the Sicilian PDO specifications go on to December."
+      ],
+      "why": [
+        "Il calendario dell'orto considera solo la prima fioritura; in Sicilia si toglie apposta la prima fioritura per avere i frutti più tardivi, i bastardoni.",
+        "The garden calendar covers only the first flowering; in Sicily the first flowering is removed on purpose to get the later fruit, called bastardoni."
+      ],
+      "decision": [
+        "Valgono i disciplinari DOP Ficodindia dell'Etna e di San Cono: da agosto a dicembre.",
+        "The PDO specifications Ficodindia dell'Etna and di San Cono are used: August to December."
+      ],
+      "rationale": [
+        "Sono testi ufficiali del territorio dove si concentra la produzione, e la Regione Siciliana li conferma fino a novembre.",
+        "They are official texts of the area where production is concentrated, and the Sicilian Region confirms them up to November."
+      ]
+    },
+    {
+      "id": "citron_harvest",
+      "topic": "seasonality",
+      "sources": [
+        "slow_food",
+        "ortodacoltivare",
+        "regione_sicilia_dpi",
+        "dm_cam_2020"
+      ],
+      "issue": [
+        "Per il cedro Slow Food e il calendario ministeriale indicano ottobre-dicembre, Orto da Coltivare dicembre-marzo, la Regione Siciliana da fine ottobre a fine febbraio.",
+        "For citron Slow Food and the ministerial calendar give October-December, Orto da Coltivare December-March, the Sicilian Region late October to late February."
+      ],
+      "why": [
+        "La pianta fiorisce più volte e le varietà maturano in tempi diversi; Slow Food descrive solo il cedro calabrese di Diamante.",
+        "The plant flowers several times and varieties ripen at different times; Slow Food describes only the Calabrian citron of Diamante."
+      ],
+      "decision": [
+        "Vale la Regione Siciliana: da ottobre a febbraio.",
+        "The Sicilian Region is used: October to February."
+      ],
+      "rationale": [
+        "È una fonte ufficiale e il suo periodo comprende quasi tutti i mesi delle altre.",
+        "It is an official source and its period covers nearly all the months of the others."
+      ]
+    },
+    {
+      "id": "ministerial_calendar",
+      "topic": "seasonality",
+      "sources": [
+        "dm_cam_2020",
+        "ortodacoltivare",
+        "wwf",
+        "eufic_map"
+      ],
+      "issue": [
+        "Il calendario ministeriale (D.M. 10 marzo 2020) concorda con il database per quasi tutti i prodotti, ma aggiunge mesi per romanesco (maggio-agosto), puntarelle (settembre-dicembre e maggio), mandorle e nocciole (da giugno) e olive.",
+        "The ministerial calendar (Decree of 10 March 2020) agrees with the database for nearly all products, but adds months for romanesco (May-August), puntarelle (September-December and May), almonds and hazelnuts (from June) and olives."
+      ],
+      "why": [
+        "Il decreto non spiega il metodo e serve alle mense: può contare anche produzioni precoci, olive già lavorate e frutta a guscio ancora fresca.",
+        "The decree does not explain its method and is meant for canteens: it may count early crops, olives already processed and nuts still fresh."
+      ],
+      "decision": [
+        "I mesi del decreto sono riportati come controllo (seasonality.italy_crosscheck) e non cambiano la stagione, salvo dove mancava un dato o la fonte era una sola e il mese era vicino. Per mandorle e nocciole sono i mesi del prodotto fresco e contano come stagione.",
+        "The months of the decree are reported as a check (seasonality.italy_crosscheck) and do not change the season, except where there was no data or a single source and the month was next to it. For almonds and hazelnuts they are the months of the fresh product and count as season."
+      ],
+      "rationale": [
+        "Una lista senza metodo dichiarato non può prevalere su più fonti concordi o su un periodo di raccolta documentato.",
+        "A list with no stated method cannot prevail over several agreeing sources or a documented harvest period."
+      ]
     }
   ]
 }

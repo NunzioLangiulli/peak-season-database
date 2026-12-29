@@ -41,6 +41,7 @@ RULES = [  # (regex IT, sostituzione EN), applicate in ordine
     (r"Classe stimata: (.+?) riportato a 5 °C con i Q10 tipici di HB66 \(circa (\d+) mg CO2/kg/h\); prodotto sensibile al freddo, non misurato a 5 °C",
      r"Estimated class: \1 converted to 5 °C with the typical HB66 Q10 values (about \2 mg CO2/kg/h); chilling-sensitive product, not measured at 5 °C"),
     (r"cap\. ", "chapter "),
+    (r"\((\d+),(\d) kg CO2eq/kg", r"(\1.\2 kg CO2eq/kg"),
     (r" a (\d+),(\d) °C", r" at \1.\2 °C"),
     (r" a (\d+) °C", r" at \1 °C"),
     (r"Livelli: carbonio basso < 0,5, medio 0,5-1, alto > 1 kg CO2eq/kg; acqua bassa < 500, media 500-1500, alta > 1500 L/kg \(soglie di lettura definite per l'app\)\. Confronto con",

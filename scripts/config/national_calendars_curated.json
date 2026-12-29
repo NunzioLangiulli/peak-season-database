@@ -4,12 +4,15 @@
   "verbraucherzentrale_saisonkalender": {
    "country": "Germany",
    "zone": "continental",
-   "url": "https://www.verbraucherzentrale.de/wissen/lebensmittel/gesund-ernaehren/saisonkalender-obst-und-gemuese-frisch-und-saisonal-einkaufen-17229",
+   "url": "https://www.verbraucherzentrale.de/wissen/lebensmittel/gesund-ernaehren/saisonkalender-obst-und-gemuese-frisch-und-regional-einkaufen-17229",
    "pdf": "https://www.verbraucherzentrale.de/sites/default/files/2023-01/vz-saisonkalender.pdf",
    "raw": "data/raw/national_calendars/germany_vz/vz_parsed_raw.json",
    "edition": "6. aktualisierte Auflage, November 2022",
    "rule": "field_months",
-   "note": {"it": "Calendario stagionale delle Verbraucherzentralen tedesche (centrali dei consumatori, revisione scientifica IGZ e Università di Bonn): mesi di raccolta in pieno campo in Germania", "en": "Seasonal calendar of the German Verbraucherzentralen (consumer centres, scientific advice by IGZ and the University of Bonn): open-field harvest months in Germany"}
+   "note": {
+    "it": "Calendario stagionale delle Verbraucherzentralen tedesche (centrali dei consumatori, revisione scientifica IGZ e Università di Bonn): mesi di raccolta in pieno campo in Germania",
+    "en": "Seasonal calendar of the German Verbraucherzentralen (consumer centres, scientific advice by IGZ and the University of Bonn): open-field harvest months in Germany"
+   }
   },
   "interfel_calendrier": {
    "country": "France",
@@ -17,7 +20,34 @@
    "url": "https://www.lesfruitsetlegumesfrais.com/fruits-legumes/",
    "raw": "data/raw/national_calendars/france_interfel/interfel_calendars.json",
    "rule": "coeur_or_de_saison",
-   "note": {"it": "Calendario delle stagioni di Interfel (interprofessione francese di frutta e verdura fresca, riconosciuta dallo Stato): mesi di cuore della stagione e di stagione in Francia", "en": "Interfel seasons calendar (French fresh fruit and vegetable interprofession, recognised by the State): heart-of-season and in-season months in France"}
+   "note": {
+    "it": "Calendario delle stagioni di Interfel (interprofessione francese di frutta e verdura fresca, riconosciuta dallo Stato): mesi di cuore della stagione e di stagione in Francia",
+    "en": "Interfel seasons calendar (French fresh fruit and vegetable interprofession, recognised by the State): heart-of-season and in-season months in France"
+   }
+  },
+  "mapa_calendario": {
+   "country": "Spain",
+   "zone": "mediterranean",
+   "url": "https://www.mapa.gob.es/es/estadistica/temas/estadisticas-agrarias/agricultura/calendarios-siembras-recoleccion",
+   "raw": "data/raw/national_calendars/spain_mapa/spain_national.json",
+   "edition": "2014-2016",
+   "rule": "harvest_share_min_5_percent",
+   "note": {
+    "it": "Calendario di semina, raccolta e commercializzazione del Ministero dell'agricoltura spagnolo (indagine 2014-2016): mesi con almeno il 5% del raccolto nazionale; i prodotti consumati secchi sono da conservazione negli altri mesi",
+    "en": "Sowing, harvesting and marketing calendar of the Spanish Ministry of Agriculture (2014-2016 survey): months with at least 5% of the national harvest; produce eaten dried is from storage in the other months"
+   }
+  },
+  "biosuisse": {
+   "country": "Switzerland",
+   "zone": "mountain",
+   "url": "https://bio-suisse.ch/calendariostagionale",
+   "raw": "local_sources/BioSuisse-calendariostagionale-2026-11-01.pdf",
+   "edition": "2026-11-01",
+   "rule": "bar_covers_at_least_half_month",
+   "note": {
+    "it": "Calendario stagionale di Bio Suisse (Svizzera): mesi in cui la barra della disponibilità svizzera copre almeno metà del mese",
+    "en": "Bio Suisse seasonal calendar (Switzerland): months in which the bar of Swiss availability covers at least half of the month"
+   }
   }
  },
  "fills": {
@@ -39,6 +69,58 @@
    "uva_table_grape": "fruits-de-plantes-grimpantes__raisin",
    "prezzemolo_parsley": "aromatiques-fraiches__persil",
    "noce_walnut": "fruits-a-coque__noix"
+  },
+  "mapa_calendario": {
+   "cece_chickpea": [
+    "Garbanzos"
+   ],
+   "lenticchia_lentil": [
+    "Lentejas"
+   ],
+   "arachide_peanut": [
+    "Cacahuete"
+   ],
+   "zafferano_saffron": [
+    "Azafrán"
+   ],
+   "orzo_barley": [
+    "Cebada caballar (seis carreras)",
+    "Cebada cervecera (dos carreras)"
+   ],
+   "grano_duro_durum_wheat": [
+    "Trigo duro"
+   ],
+   "riso_rice": [
+    "Arroz Indica",
+    "Arroz Japónica"
+   ],
+   "avena_oat": [
+    "Avena"
+   ],
+   "patata_dolce_sweet_potato": [
+    "Batata",
+    "Boniato"
+   ],
+   "noce_walnut": [
+    "Nogal"
+   ],
+   "nocciola_hazelnut": [
+    "Avellano"
+   ],
+   "mandorla_almond": [
+    "Almendro"
+   ]
+  },
+  "biosuisse": {
+   "prezzemolo_parsley": "Prezzemolo",
+   "basilico_basil": "Basilico",
+   "erba_cipollina_chives": "Erba cipollina",
+   "noce_walnut": "Noce",
+   "mirtillo_rosso_lingonberry": "Mirtillo rosso",
+   "ribes_nero_blackcurrant": "Ribes nero",
+   "rafano_horseradish": "Rafano",
+   "taccola_snow_pea": "Taccola",
+   "patata_dolce_sweet_potato": "Patata dolce"
   }
  },
  "excluded": {

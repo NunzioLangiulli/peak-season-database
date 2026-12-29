@@ -34,7 +34,7 @@ def corpus(it, hb66_chapters=None, ucd=None):
     for u in urls_of(it, ["ortodacoltivare.it", "my-personaltrainer.it"]):
         p = path_for(u)
         if p.exists():
-            out.append(("orto_da_coltivare" if "ortodacoltivare" in u else "my_personaltrainer", u, p.read_text(encoding="utf-8")))
+            out.append(("ortodacoltivare" if "ortodacoltivare" in u else "my_personaltrainer", u, p.read_text(encoding="utf-8")))
     a = altroconsumo(it)
     if a:
         out.append(a)

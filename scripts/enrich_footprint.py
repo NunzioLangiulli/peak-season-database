@@ -102,7 +102,7 @@ def rating(it, ef, cf_i, wf_i):
         "tips": {"it": " ".join(tips_it), "en": " ".join(tips_en)} if tips_it else None,
         "basis": ("Livelli: carbonio basso < 0,5, medio 0,5-1, alto > 1 kg CO2eq/kg; acqua bassa < 500, media 500-1500, alta > 1500 L/kg "
                   "(soglie di lettura definite per l'app). Confronto con 'BEEF BONE FREE MEAT' SU-EATABLE LIFE "
-                  f"({bc:.1f} kg CO2eq/kg, {bw:.0f} L/kg).")}
+                  f"({bc:.1f} kg CO2eq/kg, {bw:.0f} L/kg).".replace(".", ",", 1))}
 
 
 AGB_FILE = RAW / "agribalyse" / "agribalyse_synthese.csv"

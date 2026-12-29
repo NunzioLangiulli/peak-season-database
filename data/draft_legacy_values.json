@@ -3082,7 +3082,8 @@
         2,
         3
       ],
-      "agricultural_calendar_italy.agronomic_params.lunar_phase_advice": "fase_calante"
+      "agricultural_calendar_italy.agronomic_params.lunar_phase_advice": "fase_calante",
+      "nutrition_and_sustainability.edible_portion_percentage": 75
     },
     "cavolo_rapa_kohlrabi": {
       "images.image_details": [
@@ -3316,7 +3317,8 @@
         5,
         7
       ],
-      "agricultural_calendar_italy.agronomic_params.lunar_phase_advice": "fase_calante"
+      "agricultural_calendar_italy.agronomic_params.lunar_phase_advice": "fase_calante",
+      "nutrition_and_sustainability.edible_portion_percentage": 70
     },
     "cavolo_verza_savoy_cabbage": {
       "images.image_details": [
@@ -7419,7 +7421,8 @@
         7,
         14
       ],
-      "agricultural_calendar_italy.agronomic_params.lunar_phase_advice": "fase_calante"
+      "agricultural_calendar_italy.agronomic_params.lunar_phase_advice": "fase_calante",
+      "nutrition_and_sustainability.edible_portion_percentage": 80
     },
     "patata_potato": {
       "images.image_details": [
@@ -10609,7 +10612,8 @@
       ],
       "agricultural_calendar_italy.agronomic_params.lunar_phase_advice": "fase_calante",
       "ripening_and_storage.ethylene_compatibility.produces_ethylene": false,
-      "ripening_and_storage.postharvest_physiology.estimated_shelf_life_days.in_freezer_months": 10
+      "ripening_and_storage.postharvest_physiology.estimated_shelf_life_days.in_freezer_months": 10,
+      "nutrition_and_sustainability.edible_portion_percentage": 80
     },
     "valerianella_corn_salad": {
       "images.image_details": [

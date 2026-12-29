@@ -441,6 +441,53 @@
         "inizio della primavera reso come marzo-aprile, maggio fine stagione",
         "early spring rendered as March-April, May end of season"
       ]
+    },
+    "sedano_rapa_celeriac": {
+      "S": [
+        10,
+        11,
+        12
+      ],
+      "source": "ortodacoltivare",
+      "url": "https://www.ortodacoltivare.it/ortaggi/sedano-rapa/",
+      "quote": "Raccolta da Ottobre a Dicembre."
+    },
+    "mela_cotogna_quince": {
+      "S": [
+        9,
+        10,
+        11
+      ],
+      "source": "ortodacoltivare",
+      "url": "https://www.ortodacoltivare.it/frutti/cotogno/",
+      "quote": "Raccolta da Ottobre a Novembre. [...] in genere tra settembre e ottobre.",
+      "rule": [
+        "mesi dei due periodi della scheda uniti",
+        "the months of the sheet's two periods are merged"
+      ]
+    },
+    "ribes_redcurrant": {
+      "S": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "source": "ortodacoltivare",
+      "url": "https://www.ortodacoltivare.it/frutti/ribes-rosso/",
+      "quote": "Raccolta da Giugno a Settembre."
+    },
+    "fico_d_india_prickly_pear": {
+      "S": [
+        8,
+        9
+      ],
+      "areas": [
+        "sud_isole"
+      ],
+      "source": "ortodacoltivare",
+      "url": "https://www.ortodacoltivare.it/frutti/fico-india/",
+      "quote": "Raccolta da Agosto a Settembre."
     }
   }
 }

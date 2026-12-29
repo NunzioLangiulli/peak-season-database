@@ -18,30 +18,39 @@ from enrich_postharvest import MAP, load_hb66
 from text_corpus import norm
 
 NEW_SOURCES = [
+    {"key": "dm_cam_2020", "number": "agg.", "name": "Ministero dell'Ambiente - D.M. 10 marzo 2020 (CAM ristorazione collettiva), Allegato 1, calendario di stagionalità (G.U. n. 90 del 4 aprile 2020)",
+     "url": "https://www.mase.gov.it/sites/default/files/archivio/comunicati/allegato_1_cam_ristorazione.pdf", "topics": ["seasonality"],
+     "access": "official PDF, transcribed in scripts/config/cam_calendar_2020.json", "license_note": "Official act (L. 633/1941, art. 5)"},
+    {"key": "mapa_calendario", "number": "agg.", "name": "MAPA (Spagna) - Calendario de siembra, recolección y comercialización, 2014-2016",
+     "url": "https://www.mapa.gob.es/es/estadistica/temas/estadisticas-agrarias/agricultura/calendarios-siembras-recoleccion", "topics": ["seasonality_europe"],
+     "access": "official xlsx files (copy in data/raw/national_calendars/spain_mapa)", "license_note": "Reuse allowed with the source cited (MAPA legal notice, Law 37/2007)"},
+    {"key": "rivista_di_agraria", "number": "agg.", "name": "Rivista di Agraria (2007) - Il cardoncello",
+     "url": "https://www.rivistadiagraria.org/articoli/anno-2007/il-cardoncello/", "topics": ["seasonality"], "access": "web page",
+     "license_note": "© Rivista di Agraria: used only as a source of facts"},
     {"key": "usda_sr_legacy_doc", "number": "agg.", "name": "USDA ARS - SR Legacy documentation (FoodData Central, 2018)", "url": "https://www.ars.usda.gov/ARSUserFiles/80400525/Data/SR-Legacy/SR-Legacy_Doc.pdf", "topics": ["nutrition"], "access": "official USDA PDF", "license_note": "Public domain (US government)"},
-    {"key": "englyst_1994_nsp", "number": "agg.", "name": "Englyst, Quigley, Hudson (1994), The Analyst - Determination of dietary fibre as non-starch polysaccharides", "url": "https://doi.org/10.1039/AN9941901497", "topics": ["nutrition"], "access": "scientific article (DOI)", "license_note": None},
-    {"key": "ajpcr_2018_scorzonera_inulin", "number": "agg.", "name": "Asian Journal of Pharmaceutical and Clinical Research (2018) - Characterization of inulin from black salsify (Scorzonera hispanica L.) for food and pharmaceutical purposes", "url": "https://doi.org/10.22159/ajpcr.2018.v11i12.28262", "topics": ["nutrition"], "access": "scientific article (DOI)", "license_note": None},
+    {"key": "englyst_1994_nsp", "number": "agg.", "name": "Englyst, Quigley, Hudson (1994), The Analyst - Determination of dietary fibre as non-starch polysaccharides", "url": "https://doi.org/10.1039/AN9941901497", "topics": ["nutrition"], "access": "scientific article (DOI)", "license_note": "Copyrighted journal article: one measured value is cited"},
+    {"key": "ajpcr_2018_scorzonera_inulin", "number": "agg.", "name": "Asian Journal of Pharmaceutical and Clinical Research (2018) - Characterization of inulin from black salsify (Scorzonera hispanica L.) for food and pharmaceutical purposes", "url": "https://doi.org/10.22159/ajpcr.2018.v11i12.28262", "topics": ["nutrition"], "access": "scientific article (DOI)", "license_note": "CC BY-NC 4.0 (journal licence): one measured value is cited"},
     {"key": "reg_1169_2011_energy", "number": "agg.", "name": "Regolamento (UE) n. 1169/2011 - Allegato XIV, Fattori di conversione per il calcolo dell'energia", "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32011R1169", "topics": ["nutrition"], "access": "EUR-Lex", "license_note": "Public EU act"},
     {"key": "fao_fnp77", "number": "agg.", "name": "FAO - Food energy: methods of analysis and conversion factors (Food and Nutrition Paper 77, 2003)",
-     "url": "https://www.fao.org/4/y5022e/y5022e00.htm", "topics": ["nutrition"], "access": "web page (FAO report)", "license_note": None},
+     "url": "https://www.fao.org/4/y5022e/y5022e00.htm", "topics": ["nutrition"], "access": "web page (FAO report)", "license_note": "© FAO: reuse allowed for non-commercial purposes with acknowledgement (FAO terms)"},
     {"key": "agribalyse", "number": "agg.", "name": "AGRIBALYSE 3.1 (ADEME, Francia) - impatti ambientali degli alimenti", "url": "https://data.ademe.fr/datasets/agribalyse-31-synthese",
      "topics": ["environmental_footprint"], "access": "official CSV (data.ademe.fr)", "license_note": "Licence Ouverte / Etalab"},
     {"key": "austria_gesundheitsportal", "number": "agg.", "name": "Gesundheitsportal Österreichs - Saisonkalender (Ministero della salute austriaco)",
-     "url": "https://www.gesundheit.gv.at/leben/ernaehrung/saisonkalender.html", "topics": ["seasonality_europe"], "access": "web page read with the browser", "license_note": None},
+     "url": "https://www.gesundheit.gv.at/leben/ernaehrung/saisonkalender.html", "topics": ["seasonality_europe"], "access": "web page read with the browser", "license_note": "© Austrian Federal Ministry of Health: only the months are used"},
     {"key": "verbraucherzentrale_saisonkalender", "number": "agg.", "name": "Verbraucherzentralen (Germania) - Saisonkalender Obst und Gemüse, 6a edizione novembre 2022 (consulenza IGZ e Università di Bonn)",
-     "url": "https://www.verbraucherzentrale.de/wissen/lebensmittel/gesund-ernaehren/saisonkalender-obst-und-gemuese-frisch-und-saisonal-einkaufen-17229", "topics": ["seasonality_europe"],
-     "access": "PDF vettoriale letto casella per casella (copia in data/raw/national_calendars/germany_vz)", "license_note": "© Verbraucherzentrale NRW; usati solo i mesi"},
+     "url": "https://www.verbraucherzentrale.de/wissen/lebensmittel/gesund-ernaehren/saisonkalender-obst-und-gemuese-frisch-und-regional-einkaufen-17229", "topics": ["seasonality_europe"],
+     "access": "vector PDF read cell by cell (copy in data/raw/national_calendars/germany_vz)", "license_note": "© Verbraucherzentrale NRW; only the months are used"},
     {"key": "interfel_calendrier", "number": "agg.", "name": "Interfel (Francia) - Les fruits et légumes frais, calendario delle stagioni nelle schede prodotto",
      "url": "https://www.lesfruitsetlegumesfrais.com/fruits-legumes/", "topics": ["seasonality_europe"],
-     "access": "schede prodotto lette dal sito (copia in data/raw/national_calendars/france_interfel)", "license_note": "© Interfel; usati solo i mesi"},
+     "access": "product pages read from the site (copy in data/raw/national_calendars/france_interfel)", "license_note": "© Interfel; only the months are used"},
     {"key": "uc_davis_storing_guide", "number": "agg.", "name": "UC Davis / Kader - Storing Fresh Fruits and Vegetables for Better Taste (UC ANR Pub. 21590)",
-     "url": "https://homeorchard.ucanr.edu/files/115275.pdf", "topics": ["home_storage"], "access": "PDF (copy in data/raw/ucdavis_storing/)", "license_note": None},
+     "url": "https://ucanr.edu/sites/default/files/2011-07/115275.pdf", "topics": ["home_storage"], "access": "PDF (copy in data/raw/ucdavis_storing/)", "license_note": "© Regents of the University of California: used only as a source of facts, rewritten"},
     {"key": "legge_752_1985", "number": "agg.", "name": "Legge 16 dicembre 1985, n. 752 - Normativa quadro sui tartufi (art. 6, periodi di raccolta)",
      "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1985-12-16;752~art6", "topics": ["seasonality"],
      "access": "Normattiva (copy in data/raw/national_calendars/)", "license_note": "Public legal text"},
     {"key": "provincia_cuneo_funghi", "number": "agg.", "name": "Provincia di Cuneo - Schede dei funghi commestibili",
      "url": "https://natura.provincia.cuneo.it/funghi/commestibili/amanita-caesarea/", "topics": ["seasonality"],
-     "access": "web page (copy in data/raw/national_calendars/)", "license_note": None},
+     "access": "web page (copy in data/raw/national_calendars/)", "license_note": "© Provincia di Cuneo: used only as a source of facts"},
     {"key": "bur_emilia_romagna_amarene", "number": "agg.", "name": "Regione Emilia-Romagna, BUR 2012 - Disciplinare IGP Amarene Brusche di Modena (richiesta di modifica)",
      "url": "https://bur.regione.emilia-romagna.it/area-bollettini/bollettini-pubblicati/2012/marzo-periodico-parte-seconda-1a-quindicina/richiesta-di-modifica-del-disciplinare-della-denominazione-amarene-brusche-di-modena/allegato.pdf",
      "topics": ["seasonality"], "access": "PDF (copy in data/raw/seasonality_sources/)", "license_note": "Public act"},
@@ -50,12 +59,12 @@ NEW_SOURCES = [
      "access": "EEA ArcGIS service, simplified layer in data/raw/eea_biogeo/ (scripts/build_europe_map.py)", "license_note": "CC BY 4.0"},
     {"key": "naturasi", "number": "agg.", "name": "NaturaSì - Frutta e verdura di stagione (schede prodotto)",
      "url": "https://www.naturasi.it/frutta-verdura-di-stagione/cipollotto", "topics": ["seasonality"],
-     "access": "web page read with the browser (extract in data/raw/seasonality_sources/)", "license_note": None},
+     "access": "web page read with the browser (extract in data/raw/seasonality_sources/)", "license_note": "No licence found on the site: used only as a source of facts"},
     {"key": "biblioteca_bertoliana", "number": "agg.", "name": "Biblioteca civica Bertoliana (Vicenza) - Scheda botanica del lampascione",
      "url": "https://www.bibliotecabertoliana.it/file/4959-lampascione.pdf", "topics": ["seasonality"],
-     "access": "PDF (copy in data/raw/seasonality_sources/)", "license_note": None},
+     "access": "PDF (copy in data/raw/seasonality_sources/)", "license_note": "No licence found on the site: used only as a source of facts"},
     {"key": "iss_istisan_09_47", "number": "agg.", "name": "Istituto Superiore di Sanità - Rapporti ISTISAN 09/47 (carenza di G6PD e favismo)",
-     "url": "https://www.iss.it/documents/20126/45616/0947web.pdf", "topics": ["health_notes"], "access": "PDF", "license_note": None},
+     "url": "https://www.iss.it/documents/20126/45616/0947web.pdf", "topics": ["health_notes"], "access": "PDF", "license_note": "CC BY 4.0 unless stated otherwise (ISS legal notes)"},
     {"key": "usda_fdc", "number": "agg.", "name": "USDA FoodData Central - SR Legacy (2018-04)", "url": "https://fdc.nal.usda.gov/",
      "topics": ["nutrition", "bioactive_compounds"], "access": "official CSV + API (non-Italian source, used only where CREA/BDA are missing or for carotenoids)",
      "license_note": "US public domain (CC0)"},
@@ -70,17 +79,17 @@ NEW_SOURCES = [
      "license_note": "Free; commercial use only with the authors' permission and citation (Rothwell et al., Database 2013)"},
     {"key": "ieo_smartfood_portions", "number": "agg.", "name": "IEO SmartFood - Porzioni e frequenze (porzioni standard LARN-SINU)",
      "url": "https://www.smartfood.ieo.it/media/p02bkul0/smartfood-tab-porzioni-e-frequenze-completa.pdf", "topics": ["reference_portion"],
-     "access": "PDF (copy in data/raw/portions/)", "license_note": None},
+     "access": "PDF (copy in data/raw/portions/)", "license_note": "© IEO: only the portion sizes are used"},
     {"key": "su_eatable_life", "number": "agg.", "name": "SU-EATABLE LIFE - database delle impronte di carbonio e idrica (Petersson et al. 2021)",
      "url": "https://doi.org/10.1038/s41597-021-00909-8", "topics": ["environmental_footprint"],
      "access": "xlsx figshare 13271111", "license_note": "CC BY 4.0"},
     {"key": "masaf_pat", "number": "agg.", "name": "MASAF - Elenco nazionale dei Prodotti Agroalimentari Tradizionali, XXVI revisione (2026)",
      "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/24151", "topics": ["traditional_products"],
-     "access": "xlsx table by region and category", "license_note": None},
+     "access": "xlsx table by region and category", "license_note": "Annex to a ministerial decree (official act); no licence declared on the page"},
     {"key": "usda_foodkeeper", "number": "agg.", "name": "USDA FSIS FoodKeeper", "url": "https://www.foodsafety.gov/keep-food-safe/foodkeeper-app",
      "topics": ["home_storage"], "access": "JSON https://www.fsis.usda.gov/shared/data/EN/foodkeeper.json read with the browser", "license_note": "US public domain"},
     {"key": "slow_food", "number": "agg.", "name": "Fondazione Slow Food per la Biodiversità - Presìdi e Arca del Gusto",
-     "url": "https://www.fondazioneslowfood.com/it/", "topics": ["varieties"], "access": "XML sitemaps of the Presidia and the Ark of Taste", "license_note": None},
+     "url": "https://www.fondazioneslowfood.com/it/", "topics": ["varieties"], "access": "XML sitemaps of the Presidia and the Ark of Taste", "license_note": "All rights reserved: used only as a source of facts, rewritten"},
     {"key": "eu_plant_variety_portal", "number": "agg.", "name": "EU Plant Variety Portal - Catalogo comune UE delle varieta' (agricole, ortive, frutticole)",
      "url": "https://ec.europa.eu/food/plant-variety-portal/", "topics": ["varieties"], "access": "denomination search from the browser (form POST)", "license_note": "European Commission, reuse allowed with citation"},
     {"key": "regione_sicilia_dpi", "number": "agg.", "name": "Regione Siciliana - Disciplinare di produzione integrata, Tecniche agronomiche (Rev. 3, dicembre 2024)",
@@ -96,28 +105,28 @@ NEW_SOURCES = [
      "license_note": "Official EU acts"},
     {"key": "usda_fas_ipad", "number": "agg.", "name": "USDA Foreign Agricultural Service (IPAD) - Calendario colturale dell'Unione europea (edizione 2026-09)",
      "url": "https://www.fas.usda.gov/data/production/e4", "topics": ["agricultural_calendar"],
-     "access": "grafico PNG del calendario colturale UE, letto a mano sulla griglia mensile", "license_note": "Dominio pubblico USA"},
+     "access": "PNG chart of the EU crop calendar, read by hand on the monthly grid", "license_note": "US public domain"},
     {"key": "usda_fas_gain", "number": "agg.", "name": "USDA Foreign Agricultural Service - GAIN Report IT1730, Italian Rice Overview 2017",
      "url": "https://apps.fas.usda.gov/newgainapi/api/report/downloadreportbyfilename?filename=Italian+Rice+Overview+2017_Rome_Italy_6-1-2017.pdf",
-     "topics": ["agricultural_calendar"], "access": "PDF del rapporto", "license_note": "Dominio pubblico USA"},
+     "topics": ["agricultural_calendar"], "access": "PDF of the report", "license_note": "US public domain"},
     {"key": "fao_rice_conference", "number": "agg.", "name": "FAO Rice Conference (2004) - Ferrero e Nguyen, The sustainable development of rice-based production systems in Europe",
      "url": "https://www.fao.org/4/y5682e/y5682e0g.htm", "topics": ["agricultural_calendar"],
-     "access": "pagina web; usata solo come confronto (conflitto rice_harvest_italy)", "license_note": None},
+     "access": "web page; used only for comparison (conflict rice_harvest_italy)", "license_note": "© FAO: reuse allowed for non-commercial purposes with acknowledgement (FAO terms)"},
     {"key": "eu_commission_fv_calendar", "number": "agg.", "name": "Commissione europea, DG Agricoltura - Fruit and vegetables calendar (zone mediterranea, temperata, oceanica)",
      "url": "https://agriculture.ec.europa.eu/farming/crops/fruit-and-vegetables/calendar_en", "topics": ["seasonality_europe"],
-     "access": "pagina web letta dal browser; usata solo come controllo delle zone EUFIC", "license_note": "Commissione europea, riuso consentito con citazione"},
+     "access": "web page read with the browser; used only to check the EUFIC zones", "license_note": "European Commission, reuse allowed with citation"},
     {"key": "istat_coltivazioni", "number": "agg.", "name": "ISTAT - Coltivazioni: superfici e produzione, dati regionali (dataflow 101_1015_DF_DCSP_COLTIVAZIONI_1)",
      "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,Z1000AGR,1.0/AGR_CRP/DCSP_COLTIVAZIONI", "topics": ["production_italy"],
-     "access": "API SDMX ISTAT, export CSV in data/raw/istat_coltivazioni", "license_note": "ISTAT, Creative Commons BY 4.0"},
+     "access": "ISTAT SDMX API, CSV export in data/raw/istat_coltivazioni", "license_note": "ISTAT, Creative Commons BY 4.0"},
     {"key": "efsa_crop_phenology", "number": "agg.", "name": "EFSA/WUR - Curated crop phenology observations (BBCH), Zenodo 17658924, v2025-06-16 senza PEP725",
      "url": "https://zenodo.org/records/17658924", "topics": ["agricultural_calendar"],
-     "access": "database SQLite scaricato dall'utente in data/raw/efsa_bbch_zenodo; usate le osservazioni italiane C2D2", "license_note": "C2D2: CC BY-SA 4.0"},
+     "access": "SQLite database downloaded by the owner to data/raw/efsa_bbch_zenodo; the Italian C2D2 observations are used", "license_note": "C2D2: CC BY-SA 4.0"},
     {"key": "jrc_agri4cast_crop_calendars", "number": "agg.", "name": "JRC AGRI4CAST - Crop calendars EU28 (riso; frumento invernale tenero e duro)",
      "url": "https://agri4cast.jrc.ec.europa.eu/DataPortal/", "topics": ["agricultural_calendar"],
-     "access": "PDF scaricati dall'utente con EU Login in data/raw/eu_jrc_agri4cast/crop_calendars; usati solo come controllo", "license_note": "Copyright EC-JRC-IES"},
+     "access": "PDFs downloaded by the owner with EU Login to data/raw/eu_jrc_agri4cast/crop_calendars; used only as a check", "license_note": "Copyright EC-JRC-IES"},
     {"key": "jrc_agri4cast_crop_stats", "number": "agg.", "name": "JRC AGRI4CAST - Statistiche colturali regionali armonizzate EU27 (2025)",
      "url": "https://agri4cast.jrc.ec.europa.eu/DataPortal/", "topics": ["production_italy"],
-     "access": "CSV scaricato dall'utente con EU Login in data/raw/eu_jrc_agri4cast/crop_stats_2025; usato solo come controllo", "license_note": "Commissione europea, JRC"},
+     "access": "CSV downloaded by the owner with EU Login to data/raw/eu_jrc_agri4cast/crop_stats_2025; used only as a check", "license_note": "European Commission, JRC"},
     {"key": "unsplash", "number": "agg.", "name": "Unsplash API", "url": "https://unsplash.com/", "topics": ["images"], "access": "API (Unsplash licence)", "license_note": "Unsplash License"},
     {"key": "pixabay", "number": "agg.", "name": "Pixabay API", "url": "https://pixabay.com/", "topics": ["images"], "access": "API", "license_note": "Pixabay Content License"},
 ]
@@ -139,7 +148,7 @@ LOCAL = {"wwf": "local_sources/Calendario-della-Frutta-e-Verdura-di-Stagione.pdf
          "greenpeace": "local_sources/calendario-frutta-e-verdura-di-stagione_greenpeace.pdf",
          "biosuisse": "local_sources/BioSuisse-calendariostagionale-2026-11-01.pdf"}
 IMG_HOST = {"commons.wikimedia.org": "wikimedia", "upload.wikimedia.org": "wikimedia", "unsplash.com": "unsplash",
-            "pixabay.com": "pixabay", "inaturalist.org": "inaturalist", "ars.usda.gov": "usda_ars_images"}
+            "pixabay.com": "pixabay", "inaturalist.org": "inaturalist"}
 
 
 def main():
@@ -147,6 +156,8 @@ def main():
     EDIBLE = load_json(CONFIG / "edible_parts_curated.json")["items"]
     global PENDING
     PENDING = load_json(CONFIG / "pending_verification_curated.json")
+    global EXPANSIONS
+    EXPANSIONS = load_json(CONFIG / "expansions_2026_12.json")
     global EUREF
     EUREF = load_json(CONFIG / "eu_reference_calendars_curated.json")
     EUREF["_ec_ids"] = set(EUREF["ec_names_to_ids"].values())
@@ -219,17 +230,18 @@ def main():
             add("usda_hb66", "storage_compatibility", "https://www.ars.usda.gov/is/np/commercialstorage/commercialstorage.pdf#page=65")
         hs = (it["ripening_and_storage"].get("home_storage") or {}).get("sources", [])
         if any(x.startswith("uc_davis_storing_guide") for x in hs):
-            add("uc_davis_storing_guide", "home_storage", "https://homeorchard.ucanr.edu/files/115275.pdf")
+            add("uc_davis_storing_guide", "home_storage", "https://ucanr.edu/sites/default/files/2011-07/115275.pdf")
         cref = ((n.get("environmental_footprint") or {}).get("carbon_reference") or {})
         if cref.get("source") == "agribalyse":
             add("agribalyse", "environmental_footprint", "https://data.ademe.fr/datasets/agribalyse-31-synthese")
         if any(z.get("source") == "austria_gesundheitsportal" for z in (it["seasonality"].get("eufic_zone_sources") or {}).values()):
             add("austria_gesundheitsportal", "seasonality_europe", "https://www.gesundheit.gv.at/leben/ernaehrung/saisonkalender.html")
         for _z in (it["seasonality"].get("eufic_zone_sources") or {}).values():
-            if _z.get("source") in ("verbraucherzentrale_saisonkalender", "interfel_calendrier"):
+            if _z.get("source") in ("verbraucherzentrale_saisonkalender", "interfel_calendrier", "mapa_calendario", "biosuisse"):
                 add(_z["source"], "seasonality_europe", _z["url"])
         isrc = (it["seasonality"].get("italy_source") or {})
-        if isrc.get("source") in ("legge_752_1985", "provincia_cuneo_funghi", "ortodacoltivare", "slow_food", "bur_emilia_romagna_amarene", "biblioteca_bertoliana", "naturasi"):
+        if isrc.get("source") in ("legge_752_1985", "provincia_cuneo_funghi", "ortodacoltivare", "slow_food", "bur_emilia_romagna_amarene", "biblioteca_bertoliana", "naturasi",
+                                  "dm_cam_2020", "rivista_di_agraria", "dop_igp_specifications", "regione_sicilia_dpi"):
             add(isrc["source"], "seasonality", isrc["url"])
         if "G6PD" in json.dumps(it, ensure_ascii=False):  # favism warning
             add("iss_istisan_09_47", "health_notes", "https://www.iss.it/documents/20126/45616/0947web.pdf")
@@ -240,7 +252,7 @@ def main():
         if any(v.get("percent_nrv") is not None for v in (n.get("vitamins") or []) + (n.get("minerals") or [])):
             add("reg_1169_2011", "percent_nrv", "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32011R1169")
         if n.get("protein_reference"):
-            add("larn_sinu", "reference_intakes", "https://sinu.it/tabelle-larn-2014/", "local_sources/Tabelle-riassuntive_SINU.pdf")
+            add("larn_sinu", "reference_intakes", "https://sinu.it/larn/", "local_sources/Tabelle-riassuntive_SINU.pdf")
         for u in s.get("seasonality_and_storage_urls", []):
             if "altroconsumo" in u:
                 add("altroconsumo", "seasonality", u)
@@ -266,6 +278,13 @@ def main():
         # values verified from the draft (apply_pending_verification.py): each one cites its source
         for ref in (PENDING["calendar"].get(it["id"]) or {}).get("refs", []):
             add(ref[0], "agricultural_calendar", ref[1])
+        # expansions of 2026-12-29 (apply_expansions.py): garden sheets, second harvest source, ministerial calendar
+        for ref in (EXPANSIONS["calendar"].get(it["id"]) or {}).get("refs", []):
+            add(ref[0], "agricultural_calendar", ref[1])
+        for ev in (it.get("agricultural_calendar_italy") or {}).get("harvest_evidence") or []:
+            add(ev["source"], "agricultural_calendar", ev["url"])
+        if it["seasonality"].get("italy_crosscheck"):
+            add("dm_cam_2020", "seasonality", it["seasonality"]["italy_crosscheck"]["url"])
         if it["id"] in EUREF["_ec_ids"]:                  # cross-check only (verify_eu_reference_calendars.py)
             add("eu_commission_fv_calendar", "seasonality_europe", EUREF["sources"]["eu_commission_fv_calendar"]["url"])
         if it["id"] in EUREF["usda_eu_calendar"]["checks"]:
@@ -323,7 +342,7 @@ def main():
         sf_links = []
         for e in v.get("varieties_verification") or []:
             for src in e["sources"]:
-                if src["source_key"] in ("slow_food", "orto_da_coltivare", "altroconsumo", "my_personaltrainer", "usda_hb66", "eu_plant_variety_portal"):
+                if src["source_key"] in ("slow_food", "orto_da_coltivare", "ortodacoltivare", "altroconsumo", "my_personaltrainer", "usda_hb66", "eu_plant_variety_portal"):
                     key = {"orto_da_coltivare": "ortodacoltivare"}.get(src["source_key"], src["source_key"])
                     add(key, "varieties", None if key == "usda_hb66" else src.get("url"))
                     if key == "slow_food" and src.get("url"):

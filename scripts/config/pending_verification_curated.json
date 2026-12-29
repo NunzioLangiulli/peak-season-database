@@ -1286,6 +1286,139 @@
     "Semina e raccolta dal calendario colturale USDA per il riso in Italia, attribuito al Nord perché la coltivazione è concentrata in Piemonte, Lombardia e Veneto (USDA GAIN 2017). Una fonte FAO per l'Europa occidentale indica la raccolta da metà settembre a fine ottobre. Nessuna fonte per Centro e Sud.",
     "Sowing and harvest from the USDA crop calendar for rice in Italy, assigned to the North because the crop is concentrated in Piedmont, Lombardy and Veneto (USDA GAIN 2017). An FAO source for Western Europe gives harvest from mid-September to late October. No source for the Centre and South."
    ]
+  },
+  "sedano_rapa_celeriac": {
+   "national": {
+    "seed": [
+     2,
+     3,
+     4
+    ],
+    "transplant": [
+     4,
+     5,
+     6
+    ],
+    "harvest": [
+     10,
+     11,
+     12
+    ]
+   },
+   "agronomic": {
+    "rows": 30,
+    "plants": 30,
+    "sun": 2
+   },
+   "refs": [
+    [
+     "ortodacoltivare",
+     "https://www.ortodacoltivare.it/ortaggi/sedano-rapa/",
+     "Distanza di trapianto 30x30 cm; Esposizione solare 2/5; Semina in semenzaio da Febbraio a Aprile; Trapianto in orto da Aprile a Giugno; Raccolta da Ottobre a Dicembre."
+    ]
+   ]
+  },
+  "mela_cotogna_quince": {
+   "national": {
+    "transplant": [
+     1,
+     2,
+     3,
+     11,
+     12
+    ],
+    "harvest": [
+     9,
+     10,
+     11
+    ]
+   },
+   "agronomic": {
+    "rows": 300,
+    "rows_max": 600,
+    "plants": 400,
+    "plants_max": 600,
+    "sun": 5
+   },
+   "note": [
+    "La scheda dà due periodi di raccolta, settembre-ottobre e ottobre-novembre: i mesi sono uniti.",
+    "The sheet gives two harvest periods, September-October and October-November: the months are merged."
+   ],
+   "refs": [
+    [
+     "ortodacoltivare",
+     "https://www.ortodacoltivare.it/frutti/cotogno/",
+     "Distanza di trapianto 300-600x400-600 cm; Esposizione solare 5/5; Trapianto in orto da Novembre a Marzo; Raccolta da Ottobre a Novembre."
+    ],
+    [
+     "ortodacoltivare",
+     "https://www.ortodacoltivare.it/frutti/cotogno/",
+     "Il raccolto avviene a maturazione, che a seconda di clima e varietà spazia durante l'autunno, in genere tra settembre e ottobre."
+    ]
+   ]
+  },
+  "ribes_redcurrant": {
+   "national": {
+    "transplant": [
+     1,
+     2,
+     3,
+     9,
+     10,
+     11,
+     12
+    ],
+    "harvest": [
+     6,
+     7,
+     8,
+     9
+    ]
+   },
+   "agronomic": {
+    "rows": 150,
+    "plants": 100,
+    "sun": 3
+   },
+   "refs": [
+    [
+     "ortodacoltivare",
+     "https://www.ortodacoltivare.it/frutti/ribes-rosso/",
+     "Distanza di trapianto 150x100 cm; Esposizione solare 3/5; Trapianto in orto da Settembre a Marzo; Raccolta da Giugno a Settembre."
+    ]
+   ]
+  },
+  "fico_d_india_prickly_pear": {
+   "national": {},
+   "by_area": {
+    "sud_isole": {
+     "transplant": [
+      3,
+      4,
+      5
+     ],
+     "harvest": [
+      8,
+      9
+     ]
+    }
+   },
+   "agronomic": {
+    "rows": 500,
+    "plants": 500,
+    "sun": 5
+   },
+   "note": [
+    "Periodi validi per Sud e Isole, dove la pianta è tipica; togliendo la prima fioritura si ottengono frutti più tardivi, i bastardoni.",
+    "Periods for the South and Islands, where the plant is typical; removing the first flowers gives later fruit, called bastardoni."
+   ],
+   "refs": [
+    [
+     "ortodacoltivare",
+     "https://www.ortodacoltivare.it/frutti/fico-india/",
+     "Il fico d'india è una tipica pianta del sud Italia. Distanza di trapianto 500x500 cm; Esposizione solare 5/5; Trapianto in orto da Marzo a Maggio; Raccolta da Agosto a Settembre."
+    ]
+   ]
   }
  },
  "trees_no_sowing_depth": [
@@ -1309,7 +1442,10 @@
   "pera_pear",
   "pesca_peach",
   "susina_plum",
-  "uva_table_grape"
+  "uva_table_grape",
+  "mela_cotogna_quince",
+  "ribes_redcurrant",
+  "fico_d_india_prickly_pear"
  ],
  "seasonality": {
   "origano_oregano": {

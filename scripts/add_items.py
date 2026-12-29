@@ -26,7 +26,7 @@ NEW = {
     "botany": {"scientific_name": "Tuber magnatum", "eppo_code": "TUERMA", "eppo_preferred_name": "Tuber magnatum", "gbif_key": 5258456},
     "eufic_keys": ["truffle (white)"],
 }
-NUTR_NOTE = ("Nessuna scheda di composizione per il tartufo bianco in CREA né in BDA-IEO (le tabelle riportano solo il tartufo nero): valori nutrizionali non disponibili da fonti ufficiali. Alimento incluso su decisione dell'utente.",
+NUTR_NOTE = ("Nessuna scheda di composizione per il tartufo bianco in CREA né in BDA-IEO (le tabelle riportano solo il tartufo nero): valori nutrizionali non disponibili da fonti ufficiali. Incluso come eccezione alla regola di ammissione.",
              "No composition data for white truffle in CREA or BDA-IEO (the tables only cover black truffle): nutrition values not available from official sources. Food included at the user's request.")
 
 

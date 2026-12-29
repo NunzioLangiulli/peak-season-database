@@ -12,6 +12,7 @@ Usage:  python scripts/build_help.py   (after localize_fields.py)
 """
 import re
 
+import enrich_protein
 from common import DATA, ROOT, finalize_completeness, load_json, save_json
 
 # labels of the coded values: scripts/config/vocabulary.json (edited with the Admin Studio, Vocabulary tab)
@@ -115,14 +116,7 @@ def main():
         "- respiration at 5 °C (mg CO2/kg·h): <5 very_low, 5-10 low, 10-20 moderate, 20-40 high, 40-60 very_high, >60 extremely_high\n"
         "- ethylene at 20 °C (µL/kg·h): <0.1 very_low, 0.1-1 low, 1-10 moderate, 10-100 high, >100 very_high\n"
         "keep_away_from = database foods with high/very_high ethylene production, for sensitive foods.")
-    m["protein_reference_method"]["en"] = (
-        "Protein reference for Italy (nutrition_and_sustainability.protein_reference).\n\n"
-        "National scientific reference: LARN - SINU, 4th revision 2014: adults 18-64 years PRI 0.90 g/kg/day -> 63 g/day men (70 kg), "
-        "54 g/day women (60 kg); 65 years and over PRI 1.1 g/kg/day -> 77 g/day men, 66 g/day women.\n"
-        "EU labelling reference: protein RI 50 g/day (Reg. (EU) 1169/2011, Annex XIII, part B).\n"
-        "Claims (Reg. (EC) 1924/2006): \"source of / high in protein\" = >=12% / >=20% of energy from protein. The criterion is legal but "
-        "relative: in very low-calorie vegetables it is met even with a few grams. If 100 g cover less than 10% of the LARN PRI "
-        "(adult woman, 5.4 g), the claim stays (it is compliant) but comes with a note putting it in context.")
+    m["protein_reference_method"].update(enrich_protein.method())
     for key in ("perishability_legend", "home_storage_legend", "storage_compatibility_legend"):
         b = m.get(key, {}).get("basis")
         if isinstance(b, str):

@@ -71,7 +71,7 @@
    "Coconut is not among the nuts listed in Annex II (closed list)."
   ]
  },
- "_doc_portions": "Standard adult portions from IEO SmartFood, 'Porzioni e frequenze' (full table, https://www.smartfood.ieo.it/media/p02bkul0/smartfood-tab-porzioni-e-frequenze-completa.pdf, copy in data/raw/portions/), based on the LARN-SINU standard portions. group -> [grams, IT name, EN name, IT frequency, EN frequency].",
+ "_doc_portions": "Standard adult portions from IEO SmartFood, 'Porzioni e frequenze' (full table, https://www.smartfood.ieo.it/media/p02bkul0/smartfood-tab-porzioni-e-frequenze-completa.pdf, copy in data/raw/portions/), based on the LARN-SINU standard portions. Grams and household measures checked on 2026-12-29 against the official SINU document 'Standard quantitativi delle porzioni', LARN 5th revision, 2025 update (Table 2): all grams agree; the measures for nuts come from it. group -> [grams, IT name, EN name, IT frequency, EN frequency].",
  "groups": {
   "verdure": [
    200,
@@ -121,6 +121,13 @@
    "Nuts and oilseeds",
    "1 porzione al giorno",
    "1 portion a day"
+  ],
+  "frutta_essiccata": [
+   30,
+   "Frutta secca disidratata",
+   "Dried fruit",
+   "a piacere, 1 porzione al giorno",
+   "as desired, 1 portion a day"
   ],
   "tuberi": [
    200,
@@ -202,9 +209,25 @@
    "4 cucchiai di riso o 6-8 cucchiai di farina",
    "4 tablespoons of rice or 6-8 tablespoons of flour"
   ],
+  "noce_walnut": [
+   "7-8 noci",
+   "7-8 walnuts"
+  ],
+  "mandorla_almond": [
+   "15-20 mandorle",
+   "15-20 almonds"
+  ],
+  "nocciola_hazelnut": [
+   "15-20 nocciole",
+   "15-20 hazelnuts"
+  ],
+  "arachide_peanut": [
+   "3 cucchiai rasi",
+   "3 level tablespoons"
+  ],
   "_frutta_guscio": [
-   "15-20 mandorle/nocciole (per le arachidi: una manciata)",
-   "15-20 almonds/hazelnuts (for peanuts: a handful)"
+   "Come 15-20 mandorle o nocciole",
+   "Like 15-20 almonds or hazelnuts"
   ]
  },
  "item_group": {
@@ -242,6 +265,9 @@
    "nocciola_hazelnut",
    "mandorla_almond",
    "pistacchio_pistachio"
+  ],
+  "frutta_essiccata": [
+   "carruba_carob"
   ],
   "tuberi": [
    "patata_potato",

@@ -6,13 +6,13 @@
 
 <p align="center">
   <b>Open, source-backed data on seasonal fruit and vegetables.</b><br>
-  152 products, 51 official sources, Italian and English, no invented data.
+  152 products, 66 cited sources, Italian and English, no invented data.
 </p>
 
 <p align="center">
   <a href="https://github.com/NunzioLangiulli/peak-season-database/releases/latest"><img src="https://img.shields.io/github/v/release/NunzioLangiulli/peak-season-database?label=version&color=2E7D32" alt="Latest version"></a>
   <img src="https://img.shields.io/badge/products-152-2E7D32" alt="152 products">
-  <img src="https://img.shields.io/badge/sources-51-2E7D32" alt="51 sources">
+  <img src="https://img.shields.io/badge/sources-66-2E7D32" alt="66 sources">
   <img src="https://img.shields.io/badge/languages-Italian%20%7C%20English-2E7D32" alt="Languages: Italian and English">
   <a href="data/LICENSE-CC-BY-4.0.txt"><img src="https://img.shields.io/badge/data-CC%20BY%204.0-2E7D32" alt="Data licence: CC BY 4.0"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/code-MIT-2E7D32" alt="Code licence: MIT"></a>
@@ -35,7 +35,7 @@ It is the single source of truth for the **Peak Season** app ([peak-season-app](
 | | |
 |---|---|
 | Products | 152 – 71 vegetables, 55 fruits, 10 herbs and spices, 10 mushrooms, 6 fresh cereals/pulses |
-| Sources | 51 official and scientific sources, listed in `metadata.official_sources` |
+| Sources | 66 cited sources (official, scientific and popular), listed in `metadata.official_sources` |
 | Seasonality | 3 Italian macro-areas + 6 European climate zones (EUFIC/EEA, 29 countries) |
 | Languages | every user-facing text is `{ "it": …, "en": … }` |
 | Files | [`data/database.json`](data/database.json) (~10 MB), formal rules in [`data/schema.json`](data/schema.json) |
@@ -55,7 +55,7 @@ These rules apply to every field of the database and were followed throughout th
 1. **No invented data.** Every value comes from a cited source. If a value does not exist, the field stays `null` and is listed in `data_completeness.missing_fields`: a declared gap is better than a plausible-looking number.
 2. **`null` ≠ "not applicable".** A field that makes no sense for a product (e.g. the chilling-injury threshold for produce that is not chill-sensitive, or nutrition data for a truffle) is listed in `data_completeness.not_applicable_fields`, so it can be told apart from a real gap.
 3. **The official source wins, but nothing is thrown away.** The project started from a draft of 91 products whose values and links were largely unverified. Every draft value contradicted by an official source was replaced, and the old value was kept as a discrepancy in `data_completeness.notes`. Values that could not be verified were removed from the product record and archived, with the reason, in [`data/draft_legacy_values.json`](data/draft_legacy_values.json).
-4. **Conflicts between sources are documented.** Cases where authoritative sources contradict each other (13 types) are described in `metadata.source_conflicts`, together with the rule used to resolve them.
+4. **Conflicts between sources are documented.** Cases where authoritative sources contradict each other (19 types) are described in `metadata.source_conflicts`, together with the rule used to resolve them.
 5. **Every record says where it comes from.** Structured blocks carry their source next to the value (`source`, `basis`, `source_food`, `derivation`); all sources of a record are in `sources_by_topic.sources_used`, useful links in `useful_links`.
 6. **Estimates are flagged as estimates.** Where a zone has no data, the database holds an estimate copied from the most similar climate zone, kept separate from real data (`seasonality.estimates`), with the method in `metadata.seasonality_estimates_method`. An estimate is never derived from another estimate.
 7. **Databases, not scattered literature.** Bioactive compounds, polyphenols and carotenoids come only from official databases (USDA, Phenol-Explorer), never from hand-picked individual papers.
@@ -85,9 +85,11 @@ For each month and each area a score `s = votes / available sources` is computed
 | exotic fruit with no Italian production | **Not Applicable** |
 | no source | `null` (declared gap) |
 
-For European zones the score is the share of the zone's countries (EUFIC, 29 countries, each assigned to its prevailing EEA biogeographical region) that report the product as in season. Zones not covered by EUFIC were completed from national sources: the Alpine zone from the Austrian Ministry of Health calendar, the Mediterranean zone from Southern Italy and the Islands.
+For European zones the score is the share of the zone's countries (EUFIC, 29 countries, each assigned to its prevailing EEA biogeographical region) that report the product as in season. Zones not covered by EUFIC were completed from national sources: the Alpine zone from the Austrian Ministry of Health calendar, the Mediterranean zone from Southern Italy and the Islands and from the Spanish ministry calendar; Germany (Verbraucherzentrale), France (Interfel) and Switzerland (Bio Suisse) fill a few products in the continental, Atlantic and Alpine zones.
 
 For the **Italian macro-areas** (North, Centre, South and Islands; Abruzzo is counted in the Centre) the curve was refined using open-field harvest periods, distinguishing three cases: perishable summer produce, short gaps to be closed, and naturally stored produce, where harvest and availability differ (`seasonality.availability_note`). The full method is in `metadata.seasonality_method` and `metadata.seasonality_curve_method`; the provenance of each curve is in `seasonality.curve_basis`.
+
+Produce eaten dried (cereals, dried pulses, nuts, carob) is in season in its harvest months and **From Storage** in the others; almonds and hazelnuts are in season also in the earlier months when they are eaten fresh. Two independent checks sit next to the data without voting: `agricultural_calendar_italy.harvest_evidence` holds the harvest months quoted in PDO/PGI specifications and in the Sicilian production rules, `seasonality.italy_crosscheck` the months of the ministerial calendar for public catering (Ministerial Decree of 10 March 2020). Where they disagree with the database, the months are listed.
 
 ### Storage and postharvest
 
@@ -101,7 +103,7 @@ For the **Italian macro-areas** (North, Centre, South and Islands; Abruzzo is co
 - Composition from **CREA** (2019 tables) and **BDA-IEO**; USDA FoodData Central only for products missing from the Italian databases.
 - **% NRV** against the Nutrient Reference Values of Regulation (EU) 1169/2011 (Annex XIII).
 - **Nutrition claims** computed with the exact thresholds of Regulation (EC) 1924/2006 (rules in `metadata.nutrition_claims_eu_rules`).
-- **Protein**: besides the EU claim, a comparison with the Italian LARN SINU 2014 reference intakes. If 100 g covers less than 10% of the requirement, the claim stays (it is legal) but comes with a note putting it into context.
+- **Protein**: besides the EU claim, a comparison with the Italian LARN reference intakes (SINU, 5th revision, 2024). If 100 g covers less than 10% of the requirement, the claim stays (it is legal) but comes with a note putting it into context.
 - **Allergens** (Regulation (EU) 1169/2011, Annex II) and standard **portions** (LARN / IEO SmartFood).
 
 ### Sustainability
@@ -149,6 +151,7 @@ data/
   database.json              the database
   schema.json                JSON Schema (types, allowed values, required fields)
   database_guide.md          block-by-block guide to the database
+  database_review.md         latest full review: checks against the sources, reliability of each source, open points
   scraping_report.md         reliability and gap report
   audit_findings.json        results of the item-by-item re-check
   seasonality_audit.json     check of the seasonal curves
@@ -208,7 +211,7 @@ db = load_json("data/database.json")
 
 ### Versioning
 
-`metadata.version` is the GitHub release tag of this repository (current release: **v1.3.0**, `metadata.generated` = release date). It follows semantic versioning:
+`metadata.version` is the GitHub release tag of this repository (current release: **v1.4.0**, `metadata.generated` = release date). It follows semantic versioning:
 - **patch** (1.1.x): fixes to texts or data;
 - **minor** (1.x.0): new fields or new content;
 - **major** (x.0.0): breaking changes to the format.
@@ -217,9 +220,9 @@ db = load_json("data/database.json")
 
 ## 8. Sources
 
-The full list of the 51 sources, with URL, topics, access method and licence notes, is in `metadata.official_sources`; the description and authority of each one are in the database's source catalogue. The main ones:
+The full list of the 66 sources, with URL, topics, access method and licence notes, is in `metadata.official_sources`; the description and authority of each one are in the database's source catalogue. The main ones:
 
-- **Nutrition:** CREA Alimenti e Nutrizione, BDA-IEO, USDA FoodData Central, LARN SINU 2014, Regulation (EC) 1924/2006 and Regulation (EU) 1169/2011
+- **Nutrition:** CREA Alimenti e Nutrizione, BDA-IEO, USDA FoodData Central, LARN (SINU, 5th revision, 2024), Regulation (EC) 1924/2006 and Regulation (EU) 1169/2011
 - **Seasonality:** EUFIC, WWF Italia, Greenpeace Italia, Altroconsumo, Orto da Coltivare, Bio Suisse, Gesundheitsportal (AT), EEA
 - **Storage:** UC Davis Postharvest Center, USDA Agricultural Handbook 66, USDA FoodKeeper
 - **Varieties and territories:** eAmbrosia (EU), EU Plant Variety Portal, UPOV, MASAF (PAT), Slow Food Foundation

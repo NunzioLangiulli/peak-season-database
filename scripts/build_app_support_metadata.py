@@ -64,14 +64,15 @@ ZONE_ICON = {"atlantic": "water_drop", "boreal": "fir_tree", "continental": "lea
 SHORT = {"bda_ieo": "BDA-IEO", "crea": "CREA", "my_personaltrainer": "My-PersonalTrainer", "reg_1924_2006": "Reg. CE 1924/2006",
          "reg_1169_2011": "Reg. UE 1169/2011", "larn_sinu": "LARN SINU", "altroconsumo": "Altroconsumo", "greenpeace": "Greenpeace",
          "wwf": "WWF", "biosuisse": "Bio Suisse", "uc_davis": "UC Davis", "usda_hb66": "USDA HB66", "ortodacoltivare": "Orto da Coltivare",
-         "ismea": "ISMEA", "regional": "Servizi Regionali", "eufic_map": "EUFIC", "eufic_national": "EUFIC", "eufic_article": "EUFIC",
+         "regional": "Servizi Regionali", "eufic_map": "EUFIC", "eufic_national": "EUFIC", "eufic_article": "EUFIC",
          "eppo": "EPPO", "wfo": "WFO", "gbif": "GBIF", "eambrosia": "eAmbrosia", "wikimedia": "Wikimedia Commons",
-         "usda_ars_images": "USDA ARS", "inaturalist": "iNaturalist", "usda_fdc": "USDA FDC", "usda_sr28": "USDA SR28", "regione_sicilia_dpi": "Regione Siciliana", "regione_er_dpi": "Regione Emilia-Romagna",
+         "inaturalist": "iNaturalist", "usda_fdc": "USDA FDC", "usda_sr28": "USDA SR28", "regione_sicilia_dpi": "Regione Siciliana", "regione_er_dpi": "Regione Emilia-Romagna",
          "dop_igp_specifications": "Disciplinari DOP/IGP", "usda_fas_ipad": "USDA FAS", "usda_fas_gain": "USDA FAS",
          "fao_rice_conference": "FAO", "eu_commission_fv_calendar": "Commissione UE", "istat_coltivazioni": "ISTAT", "efsa_crop_phenology": "EFSA", "jrc_agri4cast_crop_calendars": "JRC", "jrc_agri4cast_crop_stats": "JRC", "usda_foodkeeper": "USDA FoodKeeper",
          "slow_food": "Slow Food", "unsplash": "Unsplash", "pixabay": "Pixabay", "usda_flavonoids": "USDA Flavonoidi",
          "phenol_explorer": "Phenol-Explorer", "eu_plant_variety_portal": "EU Plant Variety Portal", "ieo_smartfood_portions": "IEO SmartFood",
          "su_eatable_life": "SU-EATABLE LIFE", "masaf_pat": "MASAF PAT", "agribalyse": "AGRIBALYSE", "austria_gesundheitsportal": "Gesundheitsportal", "verbraucherzentrale_saisonkalender": "Verbraucherzentrale", "interfel_calendrier": "Interfel",
+         "dm_cam_2020": "Ministero Ambiente", "mapa_calendario": "MAPA Spagna", "rivista_di_agraria": "Rivista di Agraria",
          "uc_davis_storing_guide": "UC Davis (Casa)", "iss_istisan_09_47": "ISS", "legge_752_1985": "Legge 752/1985",
          "provincia_cuneo_funghi": "Provincia di Cuneo", "bur_emilia_romagna_amarene": "BUR Emilia-Romagna",
          "biblioteca_bertoliana": "Biblioteca Bertoliana", "naturasi": "NaturaSì", "eea_biogeo": "EEA"}
@@ -91,8 +92,8 @@ except ImportError:
 # Database release: metadata.version is the GitHub release tag of peak-season-database (semantic versioning: patch =
 # text/data fixes, minor = new fields or content, major = breaking format changes). schema_version is the JSON format
 # and changes independently. Bump both values here when preparing a release, then publish the tag v<DB_VERSION>.
-DB_VERSION = "1.3.0"
-DB_RELEASE_DATE = "2026-12-10"
+DB_VERSION = "1.4.0"
+DB_RELEASE_DATE = "2026-12-29"
 DISPLAY = load_json(ROOT / "scripts" / "config" / "source_display.json")["sources"]   # editore, titolo, logo condiviso
 
 

@@ -81,6 +81,12 @@ KEEPING = {
 }
 
 
+FRESH = {  # nuts also eaten fresh, before the dry harvest (owner's decision of 2026-12-29; months: apply_expansions.FRESH_NUTS)
+    "mandorla_almond": ("Fresca da giugno ad agosto.", "Fresh from June to August."),
+    "nocciola_hazelnut": ("Fresca tra giugno e luglio.", "Fresh between June and July."),
+}
+
+
 PEAK_NOTE = {  # voted peaks kept after the harvest (user decision of 2026-12-10, wording approved by the user)
     "kiwi_kiwifruit": ("Il picco della stagione è indicato tra dicembre e febbraio anche se sono mesi dopo la raccolta: il kiwi si raccoglie ancora duro e matura in cella frigorifera, quindi in quei mesi tutte le fonti lo indicano come migliore a livello di maturazione e quindi al picco.",
                        "The peak of the season is shown between December and February even though these months come after the harvest: kiwifruit is picked still hard and ripens in cold storage, so in those months all sources list it as at its best ripeness and therefore at its peak."),
@@ -104,6 +110,8 @@ def italy_note(iid, hv, varies=False):
     if hv:
         by_area = " secondo l'area" if varies else ""
         it, en = f"{harvest_phrase(hv, 'it')}{by_area}. {it}", f"{harvest_phrase(hv, 'en')}{' depending on the area' if varies else ''}. {en}"
+    if iid in FRESH:
+        it, en = f"{FRESH[iid][0]} {it}", f"{FRESH[iid][1]} {en}"
     if iid in PEAK_NOTE:
         it, en = f"{it} {PEAK_NOTE[iid][0]}", f"{en} {PEAK_NOTE[iid][1]}"
     return it, en

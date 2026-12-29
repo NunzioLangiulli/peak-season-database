@@ -14,7 +14,7 @@ CONFIG = ROOT / "scripts" / "config"
 LOCAL_SOURCES = ROOT / "local_sources"
 IMAGES = ROOT / "assets" / "images"
 
-UA = "PeakSeasonDataBot/0.1 (progetto universitario; python-requests)"
+UA = "Mozilla/5.0 (compatible; open-data-client/1.0; python-requests)"
 SESSION = requests.Session()
 SESSION.headers["User-Agent"] = UA
 

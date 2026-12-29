@@ -1,0 +1,24 @@
+{
+ "_doc": "Text and link replacements of the review of 2026-12-29, applied to the whole database by apply_review_fixes.py (exact strings). strings = internal source notes put into English; urls = pages moved by their publisher (old address -> new one, both checked by check_links.py).",
+ "strings": {
+  "grafico PNG del calendario colturale UE, letto a mano sulla griglia mensile": "PNG chart of the EU crop calendar, read by hand on the monthly grid",
+  "Dominio pubblico USA": "US public domain",
+  "PDF del rapporto": "PDF of the report",
+  "pagina web; usata solo come confronto (conflitto rice_harvest_italy)": "web page; used only for comparison (conflict rice_harvest_italy)",
+  "pagina web letta dal browser; usata solo come controllo delle zone EUFIC": "web page read with the browser; used only to check the EUFIC zones",
+  "Commissione europea, riuso consentito con citazione": "European Commission, reuse allowed with citation",
+  "API SDMX ISTAT, export CSV in data/raw/istat_coltivazioni": "ISTAT SDMX API, CSV export in data/raw/istat_coltivazioni",
+  "database SQLite scaricato dall'utente in data/raw/efsa_bbch_zenodo; usate le osservazioni italiane C2D2": "SQLite database downloaded by the owner to data/raw/efsa_bbch_zenodo; the Italian C2D2 observations are used",
+  "PDF scaricati dall'utente con EU Login in data/raw/eu_jrc_agri4cast/crop_calendars; usati solo come controllo": "PDFs downloaded by the owner with EU Login to data/raw/eu_jrc_agri4cast/crop_calendars; used only as a check",
+  "CSV scaricato dall'utente con EU Login in data/raw/eu_jrc_agri4cast/crop_stats_2025; usato solo come controllo": "CSV downloaded by the owner with EU Login to data/raw/eu_jrc_agri4cast/crop_stats_2025; used only as a check",
+  "Commissione europea, JRC": "European Commission, JRC",
+  "PDF vettoriale letto casella per casella (copia in data/raw/national_calendars/germany_vz)": "vector PDF read cell by cell (copy in data/raw/national_calendars/germany_vz)",
+  "© Verbraucherzentrale NRW; usati solo i mesi": "© Verbraucherzentrale NRW; only the months are used",
+  "schede prodotto lette dal sito (copia in data/raw/national_calendars/france_interfel)": "product pages read from the site (copy in data/raw/national_calendars/france_interfel)",
+  "© Interfel; usati solo i mesi": "© Interfel; only the months are used"
+ },
+ "urls": {
+  "saisonkalender-obst-und-gemuese-frisch-und-saisonal-einkaufen-17229": "saisonkalender-obst-und-gemuese-frisch-und-regional-einkaufen-17229",
+  "https://homeorchard.ucanr.edu/files/115275.pdf": "https://ucanr.edu/sites/default/files/2011-07/115275.pdf"
+ }
+}

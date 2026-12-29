@@ -29,7 +29,7 @@ def main():
         first += len(res)
         print(f"{len(out)}/{total}")
     keep = ["id", "appUniqueId", "protectedName", "geographicalIndicatorTypeCode", "geographicalIndicatorType", "qualityProductType",
-            "productCategory", "status", "registrationDate", "fileName", "countryId"]
+            "productCategory", "status", "registrationDate", "fileName", "countryId", "cnText"]
     save_json(RAW / "eambrosia_it.json", {"_source": URL, "count": total,
                                           "items": [{k: r.get(k) for k in keep} for r in out]})
     print("saved", len(out), "entries; countries:", sorted({r.get("countryId") for r in out}))

@@ -4,7 +4,8 @@
 - Draft designations NOT found -> removed from the database, saved in draft_legacy_values.json and flagged
   as a discrepancy.
 - Register designations (class 1.6 fruit, vegetables and cereals, status "Registrata") whose name contains the
-  product name -> added.
+  product name -> added. Since 2025 the register leaves the class empty and gives CN codes: chapters 07 (vegetables),
+  08 (fruit), 10 (cereals) and 20 (preserved fruit and vegetables) count as class 1.6.
 Usage:  python scripts/verify_dop_igp.py
 """
 import re
@@ -17,8 +18,10 @@ EXCLUDE = {"fico_fig": ["india"], "mela_apple": ["cotogn", "melanzan"], "pesca_p
            "cavolo_cappuccio_cabbage": ["nero", "verza", "rosso"], "lattuga_da_taglio_leaf_lettuce": [],
            "radicchio_radicchio": [],
            # "Carciofo Romanesco del Lazio" is an artichoke PGI: the keyword "romanesco" must not give it to romanesco broccoli
-           "broccolo_romanesco_romanesco": ["carciof"]}
-EXTRA_KW = {"radicchio_radicchio": ["radicchio"], "lattuga_da_cespo_head_lettuce": ["lattuga", "insalata"],
+           "broccolo_romanesco_romanesco": ["carciof"],
+           "peperone_bell_pepper": ["peperoncin"], "cicoria_da_taglio_cutting_chicory": ["puntarell"]}
+EXTRA_KW = {"puntarelle_puntarelle": ["puntarell"], "peperoncino_chili_pepper": ["peperoncin"],
+            "oliva_olive": ["oliva", "olive", "bella della daunia"], "radicchio_radicchio": ["radicchio"], "lattuga_da_cespo_head_lettuce": ["lattuga", "insalata"],
             "lattuga_da_taglio_leaf_lettuce": ["lattuga", "insalata"], "uva_table_grape": ["uva da tavola"],
             "fagiolo_bean": ["fagiol"], "fagiolino_green_bean": [], "arancia_orange": ["arancia", "arance"],
             "patata_potato": ["patata", "patate"], "cipolla_estiva_summer_onion": ["cipolla", "cipolle"],
@@ -46,9 +49,16 @@ def norm(s):
     return re.sub(r"\s+", " ", re.sub(r"[^a-z' ]", " ", s)).strip()
 
 
+def is_produce(r):
+    """Class 1.6 of the old scheme, or, for entries without a class, CN chapters 07, 08, 10, 20."""
+    if r["productCategory"]:
+        return r["productCategory"].startswith("Classe 1.6")
+    return any(c.strip()[:2] in ("07", "08", "10", "20") for c in (r.get("cnText") or "").split(","))
+
+
 def main():
     reg = [r for r in load_json(RAW / "eambrosia_it.json")["items"] if r["status"] == "Registrata" and r["qualityProductType"] == "Cibo"]
-    reg16 = [r for r in reg if (r["productCategory"] or "").startswith("Classe 1.6")]
+    reg16 = [r for r in reg if is_produce(r)]
     by_norm = {norm(r["protectedName"]): r for r in reg}
     db = load_json(DATA / "database.json")
     legacy = load_json(DATA / "draft_legacy_values.json")

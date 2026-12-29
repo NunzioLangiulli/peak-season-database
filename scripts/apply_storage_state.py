@@ -58,9 +58,9 @@ METHOD_ADD = (" Prodotti consumati secchi (cereali, legumi secchi, frutta a gusc
               "Other storage produce: if the harvest lasts at least 3 months, its last month is \"end of season (last "
               "harvests)\"; the following months are \"from storage\".")
 # Hazelnut: the source says the nuts must be dried after harvest (not eaten fresh)
-OLD_RULE = ("Resa: frutto fresco; secco si conserva tutto l'anno.", "Yield: fresh nuts; dried ones keep all year.")
+OLD_RULE = ("Resa: frutto fresco; secco si conserva tutto l'anno.", "Rendering: fresh nuts; dried ones keep all year.")
 NEW_RULE = ("Resa: dopo la raccolta va essiccata; secca si conserva tutto l'anno.",
-            "Yield: it must be dried after harvest; dried, it keeps all year.")
+            "Rendering: it must be dried after harvest; dried, it keeps all year.")
 
 
 def harvest_runs(hv):

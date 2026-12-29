@@ -73,6 +73,9 @@ SITES = {
     "jrc_agri4cast_crop_calendars": "https://ec.europa.eu/",     # JRC is a Commission service: Commission logo
     "jrc_agri4cast_crop_stats": "https://ec.europa.eu/",
     "interfel_calendrier": "https://www.lesfruitsetlegumesfrais.com/",
+    "dm_cam_2020": "https://www.mase.gov.it/",
+    "mapa_calendario": "https://www.mapa.gob.es/",
+    "rivista_di_agraria": "https://www.rivistadiagraria.org/",
 }
 
 

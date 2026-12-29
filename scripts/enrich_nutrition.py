@@ -51,7 +51,7 @@ NAMES = {  # key -> (IT name in the record, EN name, IT name in the claim, EN na
 
 
 def canon(name):
-    """Nome nutriente (CREA o BDA) -> chiave canonica, o None."""
+    """Nutrient name (CREA or BDA) -> canonical key, or None. BDA writes "Retinolo eq. (RE)" and "ß-carotene eq."."""
     n = name.lower().strip()
     if "animal" in n or "vegetal" in n:
         return None
@@ -64,7 +64,7 @@ def canon(name):
         (r"^manganese", "manganese"), (r"^selenio", "selenium"), (r"^iodio", "iodine"),
         (r"tiamina|vitamina b1\b", "vit_b1"), (r"riboflavina|vitamina b2\b", "vit_b2"), (r"^niacina", "niacin"),
         (r"vitamina b6", "vit_b6"), (r"folati|folico", "folate"), (r"vitamina b12", "vit_b12"),
-        (r"^vitamina c", "vit_c"), (r"retinolo equivalente|vitamina a, retinolo eq", "vit_a"),
+        (r"^vitamina c", "vit_c"), (r"retinolo equivalente|retinolo eq\b|vitamina a, retinolo eq", "vit_a"),
         (r"beta-?carotene", "beta_carotene"), (r"^vitamina d", "vit_d"), (r"^vitamina e|tocoferol", "vit_e"),
         (r"^vitamina k", "vit_k"),
     ]

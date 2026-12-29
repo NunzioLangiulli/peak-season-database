@@ -2,7 +2,7 @@
 
 1. Automatic rule (Pixabay): the product's English name must be EXACTLY one of the first two tags
    (singular or plural); e.g. discards "wild garlic" for garlic.
-2. Visual discards (Claude's pre-review of the preview sheets): scripts/config/image_candidates_prescreen.json,
+2. Visual discards (pre-review of the preview sheets): scripts/config/image_candidates_prescreen.json,
    {product: {type: [numbers to discard]}} or {type: {"drop": [numbers], "move": {"number": "other_type"}}}
    to move a candidate to the right type (e.g. a full-frame photo found by searching "cut").
 Discarded files are deleted from assets/images/_candidates/<id>/; the remaining ones are renumbered.

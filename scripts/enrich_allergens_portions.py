@@ -2,7 +2,8 @@
 
 nutrition_and_sustainability.allergens_eu: list of {annex_ii_number, name{it,en}} ([] = no Annex II allergen)
 nutrition_and_sustainability.reference_portion: {grams, group{it,en}, equivalent{it,en}, frequency{it,en}, kcal,
-    proteins_g, fiber_g, source, match}. Fresh chestnut uses the fruit portion (approximated).
+    proteins_g, fiber_g, source, match}. Fresh chestnut uses the fruit portion and carob, a dry
+    pod not listed by LARN, the dried-fruit portion (both approximated).
 Usage:  python scripts/enrich_allergens_portions.py
 """
 from common import DATA, ROOT, finalize_completeness, load_json, mark_enriched, save_json

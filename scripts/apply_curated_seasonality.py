@@ -33,17 +33,20 @@ def main():
             for k, st in (("S", S), ("p", P), ("f", E)):
                 for mo in c.get(k, []):
                     m[mo - 1] = st
-            areas, nat = {a: m for a in ("nord", "centro", "sud_isole")}, m
+            only = c.get("areas")                # e.g. ["sud_isole"]: the sheet ties the crop to one macro-area
+            areas, nat = {a: (m if not only or a in only else None) for a in ("nord", "centro", "sud_isole")}, m
             s["italy_source"] = {"source": c["source"], "url": c["url"]}
             rule_it = f" Resa: {c['rule'][0]}." if c.get("rule") else ""
             rule_en = f" Rendering: {c['rule'][1]}." if c.get("rule") else ""
-            note = (f"Fonte: {NAME[c['source']]} (periodo di raccolta).{rule_it} Calendario unico applicato alle tre macro-aree; nessun picco (una sola fonte).",
-                    f"Source: {NAME[c['source']]} (harvest period).{rule_en} One calendar applied to all three macro-areas; no peak (single source).")
+            scope = (("Periodo valido per Sud e Isole", "Period for the South and Islands") if only == ["sud_isole"]
+                     else ("Calendario unico applicato alle tre macro-aree", "One calendar applied to all three macro-areas"))
+            note = (f"Fonte: {NAME[c['source']]} (periodo di raccolta).{rule_it} {scope[0]}; nessun picco (una sola fonte).",
+                    f"Source: {NAME[c['source']]} (harvest period).{rule_en} {scope[1]}; no peak (single source).")
             dc = it["data_completeness"]                 # verbatim quote: only in the internal notes (Italian)
             q = f"Stagionalità italiana, citazione da {NAME[c['source']]}: \"{c['quote']}\""
             if q not in dc["notes"]:
                 dc["notes"] = (dc["notes"] + " " + q).strip()
-        s["italy_macro_areas"] = {a: list(v) for a, v in areas.items()}
+        s["italy_macro_areas"] = {a: list(v) if v else None for a, v in areas.items()}
         s["italy_national"] = list(nat)
         s["derivation_notes"] = {"it": note[0], "en": note[1]}
         mark_enriched(it, ["seasonality.italy_macro_areas", "seasonality.italy_national"])

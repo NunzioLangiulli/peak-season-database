@@ -638,8 +638,8 @@
     "en": "The standard portion for an adult."
    },
    "text": {
-    "it": "Porzioni standard LARN (tabella IEO SmartFood):\n• frutta 150 g\n• verdura 200 g\n• insalata 80 g\n• legumi freschi 150 g\n• legumi secchi 50 g\n• cereali 80 g\n• frutta a guscio 30 g\n• patate 200 g\n• erbe e spezie 'a piacere'\nI valori per porzione (calorie, proteine, fibra, CO2, acqua) sono calcolati su questi grammi.",
-    "en": "LARN standard portions (IEO SmartFood table):\n• fruit 150 g\n• vegetables 200 g\n• salad 80 g\n• fresh legumes 150 g\n• dried legumes 50 g\n• grains 80 g\n• nuts 30 g\n• potatoes 200 g\n• herbs and spices 'as desired'\nPer-portion values (calories, protein, fibre, CO2, water) are calculated on these grams."
+    "it": "Porzioni standard LARN (tabella IEO SmartFood):\n• frutta 150 g\n• frutta essiccata 30 g\n• verdura 200 g\n• insalata 80 g\n• legumi freschi 150 g\n• legumi secchi 50 g\n• cereali 80 g\n• frutta a guscio 30 g\n• patate 200 g\n• erbe e spezie 'a piacere'\nI valori per porzione (calorie, proteine, fibra, CO2, acqua) sono calcolati su questi grammi.",
+    "en": "LARN standard portions (IEO SmartFood table):\n• fruit 150 g\n• dried fruit 30 g\n• vegetables 200 g\n• salad 80 g\n• fresh legumes 150 g\n• dried legumes 50 g\n• grains 80 g\n• nuts 30 g\n• potatoes 200 g\n• herbs and spices 'as desired'\nPer-portion values (calories, protein, fibre, CO2, water) are calculated on these grams."
    }
   },
   {

@@ -12,7 +12,7 @@ Usage:  python scripts/apply_home_storage.py   (after apply_foodkeeper_modes.py)
 from common import DATA, ROOT, finalize_completeness, load_json, mark_enriched, save_json
 from enrich_chilling import set_na
 
-PDF = "https://homeorchard.ucanr.edu/files/115275.pdf"
+PDF = "https://ucanr.edu/sites/default/files/2011-07/115275.pdf"
 DRY = {"cece_chickpea", "lenticchia_lentil", "farro_emmer", "orzo_barley", "grano_duro_durum_wheat", "riso_rice", "avena_oat",
        "grano_saraceno_buckwheat", "arachide_peanut", "origano_oregano"}
 LABEL = {"fridge": ("In frigorifero", "In the fridge"),
