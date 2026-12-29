@@ -8,6 +8,7 @@ import time
 import requests
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
+APP = ROOT.parent / "app"                     # app repository, cloned next to this one
 DATA = ROOT / "data"
 RAW = DATA / "raw"
 CONFIG = ROOT / "scripts" / "config"

@@ -14,7 +14,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / "data/raw/naturalearth/ne_50m_admin_0_countries.geojson"
-OUT = ROOT / "app/assets/icons/italy"
+OUT = ROOT.parent / "app/assets/icons/italy"
 
 LON0, LAT_TOP = 6.4, 47.2
 KX = math.cos(math.radians(42))

@@ -11,8 +11,8 @@ Usage: python scripts/icon_library.py   → exports the approved ones and genera
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-SEASON = ROOT / "app" / "assets" / "icons" / "season"
-UI = ROOT / "app" / "assets" / "icons" / "ui"
+SEASON = ROOT.parent / "app" / "assets" / "icons" / "season"
+UI = ROOT.parent / "app" / "assets" / "icons" / "ui"
 SHEET_DIR = ROOT / "ui_previews" / "icon_proposals"
 EDGE = r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe"
 
@@ -207,8 +207,8 @@ def sheet_html():
 
 
 def write_markdown():
-    rel_season = "../../app/assets/icons/season"
-    rel_ui = "../../app/assets/icons/ui"
+    rel_season = "../../../app/assets/icons/season"
+    rel_ui = "../../../app/assets/icons/ui"
     rows = [
         ("Primizia", "Set A Crescita", f"{rel_season}/primizie.svg", "Approvata", "Pallini di stagione, calendari, legenda"),
         ("Di Stagione", "Set A Crescita", f"{rel_season}/in_season.svg", "Approvata", "Pallini di stagione, calendari, legenda"),

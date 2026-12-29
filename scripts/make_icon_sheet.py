@@ -11,7 +11,7 @@ from playwright.sync_api import sync_playwright
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "ui_previews" / "icon_proposals"
-SEASON = ROOT / "app" / "assets" / "icons" / "season"
+SEASON = ROOT.parent / "app" / "assets" / "icons" / "season"
 EDGE = r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe"
 
 G = '<rect x="5" y="20.5" width="14" height="2" rx="1"/>'  # ground line of the "Growth" set

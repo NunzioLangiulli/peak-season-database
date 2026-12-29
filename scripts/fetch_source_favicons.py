@@ -28,9 +28,9 @@ from PIL import Image
 
 ROOT = Path(__file__).resolve().parent.parent
 RAW = ROOT / "data" / "raw" / "favicons"
-OUT = ROOT / "app" / "assets" / "sources"
+OUT = ROOT.parent / "app" / "assets" / "sources"
 MANUAL = ROOT / "local_sources" / "source_logos"
-DART = ROOT / "app" / "lib" / "data" / "source_logos.g.dart"
+DART = ROOT.parent / "app" / "lib" / "data" / "source_logos.g.dart"
 UA = {"User-Agent": "Mozilla/5.0 (PeakSeason favicon fetcher; non-commercial study app)"}
 
 # Alternative websites (parent organisation) to try if the icon is small

@@ -33,7 +33,7 @@ OUT = ROOT / "ui_previews" / "phase2" / "v2"
 URL = f"http://127.0.0.1:{os.environ.get('PREVIEW_PORT', '8765')}/"
 W, H = 390, 844  # iPhone 14 / Pixel 7 circa, in punti logici
 EDGE = r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe"
-NOTIF_JSON = ROOT / "app" / "build" / "notification_preview.json"
+NOTIF_JSON = ROOT.parent / "app" / "build" / "notification_preview.json"
 
 # Starting state: a few favourites and something on the list, to see the active icons.
 BASE_PREFS = {

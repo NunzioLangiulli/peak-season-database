@@ -24,14 +24,14 @@ ROOT = Path(__file__).resolve().parent.parent
 NE = ROOT / "data" / "raw" / "naturalearth" / "ne_50m_admin_0_countries.geojson"
 DB = ROOT / "data" / "database.json"
 EEA = ROOT / "data" / "raw" / "eea_biogeo" / "biogeo_regions_3035_simplified.geojson"
-OUT_MAP = ROOT / "app" / "assets" / "maps"
+OUT_MAP = ROOT.parent / "app" / "assets" / "maps"
 
 # EEA region -> app zone: read from the database
 # (eufic_climatic_zones_legend.<zone>.eea_regions, approximations in eea_regions_approx).
 ARCTIC = "#5B6670"  # as on EUFIC: Arctic in grey (not a zone of the app)
 FE, FN, R = 4321000.0, 3210000.0, 6371007.0  # EPSG:3035 → coordinates on the unit sphere
-OUT_ICON = ROOT / "app" / "assets" / "icons" / "season" / "europe.svg"
-OUT_ZONE_ICONS = ROOT / "app" / "assets" / "icons" / "zones_map"
+OUT_ICON = ROOT.parent / "app" / "assets" / "icons" / "season" / "europe.svg"
+OUT_ZONE_ICONS = ROOT.parent / "app" / "assets" / "icons" / "zones_map"
 
 LON0, LAT0 = math.radians(10), math.radians(52)
 VIEW = (-25, 34, 40, 72)          # min lon, min lat, max lon, max lat of the map

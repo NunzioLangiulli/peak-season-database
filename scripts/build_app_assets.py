@@ -23,7 +23,7 @@ from PIL import Image, ImageOps
 ROOT = Path(__file__).resolve().parent.parent
 SRC_DB = ROOT / "data" / "database.json"
 SRC_IMG = ROOT / "assets" / "images"
-OUT = ROOT / "app" / "assets"
+OUT = ROOT.parent / "app" / "assets"   # app repository, next to this one
 THUMB_PX, FULL_PX = 600, 1080
 THUMB_Q, FULL_Q = 75, 80  # quality approved by the project owner (2026-11-06)
 DROP_ITEM_KEYS = {"data_completeness"}

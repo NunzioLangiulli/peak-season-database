@@ -17,7 +17,7 @@ Usage:  python scripts/build_app_support_metadata.py   (after build_source_catal
 """
 import urllib.parse
 
-from common import DATA, ROOT, finalize_completeness, load_json, save_json
+from common import APP, DATA, ROOT, finalize_completeness, load_json, save_json
 
 F = lambda la, it, en: {"latin": la, "it": it, "en": en}  # noqa: E731
 FAMILIES = {f[0]: f for f in [
@@ -218,7 +218,7 @@ def main():
               "representative territory (a declared approximation). The moon phase is not given: it is a traditional practice with no "
               "scientific basis. Mushrooms (grown indoors or gathered wild) and the sowing depth of fruit trees (planted as young trees, "
               "not seeds): not applicable."}
-    fav_dir = ROOT / "app" / "assets" / "sources"
+    fav_dir = APP / "assets" / "sources"
     for s in m.get("official_sources") or []:
         u = urllib.parse.urlparse(s.get("url") or "")
         s["site_url"] = f"{u.scheme}://{u.netloc}/" if u.netloc else None

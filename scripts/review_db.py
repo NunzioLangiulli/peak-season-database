@@ -903,7 +903,7 @@ def review_metadata(db):
         for s in e.get("sources") or []:
             if s.get("source_key") and s["source_key"] not in src:
                 add(B, "-", "glossary cites an unknown source", f"{g} {s['source_key']}")
-    a = DATA.parent / "app" / "assets" / "data"
+    a = DATA.parent.parent / "app" / "assets" / "data"
     for f in ("ui_copy.json", "ui_config.json"):
         if (a / f).exists() and (a / f).read_bytes() != (DATA / f).read_bytes():
             add(B, "-", "app copy differs", f)

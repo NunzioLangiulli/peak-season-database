@@ -1,6 +1,4 @@
-# Repository "database" di Peak Season.
-# L'app Flutter (app/) ha un repository Git separato.
-/app/
+# Peak Season database repository
 
 # Chiavi API: mai su Git
 .env

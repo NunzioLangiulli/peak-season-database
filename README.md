@@ -165,7 +165,7 @@ scripts/                     Python pipeline that builds and checks the database
   config/                    tables hand-curated from the sources, with quotes and page numbers
   texts/                     IT/EN descriptive texts
   README.md                  pipeline execution order (reference document)
-admin_studio/                local dashboard to edit texts, images, icons and sources
+requirements.txt             Python modules used by the scripts
 assets/images/_metadata.json photo credits and licences
 ```
 
@@ -178,12 +178,13 @@ The database is not written by hand: it is produced by about 90 Python scripts, 
 3. **Localisation and help** – bilingual texts, vocabulary, glossary, source catalogue, rules for the app.
 4. **Checks** – JSON Schema validation (`validate_db.py`), item-by-item re-check (`audit_db.py`), template coverage (`template_coverage.py`), final reports.
 
-Manual edits (texts, photos, icons, links) go through the **Admin Studio** ([`admin_studio/README.md`](admin_studio/README.md)), which validates the database on every save and rolls the change back if validation fails.
+Manual edits (texts, photos, icons, links) go through the **Admin Studio**, a local dashboard kept in the app repository ([`admin_studio/`](https://github.com/NunzioLangiulli/peak-season-app/tree/main/admin_studio)), which validates the database on every save and rolls the change back if validation fails.
 
 ### Requirements
 
 - Python 3.10+
-- `python -m pip install -r admin_studio/requirements.txt` (Pillow, jsonschema, requests)
+- `python -m pip install -r requirements.txt` (Pillow, jsonschema, requests)
+- For the scripts that write into the app and for the Admin Studio: the two repositories cloned side by side, in folders named `database/` and `app/`
 - Re-running the download scripts requires your own API keys (EPPO, Unsplash, Pixabay) in a `.env` file, which is not included.
 
 ### What is not included
@@ -231,7 +232,7 @@ The full list of the 66 sources, with URL, topics, access method and licence not
 
 ## 9. Licence (open source)
 
-- **Code** (`scripts/`, `admin_studio/`): [MIT](LICENSE).
+- **Code** (`scripts/`): [MIT](LICENSE).
 - **Database and documentation** (`data/`): [Creative Commons Attribution 4.0 (CC BY 4.0)](data/LICENSE-CC-BY-4.0.txt). You may freely reuse and adapt them, including in other projects, crediting *Peak Season – Nunzio Langiulli* and the original sources.
 - **Third-party data:** the CC BY licence covers the project's original work, that is structure, selection, rules, computations and texts. Individual values taken from the sources remain subject to each source's terms, listed in `metadata.official_sources`. In particular, Phenol-Explorer data are free for non-commercial use only, and each photo carries the licence stated in `assets/images/_metadata.json`.
 
